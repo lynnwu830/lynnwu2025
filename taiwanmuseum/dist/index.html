@@ -1,152 +1,223 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>LYNN WU | Taiwan Museum Service Design</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.0.2/css/bootstrap.min.css">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abril+Fatface&amp;family=Fredoka+One&amp;family=Noto+Sans+TC:wght@100;400;700;900&amp;family=Squada+One&amp;display=swap">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Notable&amp;display=swap">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gidugu&amp;family=Notable&amp;display=swap">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Prata&amp;family=Roboto:wght@100;300;400;500&amp;display=swap">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@100;200;300;400;500;700;900&amp;display=swap">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
-    <script type="text/javascript">
-      (function(c,l,a,r,i,t,y){
-      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-      })(window, document, "clarity", "script", "r7ngzg8j4g");
-      
-      
-    </script>
-    <link rel="stylesheet" href="./style.css">
-    <link rel="stylesheet" href="./style.css">
-  </head>
-  <body>
-    <!-- partial:index.partial.html-->
-    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
-      <div class="container-fluid d-flex"><a class="navbar-brand" href="../../index.html">LYNN WU</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
-        <div class="collapse navbar-collapse justify-content-end" id="navbarNavAltMarkup">
-          <ul class="nav navbar-nav">
-            <!--li
-            a(href='../../index.html') WORKS +
-            
-            -->
-            <li><a href="../../About/dist/index.html">ABOUT +</a></li>
-          </ul>
-        </div>
-      </div>
-    </nav>
-    <div class="all container-fluid"><img class="bg" src="./pic/banner-02-03.png">
-      <div class="info row">
-        <div class="col-lg-6 col-md-12 col-sm-12">
-          <h4>臺灣博物館APP跨渠道體驗設計 </h4>
-          <p>2021-User Experience design</p>
-        </div>
-        <div class="col rwd">
-          <h6>Role </h6>
-          <p>UX Research <br> UX Design <br> Prototyping <br> User Testing</p>
-        </div>
-        <div class="col rwd">
-          <h6>Tool/Method</h6>
-          <p>figma <br> Usability test <br> User interview</p>
-        </div>
-        <div class="col rwd">
-          <h6>Timeline </h6>
-          <p>2021 Optober-December </p>
-        </div>
-      </div>
-      <div class="section section2 row d-flex justify-content-center">
-        <div class="col-lg-8 col-md-12">
-          <h2>Overview</h2>
-          <p>從線下場域觀展者的角度出發，以使用習慣與觀展情境為基礎，結合藍芽Beacon技術為臺灣博物館設計一套跨渠道的體驗服務。從前期研究，透過觀眾路訪、跟隨並觀察目標使用族群，發現觀展者期望獲得沉浸式的觀展體驗，設計團隊以此為設計目標提出四大核心功能概念，完善使用者在臺灣博物館觀展體驗。</p>
-        </div>
-        <div class="col-lg-8 col-md-12">
-          <iframe class="video" src="https://www.youtube.com/embed/w_Seow4ueog?si=ZgGWmYps3aB7wcep" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
-        </div>
-      </div>
-      <div class="section section3 row d-flex justify-content-center">
-        <div class="col-lg-8 col-md-12">
-          <h2>Understanding the Problem</h2>
-          <p> 在科技的發展與智慧型手機的普及，博物館逐漸數位化，不再只是文物的導向而是以使用者為中心的互動體驗模式。我們須思考如何讓民眾深入的觀展，達到線上與線下跨渠道的融合，進而幫民眾在看展時，可以更有效的吸收新知，並獲得難忘的經驗。</p>
-          <p> 在分析完多家博物館app的功能，競品大多會有的功能主要有多種線上與線下導覽模式、館內地圖導引與展覽活動的資訊，台博App相較於其他競品，數位化轉型較為緩慢，功能建置上較不完全。</p><img class="pic auto" src="./pic/pic-01.jpeg">
-          <p>此外，透過訪談台博教育推廣組的人員，了解到他們對於目前館方推出的台博服務並沒有符合他們的期待，當初推出數位化服務，他們是想要讓民眾更有彈性的方式去獲取展覽資訊，但目前語音功能並沒有跟線下的展品有互動。再來他們希望台博四個分館能夠讓民眾認識，但目前的展覽與活動資訊並不足，也沒有地圖指引四個分館的位置。台博App在下載量與推廣度並不足，有下載的民眾對於app的評價也不是太順手。</p>
-          <p>因此，本專案希望優化台博app，進而提升民眾的參觀體驗。</p>
-        </div>
-      </div>
-      <div class="section section4 row d-flex justify-content-center">
-        <div class="col-lg-8 col-md-12">
-          <h2>Preliminary research</h2>
-          <h5>1. Field Survey</h5>
-          <p>實際到線下的場域透過隱匿觀察法（Fly On The Wall），來觀察幾位民眾觀展的過程並隨時記錄，之後再繪製出顧客旅程地圖，進而從中了解使用者觀展行為，並發現潛在需求。再透過線下訪談不同的利益關係人，本研究得出幾個重要的洞見。</p><img class="pic auto" src="./pic/pic-02.png"><img class="pic auto" src="./pic/pic-03.png"><br>
-<br>
-          <h5>2. User Study</h5>
-          <p>基於線下的觀察與訪談，我們將族群劃分四個象限，X軸呈現來觀展的動機與積極程度的高低；Y軸則是在觀展時對於獲取知識的期望高低。在第一象限主動學習型的族群，這類族群在學習動機與意願上很高，會主動想要嘗試更多館內的互動設施，進而獲取更多對於新知的認識；在第二象限價值導向型的族群，在觀展前並沒有對館內有什麼展覽的了解，只是剛好想來看看，但也會希望獲得新知，在第三象限路過逛逛型，他們可能路過想進來休息或是躲雨，看展學習動機很低；在第四象限佛系觀展型，有看展的目的，但是並沒有要深入的獲取知識，只是大概看過。</p>
-          <p>本研究的目標族群設定在主動學習型與價值導向型，對於看展的收穫期待很高，想要獲取更多關於博物館相關資訊，來獲取更深入的知識。</p><img class="pic auto" src="./pic/pic-04.png">
-          <p>透過以上的前期研究我們將設計目標定義為：</p>
-          <h2 class="hightlight">“ 我們如何以app幫助有看展意願的觀展者，在自主參觀時，更方便掌握館內資訊並提升觀展體驗 ”</h2>
-        </div>
-      </div>
-      <div class="section section5 row d-flex justify-content-center">
-        <div class="col-lg-8 col-md-12">
-          <h2>Solution and Prototype Design</h2>
-          <h5>Stage 1 : 首先，我們將先前觀察到的幾個較為重要的Insight轉化為本次的設計目標</h5>
-          <p>1. 事前不知道當天活動無法做時間安排 ➜ <b>讓觀展民眾在入館時能立即掌握館內資訊</b></p>
-          <p>2. 觀眾會有主要來看的展，其餘展覽靠短時間理解 ➜ <b>對於非目標展覽，能在短時間內就理解展覽內容，進而決定是否繼續逛展</b></p>
-          <p>3. 會有座位休憩，但聽到廣播說有下個活動時也會去參與，感覺有點不確定要幹嘛的情形  ➜ <b>藉由特定主題吸引，進而引導民眾參觀其它展</b></p>
-          <p>4. 因每組人會有不同的時間安排，造成想逛展的強度不同 ➜ <b>讓使用者能根據自己的節奏觀展</b></p>
-          <p>5. 被特定主題吸引進而參觀其它分館或展區 ➜ <b>推廣台博四館</b></p>
-          <p>6. 長時間缺乏刺激的靜態觀展，導致民眾吸收度低落 ➜ <b>提升觀展體驗的互動性、有趣性</b></p><br>
-          <h5>Stage 2 : 接著，再由設計目標，發展出後續的APP功能設計構想</h5><img class="pic auto" src="./pic/pic-05.png"><br>
-<br>
-<br>
-          <h5>Stage 3 : 依據設計構想所歸納出的四大核心功能，我們繪製出四大核心功能的wireframe，並且建構更完善的APP細部功能</h5><img class="pic auto" src="./pic/pic-06.jpeg"><br>
-<br>
-<br>
-          <h5>Stage 4 : 最後，依設計架構進行高擬真原型設計</h5>
-        </div>
-      </div><img class="full" src="./pic/pic-07.gif">
-      <div class="section section6 row d-flex justify-content-center">
-        <div class="col-lg-8 col-md-12">
-          <h2>Validating the designs</h2>
-          <p>本研究的測試規劃為三階段：</p>
-          <p><b>1. 前測：了解使用者參與藝文活動習慣與博物館頻率<br>2. 測試＋訪談：請使用者以「放聲思考法」分別進行三項主功能頁測試<br>3. 後測：以SUS易用性量表與NPS淨推薦指數做為參考數據</b></p>
-          <p>「測試＋訪談」根據三大主要功能頁區分為三個部分，活動展覽功能、語音導覽功能、個人頁面功能，活動展覽功能 與 個人頁面功能 以「任務測試」的方式進行，首先，我們告知使用者全程以「放聲思考法」進行測試，並且給使用者任務情境，像是「現在是下午兩點十分，你剛進來台灣博物館，這時候你打開台灣博物館app你想要看看今天有哪些活動？」等等的情境模擬，配合將使用者實際帶到台灣博物館，幫助使用者設身處地的模擬實際使用情況。透過檢核有沒有達成步驟、過程中對使用者放聲思考的觀察，與事後的詳細訪談，作為後續優化迭代的參考方向。</p><img class="pic auto" src="./pic/pic-08.png"><br>
-          <p>比較值得一提的是第二部分「語音導覽功能」的測試，由於現在是用prototype 的形式，沒有辦法使用藍芽beacon定位的功能，所以我們使用模擬科技運作的「綠野仙蹤法（Wizard of Oz experiment）」來進行測試（科技的觸發與反饋會透過人工的方式模擬給受測者），測試參與人員包含：1位受測者＋3位測試員（紀錄、模擬員、觀察員），我們準備有兩組無線耳機，一組給使用者，另一組分別給模擬觸發語音與播放語音的「模擬員」，還有在受測者旁的「觀察員」做監聽。測試過程為當使用者移動到目標展區時，「模擬員」會觸發相對應語音導覽；訊息推播的功能設定也藉由傳送line訊息的方式模擬；而使用者功能性操作，像是播放與暫停等等，會以口頭或手勢的方式告知觀察者，再由觀展者告知模擬操作員，進行暫停或播放的動作。</p><img class="pic auto" src="./pic/pic-09.png">
-          <p>目前為止，我們總共經歷了兩次測試迭代，在做完設計進行第一次測試後，有許多特別的發現，由於語音導覽對於台灣博物館是新興的導覽模式，所以在測試這種新的服務時，會發現許多新的問題，例如：目前的語音系統線上線下結合度差、使用者的觀展習慣會找相對應的字…等等，所以在二次測試之前，我們決定重新錄製語音導覽內容，以符合使用者的觀展習慣，這項迭代也在二次測試中驗證可行，也能進一步測試語音導覽的易用性。</p>
-        </div>
-      </div>
-      <div class="section section10 row d-flex justify-content-center">
-        <div class="col-lg-8 col-md-12">
-          <h2>Results and takeaways</h2>
-          <p>1. 透過隱匿觀察法（Fly on the wall）觀察使用者在博物館內的行為，讓我們更深入、更實際的洞察使用者真實行為，進而製作出有洞見的顧客旅程地圖。</p>
-          <p>2. 在觀展習慣上，許多觀展者會有一個特定的目標展覽與學習上不同程度的強弱，因而反映在我們的設計上。</p>
-          <p>3. 由於語音導覽是新興的導覽模式，因此在進行原型測試時，先進行可用性測試，再進行易用性測試，能更循序漸進的優化迭代。</p>
-          <p>4. 如果涉及科技尚未導入的設計概念，可以「綠野仙蹤法（Wizard of Oz experiment）」以人為模擬科技的方式進行測試。</p>
-        </div>
-      </div>
-      <div class="section footer container-fluid">
-        <div class="relativework row">
-          <div class="col-sm-6"><a class="next left" href="../../colorfor/dist/index.html">
-              <h1>Previous Work</h1>
-              <div class="arrow_btn"> </div></a></div>
-          <div class="col-sm-6"><a class="next right" href="../../fooftofood/dist/index.html">
-              <div class="arrow_btn"> </div>
-              <h1>Next Work </h1></a></div>
-        </div>
-        <div class="middle">
-          <h4 class="d-flex justify-content-center">Let's create together 👋</h4>
-          <div class="socialmedia d-flex justify-content-center"><a class="i fa-brands fa-facebook-f" href="https://www.facebook.com/profile.php?id=100002447347560" target="_blank"></a><a class="i fa-solid fa-envelope" href="mailto:Lynnwu830@gmail.com"></a><a class="i fa-brands fa-linkedin-in" href="https://www.linkedin.com/in/jia-ling-wu-350723192/" target="_blank"></a></div>
-        </div>
-      </div>
+<html lang="zh-Hant">
+<head>
+<title>臺灣博物館 App｜Lynn Wu</title>
+<meta name="description" content="臺灣博物館 App 跨渠道體驗設計：從觀展者的行為與情境出發，結合藍芽 Beacon 串起線上與線下的參觀體驗。">
+<meta name="title-zh" content="臺灣博物館 App｜Lynn Wu"><meta name="title-en" content="Taiwan Museum App | Lynn Wu">
+<meta name="desc-zh" content="臺灣博物館 App 跨渠道體驗設計：從觀展者的行為與情境出發，結合藍芽 Beacon 串起線上與線下的參觀體驗。"><meta name="desc-en" content="Cross-channel UX design for the National Taiwan Museum app: built around how visitors actually walk through the museum, using Bluetooth beacons to link the online and in-person visit.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0D1220">
+<link rel="icon" href="../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Noto+Sans+TC:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../../assets/lw.css">
+<script>(function(){try{var q=new URLSearchParams(location.search).get('lang'),s=localStorage.getItem('lw-lang'),l=q||s||(/^zh/i.test(navigator.language)?'zh':'en');document.documentElement.lang=l==='en'?'en':'zh-Hant'}catch(e){}})();</script>
+<script type="text/javascript">
+  (function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+  })(window, document, "clarity", "script", "r7ngzg8j4g");
+</script>
+</head>
+<body>
+<a class="skip" href="#main"><span class="zh">跳到主要內容</span><span class="en">Skip to content</span></a>
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">LYNN WU</a>
+    <ul>
+      <li><a href="../../index.html#works"><span class="zh">作品</span><span class="en">Work</span></a></li>
+      <li><a href="../../about/dist/index.html" ><span class="zh">關於我</span><span class="en">About</span></a></li>
+      <li><div class="lang" role="group" aria-label="Language / 語言">
+        <button type="button" data-lang="zh" aria-pressed="true">中</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div></li>
+    </ul>
+  </div>
+</nav>
+<main id="main">
+<header class="cs-head">
+  <div class="wrap">
+    <a class="back" href="../../index.html#works"><span class="zh">← 所有作品</span><span class="en">← All work</span></a>
+    <h1><span class="zh">臺灣博物館 App</span><span class="en">Taiwan Museum App</span></h1>
+    <p class="cs-sub"><span class="zh">臺灣博物館 App 跨渠道體驗設計</span><span class="en">Cross-channel experience design for the National Taiwan Museum</span></p>
+    <dl class="facts">
+      <div><dt><span class="zh">角色</span><span class="en">Role</span></dt><dd>UX Research<br>UX Design<br>Prototyping<br>User Testing</dd></div>
+      <div><dt><span class="zh">工具與方法</span><span class="en">Tools &amp; methods</span></dt><dd>Figma<br><span class="zh">易用性測試</span><span class="en">Usability testing</span><br><span class="zh">使用者訪談</span><span class="en">User interviews</span></dd></div>
+      <div><dt><span class="zh">時程</span><span class="en">Timeline</span></dt><dd><span class="zh">2021 年 10 月 – 12 月</span><span class="en">Oct – Dec 2021</span></dd></div>
+    </dl>
+  </div>
+</header>
+
+<div class="wrap">
+  <figure class="cs-hero"><img src="./pic/banner-02-03.png" alt="臺灣博物館 App 跨渠道體驗設計主視覺" width="4051" height="1772"></figure>
+</div>
+
+<div class="wrap cs">
+  <nav class="toc" aria-label="On this page">
+    <p><span class="zh">本頁內容</span><span class="en">On this page</span></p>
+    <ol>
+      <li><a href="#overview"><span class="zh">專案簡介</span><span class="en">Overview</span></a></li>
+      <li><a href="#problem"><span class="zh">問題定義</span><span class="en">The problem</span></a></li>
+      <li><a href="#research"><span class="zh">前期研究</span><span class="en">Research</span></a></li>
+      <li><a href="#design"><span class="zh">設計發展</span><span class="en">Design</span></a></li>
+      <li><a href="#validation"><span class="zh">設計驗證</span><span class="en">Validation</span></a></li>
+      <li><a href="#reflection"><span class="zh">結語與反思</span><span class="en">Reflection</span></a></li>
+    </ol>
+  </nav>
+
+  <article class="cs-body">
+
+    <section id="overview">
+      <h2><span class="zh">專案簡介</span><span class="en">Overview</span></h2>
+      <p class="intro"><span class="zh">從線下觀展者的角度出發，以使用習慣與觀展情境為基礎，結合藍芽 Beacon 技術，為臺灣博物館設計一套跨渠道的體驗服務。</span><span class="en">Starting from the people who actually visit the museum, and built around their habits and how they move through exhibitions, we used Bluetooth beacons to design a cross-channel experience for the National Taiwan Museum.</span></p>
+      <p><span class="zh">前期研究透過觀眾路訪、跟隨並觀察目標族群，發現觀展者期望獲得沉浸式的觀展體驗。設計團隊以此為目標，提出四大核心功能概念，完善使用者在臺灣博物館的觀展體驗。</span><span class="en">Through street interviews with visitors and by following and observing our target group, early research showed that visitors wanted a more immersive visit. With that as our goal, the team proposed four core feature concepts to round out the museum experience.</span></p>
+      <figure class="fig"><div class="media"><iframe src="https://www.youtube.com/embed/w_Seow4ueog?si=ZgGWmYps3aB7wcep" title="臺灣博物館 App 專案影片 / Taiwan Museum App project video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+        <figcaption><span class="zh">專案介紹影片</span><span class="en">Project video</span></figcaption></figure>
+    </section>
+
+    <section id="problem">
+      <h2><span class="zh">問題定義</span><span class="en">The problem</span></h2>
+      <p><span class="zh">隨著科技發展與智慧型手機普及，博物館逐漸數位化，不再只是以文物為導向，而是以使用者為中心的互動體驗。我們需要思考如何讓民眾更深入地觀展，達到線上與線下跨渠道的融合，讓民眾在看展時更有效地吸收新知，並留下難忘的經驗。</span><span class="en">As technology advances and smartphones become universal, museums are going digital, shifting from object-centred displays to interactive, visitor-centred experiences. Our question was how to help people engage more deeply, blend the online and in-person visit, and help them learn more and leave with a memorable experience.</span></p>
+      <h3><span class="zh">競品分析</span><span class="en">Competitor analysis</span></h3>
+      <p><span class="zh">分析多家博物館 App 的功能後，競品大多具備多種線上與線下導覽模式、館內地圖導引與展覽活動資訊。相較之下，台博 App 的數位化轉型較為緩慢，功能建置也較不完整。</span><span class="en">Looking across several museum apps, most offered multiple online and on-site tour modes, indoor wayfinding, and exhibition and event listings. By comparison, the NTM app had been slower to go digital and its features were less complete.</span></p>
+      <figure class="fig"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/pic-01.jpeg" alt="博物館 App 競品分析：以互動導覽模式與導引功能比較國立臺灣博物館、國立自然科學博物館、國立臺灣美術館與臺北市立美術館" loading="lazy" width="1400" height="727"></button>
+        <figcaption><span class="zh">博物館 App 競品分析：互動導覽模式 × 導引功能</span><span class="en">Museum app comparison: interactive tour modes × wayfinding features</span></figcaption></figure>
+      <h3><span class="zh">館方的期待</span><span class="en">What the museum wanted</span></h3>
+      <p><span class="zh">訪談台博教育推廣組的人員後，了解到目前館方推出的服務並不符合他們的期待。當初推出數位化服務，是希望民眾能更有彈性地獲取展覽資訊，但目前的語音功能並沒有和線下展品互動。他們也希望民眾認識台博的四個分館，但現有的展覽與活動資訊不足，也沒有地圖指引四館的位置。此外，台博 App 的下載量與推廣度不足，有下載的民眾也覺得不太順手。</span><span class="en">Interviews with NTM’s education and outreach team showed the current service fell short of what they’d hoped. They launched digital services so visitors could get exhibition information more flexibly, but the audio guide had no connection to the objects on display. They also wanted people to discover all four NTM branches, yet exhibition and event information was thin and there was no map showing where the branches were. On top of that, the app had few downloads and little promotion, and those who did download it didn’t find it easy to use.</span></p>
+      <p><span class="zh">因此，本專案希望優化台博 App，進而提升民眾的參觀體驗。</span><span class="en">So this project set out to improve the NTM app and, through it, the visitor experience.</span></p>
+    </section>
+
+    <section id="research">
+      <h2><span class="zh">前期研究</span><span class="en">Research</span></h2>
+      <ol class="steps">
+        <li><h3><span class="zh">實地觀察（Field Survey）</span><span class="en">Field survey</span></h3>
+          <p><span class="zh">實際到館內以隱匿觀察法（Fly on the Wall）觀察幾位民眾的觀展過程並隨時記錄，再繪製成顧客旅程地圖，從中了解使用者的觀展行為並發現潛在需求。接著線下訪談不同的利益關係人，得出幾個重要的洞見。</span><span class="en">We went to the museum and used fly-on-the-wall observation to follow several visitors through their visit, taking notes as we went. We turned this into a customer journey map to understand how people view exhibitions and spot unmet needs, then interviewed different stakeholders on site, which led to several key insights.</span></p>
+          <figure class="fig"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/pic-02.png" alt="館內隱匿觀察照片與觀展者顧客旅程地圖" loading="lazy" width="3829" height="1899"></button>
+            <figcaption><span class="zh">隱匿觀察與顧客旅程地圖</span><span class="en">Fly-on-the-wall observation and customer journey map</span></figcaption></figure>
+          <figure class="fig"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/pic-03.png" alt="由觀察與訪談整理出的洞見與受訪者原話" loading="lazy" width="3886" height="2013"></button>
+            <figcaption><span class="zh">從觀察與訪談整理出的洞見</span><span class="en">Insights from observation and interviews</span></figcaption></figure></li>
+        <li><h3><span class="zh">使用者研究（User Study）</span><span class="en">User study</span></h3>
+          <p><span class="zh">根據線下觀察與訪談，我們將族群劃分為四個象限：X 軸是來觀展的動機與積極程度，Y 軸是觀展時對獲取知識的期望。</span><span class="en">Based on the observations and interviews, we split visitors into four quadrants: the x-axis is how motivated and engaged they are, and the y-axis is how much they expect to learn.</span></p>
+          <dl class="pains">
+            <div><dt><span class="zh">主動學習型</span><span class="en">Active learners</span></dt>
+              <dd><span class="zh">學習動機與意願都很高，會主動嘗試更多館內互動設施，獲取更多新知。</span><span class="en">Highly motivated and eager to learn. They seek out the museum’s interactive exhibits to learn as much as they can.</span></dd></div>
+            <div><dt><span class="zh">價值導向型</span><span class="en">Value seekers</span></dt>
+              <dd><span class="zh">觀展前不太了解館內有什麼展覽，只是剛好想來看看，但也希望有所收穫。</span><span class="en">They don’t know much about what’s on beforehand and just dropped in, but still hope to come away having learned something.</span></dd></div>
+            <div><dt><span class="zh">路過逛逛型</span><span class="en">Passers-by</span></dt>
+              <dd><span class="zh">可能只是路過，進來休息或躲雨，看展學習的動機很低。</span><span class="en">They may just be passing, stepping in to rest or get out of the rain, with little interest in learning.</span></dd></div>
+            <div><dt><span class="zh">佛系觀展型</span><span class="en">Casual viewers</span></dt>
+              <dd><span class="zh">有看展的目的，但沒有要深入獲取知識，只是大概看過。</span><span class="en">They come to see an exhibition but don’t want to go deep, just a quick look around.</span></dd></div>
+          </dl>
+          <p><span class="zh">本研究的目標族群設定為主動學習型與價值導向型：他們對看展收穫的期待很高，想獲取更多博物館相關資訊，得到更深入的知識。</span><span class="en">We focused on active learners and value seekers. Both expect a lot from a visit and want more information about the museum so they can learn in more depth.</span></p>
+          <figure class="fig"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/pic-04.png" alt="觀展族群四象限：依觀展動機高低與收穫期待高低分為價值導向型、主動學習型、路過逛逛型、佛系觀展型" loading="lazy" width="735" height="440"></button>
+            <figcaption><span class="zh">觀展族群四象限</span><span class="en">Four visitor types</span></figcaption></figure></li>
+        <li><h3><span class="zh">定義設計目標</span><span class="en">Defining the design goal</span></h3>
+          <p><span class="zh">透過以上前期研究，我們將設計目標定義為：</span><span class="en">From this research, we defined our design goal as:</span></p>
+          <p class="intro"><span class="zh">「我們如何以 App 幫助有看展意願的觀展者，在自主參觀時，更方便掌握館內資訊並提升觀展體驗？」</span><span class="en">“How might we use the app to help visitors who want to explore the museum on their own find information more easily and enjoy a better visit?”</span></p></li>
+      </ol>
+    </section>
+
+    <section id="design">
+      <h2><span class="zh">設計發展</span><span class="en">Design</span></h2>
+      <ol class="steps">
+        <li><h3><span class="zh">從洞見到設計目標</span><span class="en">From insights to design goals</span></h3>
+          <p><span class="zh">首先，我們把先前觀察到的幾個重要洞見，轉化為本次的設計目標。</span><span class="en">First, we turned the most important insights from our observations into design goals.</span></p>
+          <dl class="pains">
+            <div><dt><span class="zh">入館時立即掌握館內資訊</span><span class="en">Know what’s on the moment you arrive</span></dt>
+              <dd><span class="zh">洞見：事前不知道當天有哪些活動，無法安排時間。</span><span class="en">Insight: visitors don’t know what events are on that day, so they can’t plan their time.</span></dd></div>
+            <div><dt><span class="zh">短時間理解非目標展覽</span><span class="en">Grasp other exhibitions quickly</span></dt>
+              <dd><span class="zh">洞見：觀眾會有主要來看的展，其餘展覽靠短時間理解，再決定是否繼續逛。</span><span class="en">Insight: visitors come for one main exhibition and give the rest only a few moments before deciding whether to stay.</span></dd></div>
+            <div><dt><span class="zh">以特定主題引導參觀其它展</span><span class="en">Use themes to lead people to other exhibitions</span></dt>
+              <dd><span class="zh">洞見：民眾會找座位休息，聽到廣播有下個活動也會去參與，但有點不確定要做什麼。</span><span class="en">Insight: people sit down to rest and will join the next event when it’s announced, but aren’t quite sure what to do.</span></dd></div>
+            <div><dt><span class="zh">依自己的節奏觀展</span><span class="en">Let visitors go at their own pace</span></dt>
+              <dd><span class="zh">洞見：每組人的時間安排不同，想逛展的強度也不同。</span><span class="en">Insight: every group has a different schedule and a different appetite for exploring.</span></dd></div>
+            <div><dt><span class="zh">推廣台博四館</span><span class="en">Promote all four NTM branches</span></dt>
+              <dd><span class="zh">洞見：民眾會被特定主題吸引，進而參觀其它分館或展區。</span><span class="en">Insight: a particular theme can draw people on to other branches or galleries.</span></dd></div>
+            <div><dt><span class="zh">提升觀展的互動性與趣味性</span><span class="en">Make the visit more interactive and fun</span></dt>
+              <dd><span class="zh">洞見：長時間缺乏刺激的靜態觀展，讓民眾的吸收度低落。</span><span class="en">Insight: long stretches of static, unstimulating viewing mean people take in less.</span></dd></div>
+          </dl></li>
+        <li><h3><span class="zh">發展功能構想</span><span class="en">Feature concepts</span></h3>
+          <p><span class="zh">接著，再由設計目標發展出後續的 App 功能設計構想。</span><span class="en">Next, we developed app feature concepts from these design goals.</span></p>
+          <figure class="fig"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/pic-05.png" alt="四大核心功能與對應設計目標：活動查詢、語音導覽、個人頁面、限時任務" loading="lazy" width="1400" height="1215"></button>
+            <figcaption><span class="zh">四大核心功能與對應的設計目標</span><span class="en">Four core features and the design goals behind them</span></figcaption></figure></li>
+        <li><h3><span class="zh">Wireframe 與功能架構</span><span class="en">Wireframes and feature structure</span></h3>
+          <p><span class="zh">依據設計構想歸納出的四大核心功能，我們繪製出四大核心功能的 Wireframe，並建構更完善的 App 細部功能。</span><span class="en">For the four core features that came out of the concepts, we drew wireframes and built out the app’s detailed feature set.</span></p>
+          <figure class="fig"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/pic-06.jpeg" alt="App 功能架構圖：首頁活動頁面、語音導覽、個人頁面的流程與細部功能" loading="lazy" width="1400" height="859"></button>
+            <figcaption><span class="zh">App 功能架構</span><span class="en">App feature structure</span></figcaption></figure></li>
+        <li><h3><span class="zh">高擬真原型</span><span class="en">High-fidelity prototype</span></h3>
+          <p><span class="zh">最後，依設計架構進行高擬真原型設計。</span><span class="en">Finally, we built a high-fidelity prototype based on this structure.</span></p>
+          <figure class="fig"><div class="media"><img src="./pic/pic-07.gif" alt="臺灣博物館 App 高擬真原型操作動畫" loading="lazy" width="3324" height="1440"></div>
+            <figcaption><span class="zh">高擬真原型</span><span class="en">High-fidelity prototype</span></figcaption></figure></li>
+      </ol>
+    </section>
+
+    <section id="validation">
+      <h2><span class="zh">設計驗證</span><span class="en">Validation</span></h2>
+      <p><span class="zh">測試規劃分為三階段：</span><span class="en">We planned testing in three stages:</span></p>
+      <ol class="steps">
+        <li><h3><span class="zh">前測</span><span class="en">Pre-test</span></h3>
+          <p><span class="zh">了解使用者參與藝文活動的習慣與去博物館的頻率。</span><span class="en">Learn how often participants attend arts and cultural events and visit museums.</span></p></li>
+        <li><h3><span class="zh">測試＋訪談</span><span class="en">Testing and interviews</span></h3>
+          <p><span class="zh">請使用者以放聲思考法，分別測試三項主要功能頁。</span><span class="en">Participants thought aloud as they tested each of the three main feature pages.</span></p></li>
+        <li><h3><span class="zh">後測</span><span class="en">Post-test</span></h3>
+          <p><span class="zh">以 SUS 易用性量表與 NPS 淨推薦指數作為參考數據。</span><span class="en">We used the System Usability Scale (SUS) and Net Promoter Score (NPS) as reference data.</span></p></li>
+      </ol>
+
+      <h3><span class="zh">任務測試：活動展覽與個人頁面</span><span class="en">Task tests: events &amp; exhibitions, and the profile page</span></h3>
+      <p><span class="zh">「測試＋訪談」依三大主要功能頁分為三部分：活動展覽、語音導覽、個人頁面。其中活動展覽與個人頁面以任務測試進行：先告知使用者全程以放聲思考法進行，再給予任務情境，例如「現在是下午兩點十分，你剛進來台灣博物館，這時候你打開台灣博物館 App，想看看今天有哪些活動？」。我們也把使用者實際帶到台灣博物館，幫助他們設身處地模擬實際使用情況。透過檢核是否完成步驟、觀察使用者的放聲思考，以及事後的詳細訪談，作為後續優化迭代的方向。</span><span class="en">Testing and interviews were split across the three main features: events &amp; exhibitions, the audio guide, and the profile page. Events &amp; exhibitions and the profile page were run as task tests. We asked participants to think aloud throughout, then gave them scenarios such as “It’s 2:10 pm and you’ve just walked into the National Taiwan Museum. You open the app to see what’s on today.” We also brought participants to the museum itself so they could put themselves in the real situation. Whether they completed each step, what they said while thinking aloud, and detailed follow-up interviews all fed into the next iteration.</span></p>
+      <figure class="fig"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/pic-08.png" alt="三階段測試規劃：前測問卷、測試與訪談腳本、SUS 易用性量表" loading="lazy" width="1400" height="777"></button>
+        <figcaption><span class="zh">三階段測試規劃：前測、測試＋訪談、後測</span><span class="en">Three-stage test plan: pre-test, testing and interviews, post-test</span></figcaption></figure>
+
+      <h3><span class="zh">綠野仙蹤法：測試語音導覽</span><span class="en">Wizard of Oz: testing the audio guide</span></h3>
+      <p><span class="zh">比較值得一提的是第二部分「語音導覽」的測試。由於原型無法使用藍芽 Beacon 定位，我們以模擬科技運作的綠野仙蹤法（Wizard of Oz experiment）進行測試，由人工模擬科技的觸發與回饋。</span><span class="en">The audio guide test, the second part, is worth a closer look. The prototype couldn’t use Bluetooth beacon positioning, so we ran a Wizard of Oz experiment, with people manually simulating what the technology would trigger and respond with.</span></p>
+      <p><span class="zh">參與人員包含 1 位受測者與 3 位測試員（紀錄、模擬員、觀察員）。我們準備兩組無線耳機，一組給受測者，另一組給負責觸發與播放語音的模擬員，並由在受測者旁的觀察員監聽。當受測者走到目標展區時，模擬員會觸發對應的語音導覽；訊息推播則以傳送 LINE 訊息模擬；播放、暫停等操作，受測者會以口頭或手勢告知觀察員，再由觀察員轉告模擬員執行。</span><span class="en">Each session had one participant and three facilitators: a note-taker, a simulator and an observer. We used two sets of wireless earbuds, one for the participant and one for the simulator, who triggered and played the audio, while the observer next to the participant listened in. When the participant reached a target gallery, the simulator played the matching audio. Push notifications were simulated with LINE messages. For actions like play and pause, the participant told the observer by voice or gesture, and the observer passed it on to the simulator.</span></p>
+      <figure class="fig"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/pic-09.png" alt="綠野仙蹤法測試配置：受測者、觀察員、模擬員與紀錄的分工，以及館內實測照片" loading="lazy" width="1400" height="706"></button>
+        <figcaption><span class="zh">綠野仙蹤法測試配置與館內實測</span><span class="en">Wizard of Oz setup and testing in the museum</span></figcaption></figure>
+
+      <h3><span class="zh">兩次測試迭代</span><span class="en">Two rounds of iteration</span></h3>
+      <p><span class="zh">目前為止我們共經歷兩次測試迭代。第一次測試後有許多特別的發現：語音導覽對台灣博物館來說是新興的導覽模式，測試這種新服務時發現了許多新問題，例如現有語音系統的線上線下結合度差、使用者觀展時習慣找相對應的文字等。因此在第二次測試前，我們決定重新錄製語音導覽內容，以符合使用者的觀展習慣。這項迭代在第二次測試中驗證可行，也讓我們能進一步測試語音導覽的易用性。</span><span class="en">So far we’ve been through two rounds of testing. The first round surfaced a lot: audio guides were new for the museum, and testing a new kind of service revealed new problems, such as the existing audio system being poorly tied to the physical exhibits, and visitors habitually looking for the matching text on the wall. Before the second round, we re-recorded the audio guide content to fit how people actually view exhibitions. The second round confirmed this worked and let us go on to test the audio guide’s ease of use.</span></p>
+    </section>
+
+    <section id="reflection">
+      <h2><span class="zh">結語與反思</span><span class="en">Reflection</span></h2>
+      <h3><span class="zh">隱匿觀察帶來真實洞察</span><span class="en">Quiet observation reveals real behaviour</span></h3>
+      <p><span class="zh">透過隱匿觀察法（Fly on the Wall）觀察使用者在博物館內的行為，讓我們更深入、更實際地洞察使用者的真實行為，進而製作出有洞見的顧客旅程地圖。</span><span class="en">Watching visitors fly-on-the-wall style gave us a deeper, more realistic view of how they really behave in the museum, and led to a journey map full of genuine insight.</span></p>
+      <h3><span class="zh">設計回應觀展習慣</span><span class="en">Designing for how people visit</span></h3>
+      <p><span class="zh">許多觀展者會有一個特定的目標展覽，學習意願也有強弱之分，這些都反映在我們的設計上。</span><span class="en">Many visitors come for one specific exhibition and differ in how much they want to learn, and our design reflects both.</span></p>
+      <h3><span class="zh">循序漸進地測試新服務</span><span class="en">Testing a new service step by step</span></h3>
+      <p><span class="zh">語音導覽是新興的導覽模式，因此原型測試時先進行可用性測試、再進行易用性測試，能更循序漸進地優化迭代。</span><span class="en">Because audio guides were a new kind of service, we tested whether it worked first and how easy it was second, which let us improve it one step at a time.</span></p>
+      <h3><span class="zh">以人模擬尚未導入的科技</span><span class="en">Simulating technology that isn’t there yet</span></h3>
+      <p><span class="zh">若設計概念涉及尚未導入的科技，可以用綠野仙蹤法（Wizard of Oz experiment），以人為模擬科技的方式進行測試。</span><span class="en">When a concept depends on technology that isn’t in place yet, a Wizard of Oz experiment, with people standing in for the tech, is a practical way to test it.</span></p>
+    </section>
+  </article>
+</div>
+
+<div class="wrap">
+  <a class="next" href="../../fooftofood/dist/index.html">
+    <div><span class="k"><span class="zh">下一個專案</span><span class="en">Next project</span></span><h2><span class="zh">真食記憶</span><span class="en">Food to Food</span></h2></div>
+    <div class="shot"><img src="../../fooftofood/dist/pic/f2f-02.png" alt="" loading="lazy"></div>
+  </a>
+</div>
+</main>
+
+<footer class="foot" id="contact">
+  <div class="wrap">
+    <h2><span class="zh">一起做點什麼吧 👋</span><span class="en">Let’s create together 👋</span></h2>
+    <a class="mail" href="mailto:Lynnwu830@gmail.com">Lynnwu830@gmail.com</a>
+    <div class="foot-row">
+      <span>© <span data-year>2026</span> Lynn Wu</span>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/lynn-wu-350723192/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://www.facebook.com/profile.php?id=100002447347560" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="../../about/dist/LynnResume2025.pdf" target="_blank" rel="noopener"><span class="zh">履歷</span><span class="en">Résumé</span></a></li>
+      </ul>
     </div>
-    <!-- partial-->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/skrollr/0.6.30/skrollr.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/2.0.2/anime.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.2.0/js/bootstrap.min.js"></script>
-    <script src="./script.js"></script>
-  </body>
+  </div>
+</footer>
+<script src="../../assets/lw.js"></script>
+
+</body>
 </html>

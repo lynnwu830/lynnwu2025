@@ -1,152 +1,158 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>LYNN WU | ColorFor</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.0.2/css/bootstrap.min.css">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abril+Fatface&amp;family=Fredoka+One&amp;family=Noto+Sans+TC:wght@100;400;700;900&amp;family=Squada+One&amp;display=swap">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Notable&amp;display=swap">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gidugu&amp;family=Notable&amp;display=swap">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Prata&amp;family=Roboto:wght@100;300;400;500&amp;display=swap">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@100;200;300;400;500;700;900&amp;display=swap">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
-    <script type="text/javascript">
-      (function(c,l,a,r,i,t,y){
-      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-      })(window, document, "clarity", "script", "r7ngzg8j4g");
-      
-    </script>
-    <link rel="stylesheet" href="./style.css">
-  </head>
-  <body>
-    <!-- partial:index.partial.html-->
-    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
-      <div class="container-fluid d-flex"><a class="navbar-brand" href="../../index.html">LYNN WU</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
-        <div class="collapse navbar-collapse justify-content-end" id="navbarNavAltMarkup">
-          <ul class="nav navbar-nav">
-            <!--li
-            a(href='../../index.html') WORKS +
-            
-            -->
-            <li><a href="../../About/dist/index.html">ABOUT +</a></li>
-          </ul>
-        </div>
-      </div>
-    </nav>
-    <div class="all container-fluid"><img class="bg" src="./pic/Colorfor_banner-08.png">
-      <div class="info row">
-        <div class="col-lg-6 col-md-12 col-sm-12">
-          <h4>ColorFor </h4>
-          <p>2022-UX design / Web develop</p>
-        </div>
-        <div class="col rwd">
-          <h6>Role </h6>
-          <p>UX Research <br> UX Design <br> Prototyping <br> User Testing</p>
-        </div>
-        <div class="col rwd">
-          <h6>Tool/Method</h6>
-          <p>HTML/CSS/Javascript <br> Usability test <br> User interview</p>
-        </div>
-        <div class="col rwd">
-          <h6>Timeline </h6>
-          <p>2022 March-June</p>
-        </div>
-      </div>
-      <div class="section section2 row d-flex justify-content-center">
-        <div class="col-lg-8 col-md-12">
-          <h2>Overview</h2>
-          <p>「ColorFor」是一套能夠自動為色盲使用者切換網頁配色的系統，透過最少的操作步驟，讓色盲使用者再也不需要透過自行開啟網頁色彩輔助工具，即可觀看到更加清楚的網頁色彩，讓不同色覺狀態的使用者都能有最佳的網頁觀賞體驗。</p>
-        </div>
-        <div class="col-lg-8 col-md-12">
-          <iframe class="video" src="https://www.youtube.com/embed/m1KMKI_ohVo?si=De8Vk6lDbjpf6iSM" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
-        </div>
-      </div>
-      <div class="section section3 row d-flex justify-content-center">
-        <div class="col-lg-8 col-md-12">
-          <h2>Understanding the Problem</h2>
-          <p>色彩能夠提供更多視覺線索來協助並引導使用者進行網頁瀏覽，但對於色盲使用族群而言，因他們無法分辨某些特定色相，導致在瀏覽網頁時，可能會發生內容判讀困難或是遺漏資訊等等網頁檢索問題。雖然目前有無障礙網頁指導原則針對色彩對比度進行規範，但因爲色盲者的色覺感知狀態會隨著色盲類型的不同而有差異，導致單一的配色並不適用於所有類型的色盲者。因此目前單靠此規範還不能真正有效改善色盲使用者的網頁觀看問題。目前已有許多用以提升色盲使用者網頁色彩觀看的輔助工具，大多是套用網頁色彩濾鏡的方式，但這個方式需要使用者在每次操作網頁時自行開啟設定，除了在無形中會增加使用者的網頁操作步驟，也可能對他們的使用心理造成負面影響。</p>
-          <p>基於以上問題與背景，本研究希望能夠為色盲使用者，設計一套更符合他們觀看需求的網頁色彩自動切換系統。</p>
-        </div>
-        <div class="col-lg-8 col-md-12"><img class="pic auto" src="./pic/pic-01-08.png"></div>
-      </div>
-      <div class="section section4 row d-flex justify-content-center">
-        <div class="col-lg-8 col-md-12">
-          <h2>Solution and Prototype Design</h2>
-          <p>本研究提出了一套能夠為使用者自動切換合適網頁配色的系統，此系統由兩部分組成，分別是具有篩檢使用者色覺狀態的創新網頁驗證碼，以及合適不同色盲類型的網頁前端色版設計，以下將分為兩部分進行說明。</p>
-        </div>
-        <div class="col-lg-8 col-md-12"><img class="pic auto" src="./pic/Colorfor_pic3-02-07.png"></div>
-      </div>
-      <div class="section section5 row d-flex justify-content-between">
-        <div class="col-lg-3 col-md-12">
-          <h5>1. 結合色盲篩檢功能的驗證碼</h5>
-          <p> 會選擇驗證碼作為篩檢使用者色盲類型的機制，是考量到驗證碼的出現情境與判讀方式，再加上使用者對他的操作方式是熟悉的，因此我將色盲檢測版的設計樣式與驗證碼結合，在不知不覺中，將篩檢色盲的功能藏在之中。透過線上色盲模擬濾鏡，可以看到在4種不同色覺狀態下，驗證碼可以得出4組不同的答案。</p>
-        </div>
-        <div class="col-lg-8 col-md-12"><img class="pic auto" src="./pic/pic-03.gif"></div>
-      </div>
-      <div class="section section6 row d-flex justify-content-between">
-        <div class="col-lg-3 col-md-12">
-          <h5>2. 合適於不同色盲類型的網頁配色</h5>
-          <p> 本專案參考CUD色彩設計建議指南當中對於不同種色盲者的選色建議，並透過線上色盲模擬濾鏡，以trail-and-error的方式，針對網頁當中各種以色彩做為視覺提示的部分，找出各類型色盲使用者可能產生判讀問題的點，進而為不同種的色盲使用者調整更符合他們觀看的網頁配色，最後再以CSS :root的方式將4套色彩配置整合到網頁前端中。</p>
-        </div>
-        <div class="col-lg-8 col-md-12"><img class="pic" src="./pic/pic-04-10.png"></div>
-      </div>
-      <div class="section section7 row d-flex justify-content-center">
-        <div class="col-lg-8 col-md-12">
-          <h2 class="hightlight">“ 結合以上的兩個設計，就是本研究所提出完整的「自動色彩切換」系統 ”</h2>
-        </div>
-      </div>
-      <div class="section section8 row d-flex justify-content-center">
-        <div class="col-lg-8 col-md-12">
-          <h5>自動色彩切換系統流程</h5>
-          <p>使用者在進入網頁入口時，透過輸入網頁驗證碼，就可以在驗證真人身份的同時也能判別出其色盲類型，接著系統就可以依據判別出的使用者色盲類型，自動為他將接著觀看到的頁面套用合適他觀看的配色，在本次專案中，是以台灣鐵路網頁作為prototype來呈現本系統的效果。</p>
-        </div>
-        <div class="col-lg-8 col-md-12"><img class="pic auto" src="./pic/pic_flow.jpg"></div>
-      </div>
-      <div class="section section9 row d-flex justify-content-center">
-        <div class="col-lg-8 col-md-12">
-          <h2>Validating the designs</h2>
-          <p>本研究透過易用性測試實驗與質性訪談，最後再藉由SUS系統易用性問卷，瞭解整體系統的效益。由於色盲使用者屬於易受傷害族群，因此本專案首先邀請一般正常視覺的使用者共計36位，請他們透過線上色盲模擬濾鏡，來模擬觀看色盲使用者的操作畫面。最後再邀請到3位真實的色盲使用者，來驗證真實使用者的使用經驗與感受。</p>
-        </div>
-        <div class="col-lg-8 col-md-12"></div>
-      </div><img class="full auto" src="./pic/pic-05-11.png">
-      <div class="section section10 row d-flex justify-content-center">
-        <div class="col-lg-8 col-md-12">
-          <h2>Results and takeaways</h2>
-          <p>本設計榮獲2022【放視大賞—軟體內容組】最佳原創</p>
-          <h5>1. 本研究提出一套能夠提升色盲使用者網頁可及性的自動化系統</h5>
-          <p>使用者對於本系統整體操作時的易用性主觀感受良好，他們認為本系統的操作步驟簡單，且幾乎是不需要有什麼學習性的，並且認為這是一套創新，但同時也很實用與值得信賴的系統。</p><br>
-          <h5>2. 色盲使用者在使用本套系統下的網頁任務達成度相較於開啟一般網頁濾鏡提升了30%</h5>
-          <p>本系統對於三種類型的色覺障礙使用者的網頁可及性的提升皆有幫助，其中對於全色盲使用者來說提升的效率最大，而對黃藍色盲使用者最小，但三種色覺障礙使用者透過本系統的介面皆能夠達到一樣好的任務完成度。</p><br>
-          <h5>3. 色覺驗證碼的可行性 </h5>
-          <p>對使用者而言，色覺驗證碼的型態他們並沒有察覺到太大異樣，他們主觀感受上認為色覺驗證碼就只是一種需要稍微再多花心力的普通驗證碼，並且是能夠接受在一般網頁中出現這種驗證碼樣式。</p><br>
-          <h5>4. 改善色盲使用者的網頁操作體驗</h5>
-          <p>3位實際色盲使用者的操作結果與36位套用色盲模擬濾鏡的正常使用者的操作結果大致相符，網頁操作效率的部分皆有明顯提升。透過此系統的存在，除了能夠提升色盲使用者的網頁可及性，更可以照顧到他們的心理感受。</p>
-        </div>
-      </div>
-      <div class="section footer container-fluid">
-        <div class="relativework row">
-          <div class="col-sm-6"><a class="next left" href="../../ick/dist/index.html">
-              <h1>Previous Work</h1>
-              <div class="arrow_btn"> </div></a></div>
-          <div class="col-sm-6"><a class="next right" href="../../taiwanmuseum/dist/index.html">
-              <div class="arrow_btn"> </div>
-              <h1>Next Work</h1></a></div>
-        </div>
-        <div class="middle">
-          <h4 class="d-flex justify-content-center">Let's create together 👋</h4>
-          <div class="socialmedia d-flex justify-content-center"><a class="i fa-brands fa-facebook-f" href="https://www.facebook.com/profile.php?id=100002447347560" target="_blank"></a><a class="i fa-solid fa-envelope" href="mailto:Lynnwu830@gmail.com"></a><a class="i fa-brands fa-linkedin-in" href="https://www.linkedin.com/in/jia-ling-wu-350723192/" target="_blank"></a></div>
-        </div>
-      </div>
+<html lang="zh-Hant">
+<head>
+<title>ColorFor｜Lynn Wu</title>
+<meta name="description" content="ColorFor：自動為色盲使用者切換網頁配色的系統，榮獲 2022 放視大賞軟體內容組最佳原創。">
+<meta name="title-zh" content="ColorFor｜Lynn Wu"><meta name="title-en" content="ColorFor | Lynn Wu">
+<meta name="desc-zh" content="ColorFor：自動為色盲使用者切換網頁配色的系統，榮獲 2022 放視大賞軟體內容組最佳原創。"><meta name="desc-en" content="ColorFor: a system that automatically switches web colors for color-blind users. Best Original, Software Content, Vision Get Wild 2022.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0D1220">
+<link rel="icon" href="../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Noto+Sans+TC:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../../assets/lw.css">
+<script>(function(){try{var q=new URLSearchParams(location.search).get('lang'),s=localStorage.getItem('lw-lang'),l=q||s||(/^zh/i.test(navigator.language)?'zh':'en');document.documentElement.lang=l==='en'?'en':'zh-Hant'}catch(e){}})();</script>
+<script type="text/javascript">
+  (function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+  })(window, document, "clarity", "script", "r7ngzg8j4g");
+</script>
+</head>
+<body>
+<a class="skip" href="#main"><span class="zh">跳到主要內容</span><span class="en">Skip to content</span></a>
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">LYNN WU</a>
+    <ul>
+      <li><a href="../../index.html#works"><span class="zh">作品</span><span class="en">Work</span></a></li>
+      <li><a href="../../about/dist/index.html" ><span class="zh">關於我</span><span class="en">About</span></a></li>
+      <li><div class="lang" role="group" aria-label="Language / 語言">
+        <button type="button" data-lang="zh" aria-pressed="true">中</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div></li>
+    </ul>
+  </div>
+</nav>
+<main id="main">
+<header class="cs-head">
+  <div class="wrap">
+    <a class="back" href="../../index.html#works"><span class="zh">← 所有作品</span><span class="en">← All work</span></a>
+    <h1>ColorFor</h1>
+    <p class="cs-sub"><span class="zh">為色盲使用者自動切換網頁配色的系統</span><span class="en">A system that automatically adapts web colors for color-blind users</span></p>
+    <dl class="facts">
+      <div><dt><span class="zh">角色</span><span class="en">Role</span></dt><dd>UX Research<br>UX Design<br>Prototyping<br>User Testing</dd></div>
+      <div><dt><span class="zh">工具與方法</span><span class="en">Tools &amp; methods</span></dt><dd>HTML/CSS/JavaScript<br><span class="zh">易用性測試<br>使用者訪談</span><span class="en">Usability testing<br>User interviews</span></dd></div>
+      <div><dt><span class="zh">時程</span><span class="en">Timeline</span></dt><dd><span class="zh">2022 年 3 月 – 6 月</span><span class="en">Mar – Jun 2022</span></dd></div>
+    </dl>
+  </div>
+</header>
+
+<div class="wrap">
+  <figure class="cs-hero"><img src="./pic/colorfor_banner-08.png" alt="ColorFor 自動色彩切換系統主視覺" width="3072" height="1346"></figure>
+</div>
+
+<div class="wrap cs">
+  <nav class="toc" aria-label="On this page">
+    <p><span class="zh">本頁內容</span><span class="en">On this page</span></p>
+    <ol>
+      <li><a href="#overview"><span class="zh">專案簡介</span><span class="en">Overview</span></a></li>
+      <li><a href="#problem"><span class="zh">問題背景</span><span class="en">The problem</span></a></li>
+      <li><a href="#solution"><span class="zh">解決方案</span><span class="en">Solution</span></a></li>
+      <li><a href="#validation"><span class="zh">設計驗證</span><span class="en">Validation</span></a></li>
+      <li><a href="#results"><span class="zh">成果與收穫</span><span class="en">Results</span></a></li>
+    </ol>
+  </nav>
+
+  <article class="cs-body">
+
+    <section id="overview">
+      <h2><span class="zh">專案簡介</span><span class="en">Overview</span></h2>
+      <p class="intro"><span class="zh">「ColorFor」是一套能自動為色盲使用者切換網頁配色的系統。只需最少的操作步驟，色盲使用者不必再自行開啟色彩輔助工具，就能看到更清楚的網頁色彩，讓不同色覺狀態的使用者都有最好的瀏覽體驗。</span><span class="en">ColorFor is a system that automatically switches a website’s colors for color-blind users. With as few steps as possible, they get clearer colors without turning on an accessibility tool themselves, so people with any type of color vision get the best possible browsing experience.</span></p>
+      <p><span class="zh">本設計榮獲 2022 放視大賞軟體內容組最佳原創。</span><span class="en">The project won Best Original in the Software Content category at Vision Get Wild 2022.</span></p>
+      <figure class="fig"><div class="media"><iframe src="https://www.youtube.com/embed/m1KMKI_ohVo?si=De8Vk6lDbjpf6iSM" title="ColorFor 專案影片 / ColorFor project video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></figure>
+    </section>
+
+    <section id="problem">
+      <h2><span class="zh">問題背景</span><span class="en">The problem</span></h2>
+      <p><span class="zh">色彩能提供更多視覺線索，協助並引導使用者瀏覽網頁。但色盲使用者無法分辨某些特定色相，瀏覽時可能出現內容判讀困難、遺漏資訊等問題。</span><span class="en">Color gives people visual cues that guide them through a website. But color-blind users can’t tell certain hues apart, so they may misread content or miss information altogether.</span></p>
+      <p><span class="zh">雖然無障礙網頁指導原則對色彩對比度有所規範，但色盲者的色覺感知會因色盲類型而不同，單一配色並不適用於所有類型的色盲者，因此單靠這項規範還無法真正改善色盲使用者的觀看問題。</span><span class="en">Web accessibility guidelines do set rules for color contrast, but color perception differs by type of color blindness, and no single palette works for everyone. Guidelines alone don’t really solve the problem.</span></p>
+      <p><span class="zh">目前已有許多提升網頁色彩辨識的輔助工具，大多是套用網頁色彩濾鏡，但使用者每次瀏覽網頁都得自行開啟設定，不僅無形中增加操作步驟，也可能對使用心理造成負面影響。</span><span class="en">Many assistive tools already exist, and most apply a color filter to the page. But users have to switch them on every time they browse, which quietly adds steps and can also take an emotional toll.</span></p>
+      <p><span class="zh">基於以上背景，我希望為色盲使用者設計一套更符合觀看需求、能自動切換網頁色彩的系統。</span><span class="en">With that in mind, I set out to design a system that switches web colors automatically and fits how color-blind users actually see.</span></p>
+      <figure class="fig"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/pic-01-08.png" alt="色盲使用者瀏覽網頁時遇到的問題與研究背景" loading="lazy" width="3197" height="1837"></button>
+        <figcaption><span class="zh">問題背景</span><span class="en">Problem background</span></figcaption></figure>
+    </section>
+
+    <section id="solution">
+      <h2><span class="zh">解決方案</span><span class="en">Solution</span></h2>
+      <p><span class="zh">我提出一套能自動為使用者切換合適網頁配色的系統，由兩部分組成：能篩檢使用者色覺狀態的創新網頁驗證碼，以及適合不同色盲類型的網頁前端色版設計。</span><span class="en">I proposed a system that automatically switches to a suitable palette for each user. It has two parts: a new kind of CAPTCHA that screens the user’s color vision, and front-end palettes designed for different types of color blindness.</span></p>
+      <figure class="fig"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/colorfor_pic3-02-07.png" alt="系統架構：色覺驗證碼與多套網頁色版" loading="lazy" width="2363" height="1018"></button>
+        <figcaption><span class="zh">系統的兩大組成</span><span class="en">The two parts of the system</span></figcaption></figure>
+      <ol class="steps">
+        <li><h3><span class="zh">結合色盲篩檢功能的驗證碼</span><span class="en">A CAPTCHA that screens for color blindness</span></h3>
+          <p><span class="zh">選擇驗證碼作為篩檢色盲類型的機制，是考量到驗證碼的出現情境與判讀方式，而且使用者對它的操作已經很熟悉。因此我把色盲檢測圖的樣式與驗證碼結合，在不知不覺中把篩檢功能藏在其中。透過線上色盲模擬濾鏡可以看到，在 4 種不同色覺狀態下，驗證碼會得出 4 組不同的答案。</span><span class="en">I chose the CAPTCHA as the screening mechanism because of where it appears and how it’s read, and because users already know how to use one. I merged the look of a color-blindness test plate into the CAPTCHA, so screening happens without users noticing. Viewed through color-blindness simulation filters, the same CAPTCHA reads as 4 different answers under 4 types of color vision.</span></p>
+          <figure class="fig"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/pic-03.gif" alt="色覺驗證碼在四種色覺狀態下呈現不同答案的動態展示" loading="lazy" width="2828" height="1872"></button>
+            <figcaption><span class="zh">色覺驗證碼在 4 種色覺狀態下的答案</span><span class="en">The color-vision CAPTCHA under 4 types of color vision</span></figcaption></figure></li>
+        <li><h3><span class="zh">適合不同色盲類型的網頁配色</span><span class="en">Palettes for each type of color blindness</span></h3>
+          <p><span class="zh">參考 CUD 色彩通用設計指南中針對不同色盲者的選色建議，並透過線上色盲模擬濾鏡以 trial-and-error 的方式，逐一檢查網頁中以色彩作為視覺提示的部分，找出各類型色盲使用者可能判讀錯誤的地方，再為他們調整更合適的配色。最後以 CSS :root 的方式把 4 套色彩配置整合到網頁前端。</span><span class="en">Using the color recommendations for each type of color blindness in the CUD (Color Universal Design) guidelines, I went through every place the page uses color as a cue, testing by trial and error with simulation filters to find where each group might misread it, then adjusted the colors to suit them. Finally, I built the 4 palettes into the front end with CSS :root variables.</span></p>
+          <figure class="fig"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/pic-04-10.png" alt="針對不同色盲類型調整的四套網頁配色" loading="lazy" width="2363" height="1773"></button>
+            <figcaption><span class="zh">4 套適合不同色覺狀態的網頁配色</span><span class="en">Four palettes for different types of color vision</span></figcaption></figure></li>
+      </ol>
+      <p class="intro"><span class="zh">結合這兩個設計，就是完整的「自動色彩切換」系統。</span><span class="en">Together, these two pieces make up the complete automatic color-switching system.</span></p>
+      <h3><span class="zh">自動色彩切換系統流程</span><span class="en">How the system works</span></h3>
+      <p><span class="zh">使用者進入網站時輸入驗證碼，系統在驗證真人身分的同時，也能判別出他的色盲類型，接著自動為之後瀏覽的頁面套用適合的配色。這次以台灣鐵路網站作為 prototype，呈現系統的效果。</span><span class="en">When users arrive on the site and enter the CAPTCHA, the system confirms they’re human and identifies their type of color blindness at the same time. It then applies a suitable palette to every page they visit next. For the prototype, I used the Taiwan Railway website to show the system in action.</span></p>
+      <figure class="fig"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/pic_flow.jpg" alt="自動色彩切換系統流程圖，以台鐵網站為例" loading="lazy" width="1671" height="1886"></button>
+        <figcaption><span class="zh">自動色彩切換系統流程（以台鐵網站 prototype 為例）</span><span class="en">System flow, shown on the Taiwan Railway prototype</span></figcaption></figure>
+    </section>
+
+    <section id="validation">
+      <h2><span class="zh">設計驗證</span><span class="en">Validation</span></h2>
+      <p><span class="zh">我透過易用性測試實驗與質性訪談，最後再以 SUS 系統易用性問卷了解整體系統的效益。由於色盲使用者屬於易受傷害族群，首先邀請 36 位視覺正常的使用者，透過線上色盲模擬濾鏡模擬色盲使用者看到的畫面進行操作；最後再邀請 3 位真實的色盲使用者，驗證實際的使用經驗與感受，共 39 位參與者。</span><span class="en">I evaluated the system with usability experiments and qualitative interviews, followed by the SUS (System Usability Scale) questionnaire. Because color-blind users are a vulnerable group, I first invited 36 participants with typical color vision to complete tasks through color-blindness simulation filters. I then invited 3 color-blind users to check the real experience, for 39 participants in total.</span></p>
+      <figure class="fig"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/pic-05-11.png" alt="易用性測試實驗設計與結果" loading="lazy" width="4050" height="1772"></button>
+        <figcaption><span class="zh">易用性測試實驗</span><span class="en">Usability experiment</span></figcaption></figure>
+    </section>
+
+    <section id="results">
+      <h2><span class="zh">成果與收穫</span><span class="en">Results</span></h2>
+      <p><span class="zh">本設計榮獲 2022 放視大賞軟體內容組最佳原創。</span><span class="en">ColorFor won Best Original, Software Content, at Vision Get Wild 2022.</span></p>
+      <h3><span class="zh">提升色盲使用者網頁可及性的自動化系統</span><span class="en">An automated system that makes the web more accessible for color-blind users</span></h3>
+      <p><span class="zh">使用者對整體操作的易用性主觀感受良好，認為操作步驟簡單、幾乎不需要學習，也認為這是一套創新、同時實用且值得信賴的系統。</span><span class="en">Participants rated the overall usability well. They found the steps simple, with almost nothing to learn, and saw it as innovative yet practical and trustworthy.</span></p>
+      <h3><span class="zh">任務達成度比一般網頁濾鏡提升 30%</span><span class="en">30% higher task completion than a standard color filter</span></h3>
+      <p><span class="zh">系統對三種類型的色覺障礙使用者都有幫助：對全色盲使用者的提升最大，對黃藍色盲使用者最小，但三種使用者透過本系統都能達到一樣好的任務完成度。</span><span class="en">The system helped all three types of color vision deficiency. The gain was largest for users with total color blindness and smallest for blue-yellow color blindness, yet all three groups reached the same high level of task completion.</span></p>
+      <h3><span class="zh">色覺驗證碼的可行性</span><span class="en">The color-vision CAPTCHA works</span></h3>
+      <p><span class="zh">使用者並沒有察覺色覺驗證碼有什麼明顯異樣，主觀上認為它只是稍微需要多花一點心力的普通驗證碼，也能接受一般網頁出現這種驗證碼。</span><span class="en">Users didn’t notice anything unusual about the CAPTCHA. To them it was just a regular CAPTCHA that took a little more effort, and they were fine with seeing it on everyday websites.</span></p>
+      <h3><span class="zh">改善色盲使用者的網頁操作體驗</span><span class="en">A better browsing experience for color-blind users</span></h3>
+      <p><span class="zh">3 位色盲使用者的操作結果，與 36 位套用色盲模擬濾鏡的一般使用者大致相符，網頁操作效率都有明顯提升。這套系統除了能提升色盲使用者的網頁可及性，也更能照顧他們的心理感受。</span><span class="en">Results from the 3 color-blind users broadly matched those of the 36 participants using simulation filters, with clear gains in efficiency. Beyond making the web more accessible, the system is also kinder to how color-blind users feel.</span></p>
+    </section>
+  </article>
+</div>
+
+<div class="wrap">
+  <a class="next" href="../../taiwanmuseum/dist/index.html">
+    <div><span class="k"><span class="zh">下一個專案</span><span class="en">Next project</span></span><h2><span class="zh">臺灣博物館 App</span><span class="en">Taiwan Museum App</span></h2></div>
+    <div class="shot"><img src="../../taiwanmuseum/dist/pic/homepage_02.png" alt="" loading="lazy"></div>
+  </a>
+</div>
+</main>
+
+<footer class="foot" id="contact">
+  <div class="wrap">
+    <h2><span class="zh">一起做點什麼吧 👋</span><span class="en">Let’s create together 👋</span></h2>
+    <a class="mail" href="mailto:Lynnwu830@gmail.com">Lynnwu830@gmail.com</a>
+    <div class="foot-row">
+      <span>© <span data-year>2026</span> Lynn Wu</span>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/lynn-wu-350723192/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://www.facebook.com/profile.php?id=100002447347560" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="../../about/dist/LynnResume2025.pdf" target="_blank" rel="noopener"><span class="zh">履歷</span><span class="en">Résumé</span></a></li>
+      </ul>
     </div>
-    <!-- partial-->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/skrollr/0.6.30/skrollr.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/2.0.2/anime.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.2.0/js/bootstrap.min.js"></script>
-    <script src="./script.js"></script>
-  </body>
+  </div>
+</footer>
+<script src="../../assets/lw.js"></script>
+
+</body>
 </html>

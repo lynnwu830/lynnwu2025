@@ -1,197 +1,188 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>LYNN WU | AiH Design System</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.0.2/css/bootstrap.min.css">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abril+Fatface&amp;family=Fredoka+One&amp;family=Noto+Sans+TC:wght@100;400;700;900&amp;family=Squada+One&amp;display=swap">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Notable&amp;display=swap">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gidugu&amp;family=Notable&amp;display=swap">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Prata&amp;family=Roboto:wght@100;300;400;500&amp;display=swap">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@100;200;300;400;500;700;900&amp;display=swap">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.0/css/all.min.css">
-    <script type="text/javascript">
-      (function(c,l,a,r,i,t,y){
-      c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-      t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-      y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-      })(window, document, "clarity", "script", "r7ngzg8j4g");
-      
-    </script>
-    <link rel="stylesheet" href="./style.css">
-  </head>
-  <body>
-    <!-- partial:index.partial.html-->
-    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
-      <div class="container-fluid d-flex"><a class="navbar-brand" href="../../index.html">LYNN WU</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
-        <div class="collapse navbar-collapse justify-content-end" id="navbarNavAltMarkup">
-          <ul class="nav navbar-nav">
-            <!--li
-            a(href='../../index.html') WORKS +
-            
-            -->
-            <li><a href="../../About/dist/index.html">ABOUT +</a></li>
-          </ul>
-        </div>
-      </div>
-    </nav>
-    <div class="all container-fluid"><img class="bg" src="./pic/banner.png">
-      <div class="info row">
-        <div class="col-lg-6 col-md-12 col-sm-12">
-          <h4>AiH Design System </h4>
-          <p>Design System Planning & Execution</p>
-        </div>
-        <div class="col rwd">
-          <h6>Role </h6>
-          <p>Project Owner</p>
-        </div>
-        <div class="col rwd">
-          <h6>Tool/Method</h6>
-          <p>Figma <br> Design token <br> UI documentation</p>
-        </div>
-        <div class="col rwd">
-          <h6>Timeline </h6>
-          <p>2024 Aug.- 2025 Mar.</p>
-        </div>
-      </div>
-      <div class="section section2 row d-flex justify-content-center">
-        <div class="col-lg-8 col-md-12">
-          <h2>Overview</h2>
-          <p>為了幫研華智慧醫療產品打造一致、可延展的設計語言，我們於2024年6月開始啟動設計系統建置，目標為設計一套符合醫療場景需求、具彈性擴展性的 UI Design System。</p>
-          <h5>✅ 建立設計系統基礎視覺樣式，支援 RWD 與 Dark Mode</h5>
-          <h5>✅ 完成27種基礎元件（含 Button、Input、Dialog 等）</h5>
-          <h5>✅ 初版設計系統已導入2個新專案，提升設計與開發一致性</h5>
-        </div>
-        <!--.col-lg-8.col-md-12
-        img.pic.auto(src="./pic/noneimage.png")
-        
-        
-        -->
-      </div>
-      <div class="section section3 row d-flex justify-content-center">
-        <div class="col-lg-8 col-md-12">
-          <h2>專案啟動背景</h2>
-          <p>研華智慧醫療產品橫跨病房、診間、手術室等多元場域，裝置尺寸與操作情境各異，加上醫院客製化需求高，導致歷來產品風格不一、元件繁雜，且缺乏專責前端樣式維護團隊，使 UI 難以統一與延續。</p>
-          <p>為解決設計樣式碎片化問題，並提升設計與開發效率，我主導規劃並建置 AiH 專屬設計系統，期望作為產品設計的共同語言，建立可延續的設計架構。</p>
-        </div>
-        <!--.col-lg-8.col-md-12
-        img.pic.auto(src="./pic/noneimage.png")
-        
-        -->
-      </div>
-      <div class="section section4 row d-flex justify-content-center">
-        <div class="col-lg-8 col-md-12">
-          <h2>建置歷程</h2>
-          <p>為了建立一套實用且能長期維護的設計系統，我們從盤點現況開始，整理現有產品的元件與樣式，同時參考其他設計系統的架構邏輯，逐步建立出一套適合團隊的系統規則與視覺基礎。這個過程不只是釐清過去的使用方式，也是在為未來的擴充與共用做好準備。</p>
-        </div>
-        <div class="col-lg-8 col-md-12">
-          <h5>Step 1 前期研究與系統規劃</h5>
-          <p> 1. 參考多套主流設計系統（Material Design、Ant Design、IBM、Atlassian），從命名邏輯、分類方式、應用模式進行分析，萃取適合 AiH 系列產品的元件架構與命名邏輯。</p>
-          <p> 2. 因應產品橫跨不同尺寸裝置，評估後決定設計系統以「Web 裝置」為起點，後續再依此延伸 Kiosk、Whiteboard 等大型裝置。</p>
-        </div>
-        <div class="col-lg-8 col-md-12"><img class="pic auto" src="./pic/各家系統比較.png">
-          <p class="caption">▲ 比較各家設計系統的建置邏輯</p><br>
-<br><img class="pic auto" src="./pic/framework.png">
-          <p class="caption">▲ AiH 設計系統架構分為基礎樣式(Foundation)+搭配不同裝置元件庫(Library)以進行維護</p><br>
-<br>
-<br>
-        </div>
-        <div class="col-lg-8 col-md-12">
-          <h5>Step 2 建立基礎視覺樣式</h5>
-          <p> 1. 定調風格為「簡潔、中性、親和」，以藍白低彩度為主，避免過度裝飾，聚焦資訊傳遞與狀態提示，提升醫療場域的判讀效率。</p>
-          <p> 2. 視覺基礎項目建置內容：
-            <li>色彩：制定色彩應用規範與色彩 Token 命名架構，納入 Dark Mode 設計。</li>
-            <li>圖標：統一圖標繪製風格，改採圓角、線性樣式。</li>
-            <li>字體：彙整各產品字體樣式並標準化。</li>
-            <li>RWD 斷點：訂定 Web 介面之大中小尺寸斷點佈局規範。</li>
-          </p>
-        </div>
-        <div class="col-lg-8 col-md-12"><img class="pic" src="./pic/樣式.png">
-          <p class="caption">▲ Color token 基礎樣式表，支援light mode/ dark mode</p><br>
-<br>
-<br>
-        </div>
-        <div class="col-lg-8 col-md-12">
-          <h5>Step 3 元件盤點與命名定義</h5>
-          <p> 1. 透過設計團隊貼標工作坊統整命名歧異，達成元件命名共識。</p>
-          <p> 2. 依據產品對應裝置進行元件盤點，建立元件使用總表，並依元件組成層級（基礎 → 複合）分為五階段建置。</p>
-        </div>
-        <div class="col-lg-8 col-md-12"><img class="pic auto" src="./pic/貼標.png">
-          <p class="caption">▲ 元件貼標工作坊</p><br>
-<br><img class="pic auto" src="./pic/盤點清單.png">
-          <p class="caption">▲ 各產品的元件使用現況</p><br>
-<br>
-<br>
-        </div>
-        <div class="col-lg-8 col-md-12">
-          <h5>Step 4 元件變體與規範設計</h5>
-          <p>1. 製作設計系統元件時，元件複用性為我們最主要的考量，盡量以簡單的元件變體來包含現有元件的應用樣式；在變體的分類上，以目前我們現有的元件應用方式為主，但同時也會參考其他主流設計系統的變體組成邏輯，來讓新元件更方便使用。</p>
-          <p>2. 使用規範上，會根據現有的使用情境，歸納出元件的建議使用指南與限制，確保各元件在不同情境與不同設計師的使用下，能保有一致的操作體驗。</p>
-        </div>
-        <div class="col-lg-8 col-md-12"><img class="pic auto" src="./pic/流程.png">
-          <p class="caption">▲ 元件建置與設計文欓撰寫過程</p><br>
-<br> 
-<br>
-        </div>
-        <div class="col-lg-8 col-md-12">
-          <h5>Step 5 初版導入與應用成效</h5>
-          <p> 目前初版AiH設計系統已導入近期2項新專案，開發端對Color Token特別有感，有助於前端樣式維護；設計端則透過元件共用減少重工，提升作業效率與產出一致性。</p>
-        </div>
-        <div class="col-lg-8 col-md-12"><img class="pic auto" src="./pic/黑白模式.png">
-          <p class="caption">▲ AiH 新版設計系統</p>
-        </div>
-      </div>
-      <div class="section section7 row d-flex justify-content-center">
-        <div class="col-lg-8 col-md-12">
-          <h2 class="hightlight">“ 設計系統並非一次性專案，而是持續演進的架構工具 ”</h2>
-        </div>
-      </div>
-      <div class="section section8 row d-flex justify-content-center">
-        <div class="col-lg-8 col-md-12">
-          <h2>後續優化與維護方向</h2>
-          <p>與內部設計團隊以及開發團隊討論後，預期後續的優化方向包括：</p>
-          <h5>1. 元件共用平台建置：</h5>
-          <p>評估導入 Zeroheight 或 Storybook，提升設計與開發雙方對元件規範的共識與可視性。</p>
-          <h5>2. 延伸Library至大型裝置應用：</h5>
-          <p>以 Web 元件為基礎擴展至 Kiosk、Whiteboard 等場域，依據操作特性進行模組化與調整。</p>
-          <h5>3. 與前端協作建立元件開發流程：</h5>
-          <p>包含 token 對應、命名規則、狀態邏輯等，確保設計標準能準確落實於產品開發中。</p>
-          <h5>4. 逐一將現有產品置換為新元件：</h5>
-          <p>目前預計透過產品定期維護與功能迭代的時機點，將舊有樣式分批置換為新元件。</p>
-        </div>
-      </div>
-      <div class="section section10 row d-flex justify-content-center">
-        <div class="col-lg-8 col-md-12">
-          <h2>反思與挑戰</h2>
-          <p>本次建置設計系統的過程，對我來說不單是將元件整理好而已，而是一次從混亂中收斂出清晰規則的練習。從一開始的討論、整理、磨合，到設計系統逐漸落地成形，我漸漸體會到「對齊」不只是設計稿的一致，更是跨角色溝通與決策的過程。在有限的資源中建構這樣一個的系統，過程中有過各種嘗試與碰撞，以下是最令我印象深刻的兩個挑戰。</p>
-          <h5>1. 想建置一本包山包海跨裝置的設計系統：</h5>
-          <p>一開始我們想著要將現有各個裝置的元件都收錄在這本設計系統當中，但經過幾次的討論與整併後，發現不同裝置的元件尺寸與應用方式差異太大，硬是要整併於一本只會讓設計系統過於龐大且不易使用，因此最終決定先從最基本通用型的網頁版裝置開始，之後其他裝置(Kiosk, Whiteboard)會再以目前的元件為基礎，發展出獨立的library。</p><br>
-          <h5>2. 導入開發流程需雙向溝通：</h5>
-          <p>最大的挑戰，也是最重要的步驟，就是說服前端工程師配合導入我們的設計系統，因此在設計系統開始建置之前，我們有先訪談前端開發團隊在查看設計稿、製作設計元件的方式，也事先研究過導入設計系統對於前端開發的一些好處，嘗試站在開發端的角度，說服他們導入設計系統。</p><br>
-        </div>
-      </div>
-      <div class="section footer container-fluid">
-        <div class="relativework row">
-          <div class="col-sm-6"><a class="next left" href="">
-              <h1>Previous Work</h1>
-              <div class="arrow_btn"> </div></a></div>
-          <div class="col-sm-6"><a class="next right" href="../../ick/dist/index.html">
-              <div class="arrow_btn"> </div>
-              <h1>Next Work </h1></a></div>
-        </div>
-        <div class="middle">
-          <h4 class="d-flex justify-content-center">Let's create together 👋</h4>
-          <div class="socialmedia d-flex justify-content-center"><a class="i fa-brands fa-facebook-f" href="https://www.facebook.com/profile.php?id=100002447347560" target="_blank"></a><a class="i fa-solid fa-envelope" href="mailto:Lynnwu830@gmail.com"></a><a class="i fa-brands fa-linkedin-in" href="https://www.linkedin.com/in/lynn-wu-350723192/" target="_blank"></a></div>
-        </div>
-      </div>
+<html lang="zh-Hant">
+<head>
+<title>AiH Design System｜Lynn Wu</title>
+<meta name="description" content="AiH Design System 研華智慧醫療設計系統：規劃並建置基礎視覺樣式、Design Token 與 27 種元件，支援 RWD 與 Dark Mode。">
+<meta name="title-zh" content="AiH Design System｜Lynn Wu"><meta name="title-en" content="AiH Design System | Lynn Wu">
+<meta name="desc-zh" content="AiH Design System 研華智慧醫療設計系統：規劃並建置基礎視覺樣式、Design Token 與 27 種元件，支援 RWD 與 Dark Mode。"><meta name="desc-en" content="AiH Design System, Advantech’s smart healthcare design system: foundation styles, design tokens and 27 components, with RWD and Dark Mode.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0D1220">
+<link rel="icon" href="../../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500&family=Noto+Sans+TC:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../../assets/lw.css">
+<script>(function(){try{var q=new URLSearchParams(location.search).get('lang'),s=localStorage.getItem('lw-lang'),l=q||s||(/^zh/i.test(navigator.language)?'zh':'en');document.documentElement.lang=l==='en'?'en':'zh-Hant'}catch(e){}})();</script>
+<script type="text/javascript">
+  (function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+  })(window, document, "clarity", "script", "r7ngzg8j4g");
+</script>
+</head>
+<body>
+<a class="skip" href="#main"><span class="zh">跳到主要內容</span><span class="en">Skip to content</span></a>
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">LYNN WU</a>
+    <ul>
+      <li><a href="../../index.html#works"><span class="zh">作品</span><span class="en">Work</span></a></li>
+      <li><a href="../../about/dist/index.html" ><span class="zh">關於我</span><span class="en">About</span></a></li>
+      <li><div class="lang" role="group" aria-label="Language / 語言">
+        <button type="button" data-lang="zh" aria-pressed="true">中</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div></li>
+    </ul>
+  </div>
+</nav>
+<main id="main">
+<header class="cs-head">
+  <div class="wrap">
+    <a class="back" href="../../index.html#works"><span class="zh">← 所有作品</span><span class="en">← All work</span></a>
+    <h1>AiH Design System</h1>
+    <p class="cs-sub"><span class="zh">研華智慧醫療設計系統的規劃與建置</span><span class="en">Planning and building Advantech’s smart healthcare design system</span></p>
+    <dl class="facts">
+      <div><dt><span class="zh">角色</span><span class="en">Role</span></dt><dd>Project Owner<br>Design Ops</dd></div>
+      <div><dt><span class="zh">工具與方法</span><span class="en">Tools &amp; methods</span></dt><dd>Figma<br>Design token<br>UI documentation</dd></div>
+      <div><dt><span class="zh">時程</span><span class="en">Timeline</span></dt><dd><span class="zh">2024 年 8 月 – 2025 年 3 月</span><span class="en">Aug 2024 – Mar 2025</span></dd></div>
+    </dl>
+  </div>
+</header>
+
+<div class="wrap">
+  <figure class="cs-hero"><img src="./pic/banner.png" alt="AiH Design System 設計系統主視覺" width="3072" height="1346"></figure>
+</div>
+
+<div class="wrap cs">
+  <nav class="toc" aria-label="On this page">
+    <p><span class="zh">本頁內容</span><span class="en">On this page</span></p>
+    <ol>
+      <li><a href="#overview"><span class="zh">專案簡介</span><span class="en">Overview</span></a></li>
+      <li><a href="#background"><span class="zh">專案啟動背景</span><span class="en">Background</span></a></li>
+      <li><a href="#process"><span class="zh">建置歷程</span><span class="en">How we built it</span></a></li>
+      <li><a href="#roadmap"><span class="zh">後續優化方向</span><span class="en">What’s next</span></a></li>
+      <li><a href="#reflection"><span class="zh">反思與挑戰</span><span class="en">Reflection</span></a></li>
+    </ol>
+  </nav>
+
+  <article class="cs-body">
+
+    <section id="overview">
+      <h2><span class="zh">專案簡介</span><span class="en">Overview</span></h2>
+      <p class="intro"><span class="zh">為了幫研華智慧醫療產品打造一致、可延展的設計語言，我們於 2024 年 6 月啟動設計系統建置，目標是設計一套符合醫療場景需求、具彈性與擴展性的 UI Design System。</span><span class="en">To give Advantech’s smart healthcare products a consistent, scalable design language, we started building a design system in June 2024. The goal: a flexible, extensible UI design system that fits the needs of medical settings.</span></p>
+      <dl class="pains">
+        <div><dt><span class="e">✅</span><span class="zh">基礎視覺樣式</span><span class="en">Foundation styles</span></dt>
+          <dd><span class="zh">建立設計系統基礎視覺樣式，支援 RWD 與 Dark Mode。</span><span class="en">Built the system’s foundation styles, with support for RWD and Dark Mode.</span></dd></div>
+        <div><dt><span class="e">✅</span><span class="zh">27 種基礎元件</span><span class="en">27 core components</span></dt>
+          <dd><span class="zh">完成 27 種基礎元件，包含 Button、Input、Dialog 等。</span><span class="en">Completed 27 core components, including Button, Input and Dialog.</span></dd></div>
+        <div><dt><span class="e">✅</span><span class="zh">導入 2 個新專案</span><span class="en">Adopted in 2 new projects</span></dt>
+          <dd><span class="zh">初版設計系統已導入 2 個新專案，提升設計與開發的一致性。</span><span class="en">The first version is already used in 2 new projects, making design and development more consistent.</span></dd></div>
+      </dl>
+    </section>
+
+    <section id="background">
+      <h2><span class="zh">專案啟動背景</span><span class="en">Background</span></h2>
+      <p><span class="zh">研華智慧醫療產品橫跨病房、診間、手術室等多元場域，裝置尺寸與操作情境各異，加上醫院客製化需求高，導致歷來產品風格不一、元件繁雜；又缺乏專責維護前端樣式的團隊，UI 難以統一與延續。</span><span class="en">Advantech’s healthcare products span wards, exam rooms and operating rooms, with different screen sizes and ways of use. Hospitals also ask for a lot of customization. Over time this left the products with mismatched styles and a sprawl of components, and with no team dedicated to maintaining front-end styles, the UI was hard to unify or keep consistent.</span></p>
+      <p><span class="zh">為了解決設計樣式碎片化的問題，並提升設計與開發效率，我主導規劃並建置 AiH 專屬的設計系統，希望它成為產品設計的共同語言，建立可延續的設計架構。</span><span class="en">To fix this fragmentation and make design and development more efficient, I led the planning and build of a dedicated AiH design system: a shared language for product design and a structure that can last.</span></p>
+    </section>
+
+    <section id="process">
+      <h2><span class="zh">建置歷程</span><span class="en">How we built it</span></h2>
+      <p><span class="zh">為了建立一套實用、能長期維護的設計系統，我們從盤點現況開始，整理現有產品的元件與樣式，同時參考其他設計系統的架構邏輯，逐步建立適合團隊的系統規則與視覺基礎。這個過程不只是釐清過去的使用方式，也是在為未來的擴充與共用做準備。</span><span class="en">To build a system that’s practical and maintainable over the long run, we started by auditing what existed: the components and styles in our current products. At the same time we studied how other design systems are structured, and gradually set rules and visual foundations that suit our team. This was about understanding past usage, and also about preparing for future growth and reuse.</span></p>
+      <ol class="steps">
+        <li><h3><span class="zh">前期研究與系統規劃</span><span class="en">Research and system planning</span></h3>
+          <p><span class="zh">參考多套主流設計系統（Material Design、Ant Design、IBM、Atlassian），從命名邏輯、分類方式、應用模式進行分析，萃取適合 AiH 系列產品的元件架構與命名邏輯。</span><span class="en">I analyzed several leading design systems (Material Design, Ant Design, IBM, Atlassian) for their naming, categorization and usage patterns, and drew out a component structure and naming logic that fits the AiH product line.</span></p>
+          <p><span class="zh">由於產品橫跨不同尺寸的裝置，評估後決定設計系統以「Web 裝置」為起點，之後再依此延伸到 Kiosk、Whiteboard 等大型裝置。</span><span class="en">Because the products run on devices of many sizes, we decided to start with web, then extend to larger devices such as Kiosk and Whiteboard.</span></p>
+          <figure class="fig"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/各家系統比較.png" alt="各家主流設計系統的建置邏輯比較" loading="lazy" width="2778" height="1472"></button>
+            <figcaption><span class="zh">比較各家設計系統的建置邏輯</span><span class="en">Comparing how other design systems are structured</span></figcaption></figure>
+          <figure class="fig"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/framework.png" alt="AiH 設計系統架構：基礎樣式搭配各裝置元件庫" loading="lazy" width="7151" height="4022"></button>
+            <figcaption><span class="zh">AiH 設計系統架構分為基礎樣式（Foundation）與各裝置的元件庫（Library），分別維護</span><span class="en">The AiH system is split into shared foundations and a component library per device, each maintained separately</span></figcaption></figure></li>
+        <li><h3><span class="zh">建立基礎視覺樣式</span><span class="en">Foundation styles</span></h3>
+          <p><span class="zh">風格定調為「簡潔、中性、親和」，以藍白低彩度為主，避免過度裝飾，聚焦資訊傳遞與狀態提示，提升醫療場域的判讀效率。</span><span class="en">We set the style as clean, neutral and approachable: low-saturation blues and whites, no unnecessary decoration, and a focus on information and status cues so clinical staff can read screens quickly.</span></p>
+          <p><span class="zh">視覺基礎項目的建置內容：</span><span class="en">What the foundations cover:</span></p>
+          <dl class="pains">
+            <div><dt><span class="zh">色彩</span><span class="en">Color</span></dt>
+              <dd><span class="zh">制定色彩應用規範與色彩 Token 命名架構，納入 Dark Mode 設計。</span><span class="en">Color usage guidelines and a color token naming structure, with Dark Mode built in.</span></dd></div>
+            <div><dt><span class="zh">圖標</span><span class="en">Icons</span></dt>
+              <dd><span class="zh">統一圖標繪製風格，改採圓角、線性樣式。</span><span class="en">One consistent icon style, moving to rounded, outlined icons.</span></dd></div>
+            <div><dt><span class="zh">字體</span><span class="en">Typography</span></dt>
+              <dd><span class="zh">彙整各產品的字體樣式並標準化。</span><span class="en">Collected the type styles from every product and standardized them.</span></dd></div>
+            <div><dt><span class="zh">RWD 斷點</span><span class="en">RWD breakpoints</span></dt>
+              <dd><span class="zh">訂定 Web 介面大、中、小尺寸的斷點佈局規範。</span><span class="en">Layout rules for large, medium and small web breakpoints.</span></dd></div>
+          </dl>
+          <figure class="fig"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/樣式.png" alt="Color token 基礎樣式表，含淺色與深色模式" loading="lazy" width="1686" height="1392"></button>
+            <figcaption><span class="zh">Color token 基礎樣式表，支援 Light Mode 與 Dark Mode</span><span class="en">Color token foundations, supporting Light and Dark Mode</span></figcaption></figure></li>
+        <li><h3><span class="zh">元件盤點與命名定義</span><span class="en">Component audit and naming</span></h3>
+          <p><span class="zh">透過設計團隊的貼標工作坊統整命名歧異，達成元件命名共識。</span><span class="en">A labeling workshop with the design team resolved conflicting names and got us to agreement on what to call each component.</span></p>
+          <p><span class="zh">依產品對應的裝置進行元件盤點，建立元件使用總表，並依元件組成層級（基礎 → 複合）分五個階段建置。</span><span class="en">We audited components by product and device, built a master list of component usage, and planned the build in five phases by level, from basic to composite.</span></p>
+          <figure class="fig"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/貼標.png" alt="設計團隊元件貼標工作坊" loading="lazy" width="2982" height="2678"></button>
+            <figcaption><span class="zh">元件貼標工作坊</span><span class="en">Component labeling workshop</span></figcaption></figure>
+          <figure class="fig"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/盤點清單.png" alt="各產品元件使用現況盤點表" loading="lazy" width="1134" height="819"></button>
+            <figcaption><span class="zh">各產品的元件使用現況</span><span class="en">How each product currently uses components</span></figcaption></figure></li>
+        <li><h3><span class="zh">元件變體與規範設計</span><span class="en">Variants and usage guidelines</span></h3>
+          <p><span class="zh">製作元件時，複用性是我們最主要的考量：盡量以簡單的變體涵蓋現有元件的應用樣式。變體的分類以目前的元件應用方式為主，同時參考其他主流設計系統的變體組成邏輯，讓新元件更好用。</span><span class="en">Reuse was our top priority when building components: cover existing use cases with as few, simple variants as possible. Variants are grouped around how we already use components, informed by how other major design systems structure theirs, so the new components are easier to use.</span></p>
+          <p><span class="zh">使用規範則根據現有的使用情境，歸納出元件的建議使用指南與限制，確保元件在不同情境、由不同設計師使用時，都能保有一致的操作體驗。</span><span class="en">For guidelines, we drew on real usage to define recommended uses and limits for each component, so the experience stays consistent across contexts and across designers.</span></p>
+          <figure class="fig"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/流程.png" alt="元件建置與設計文件撰寫過程" loading="lazy" width="3121" height="8341"></button>
+            <figcaption><span class="zh">元件建置與設計文件撰寫過程</span><span class="en">Building components and writing their documentation</span></figcaption></figure></li>
+        <li><h3><span class="zh">初版導入與應用成效</span><span class="en">First rollout and results</span></h3>
+          <p><span class="zh">初版 AiH 設計系統已導入近期 2 項新專案。開發端對 Color Token 特別有感，有助於前端樣式維護；設計端則透過元件共用減少重工，提升作業效率與產出一致性。</span><span class="en">The first version of the AiH design system is now used in 2 recent projects. Developers especially valued the color tokens, which make front-end styles easier to maintain; designers reuse shared components, cutting rework and making output faster and more consistent.</span></p>
+          <figure class="fig"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/黑白模式.png" alt="AiH 新版設計系統的淺色與深色模式畫面" loading="lazy" width="3072" height="2110"></button>
+            <figcaption><span class="zh">AiH 新版設計系統</span><span class="en">The new AiH design system</span></figcaption></figure></li>
+      </ol>
+    </section>
+
+    <section id="roadmap">
+      <h2><span class="zh">後續優化與維護方向</span><span class="en">What’s next</span></h2>
+      <p class="intro"><span class="zh">“設計系統並非一次性專案，而是持續演進的架構工具。”</span><span class="en">“A design system isn’t a one-off project. It’s a framework that keeps evolving.”</span></p>
+      <p><span class="zh">與內部設計團隊及開發團隊討論後，預期後續的優化方向包括：</span><span class="en">After talking with our design and development teams, these are the next steps we expect:</span></p>
+      <ol class="steps">
+        <li><h3><span class="zh">元件共用平台建置</span><span class="en">A shared component platform</span></h3>
+          <p><span class="zh">評估導入 Zeroheight 或 Storybook，提升設計與開發雙方對元件規範的共識與可視性。</span><span class="en">Evaluating Zeroheight or Storybook so design and development share one visible source of truth for component guidelines.</span></p></li>
+        <li><h3><span class="zh">延伸 Library 至大型裝置應用</span><span class="en">Extending the library to larger devices</span></h3>
+          <p><span class="zh">以 Web 元件為基礎，擴展至 Kiosk、Whiteboard 等場域，依操作特性進行模組化與調整。</span><span class="en">Building on the web components to cover Kiosk, Whiteboard and similar settings, modularizing and adapting them to how each device is used.</span></p></li>
+        <li><h3><span class="zh">與前端協作建立元件開發流程</span><span class="en">A component workflow with front-end</span></h3>
+          <p><span class="zh">包含 Token 對應、命名規則、狀態邏輯等，確保設計標準能準確落實於產品開發中。</span><span class="en">Covering token mapping, naming rules and state logic, so design standards are implemented accurately in the product.</span></p></li>
+        <li><h3><span class="zh">逐一將現有產品置換為新元件</span><span class="en">Migrating existing products</span></h3>
+          <p><span class="zh">預計利用產品定期維護與功能迭代的時機點，將舊有樣式分批置換為新元件。</span><span class="en">We plan to replace old styles with new components in batches, timed with regular maintenance and feature updates.</span></p></li>
+      </ol>
+    </section>
+
+    <section id="reflection">
+      <h2><span class="zh">反思與挑戰</span><span class="en">Reflection</span></h2>
+      <p><span class="zh">建置設計系統的過程，對我來說不只是把元件整理好，而是一次從混亂中收斂出清晰規則的練習。從一開始的討論、整理、磨合，到設計系統逐漸落地成形，我體會到「對齊」不只是設計稿的一致，更是跨角色溝通與決策的過程。在有限的資源中建構這樣的系統，過程中有過各種嘗試與碰撞，以下是最令我印象深刻的兩個挑戰。</span><span class="en">For me, building this design system was more than tidying up components. It was practice in pulling clear rules out of chaos. From early discussions and audits through the back-and-forth until the system took shape, I learned that alignment isn’t just consistent mockups; it’s a process of communication and decision-making across roles. Building it with limited resources meant plenty of experiments and friction. These two challenges stood out most.</span></p>
+      <h3><span class="zh">想建置一本包山包海、跨裝置的設計系統</span><span class="en">Trying to cover every device in one system</span></h3>
+      <p><span class="zh">一開始我們想把各個裝置現有的元件都收錄進這本設計系統，但經過幾次討論與整併後，發現不同裝置的元件尺寸與應用方式差異太大，硬是整併只會讓設計系統過於龐大、不易使用。因此最終決定先從最基本、通用的網頁版開始，其他裝置（Kiosk、Whiteboard）之後再以目前的元件為基礎，發展出獨立的 Library。</span><span class="en">At first we wanted to fit every device’s components into this one system. After a few rounds of discussion and merging, we saw that component sizes and usage differ too much between devices; forcing them together would make the system bloated and hard to use. So we started with the most basic, general-purpose web version. Other devices (Kiosk, Whiteboard) will get their own libraries later, built on these components.</span></p>
+      <h3><span class="zh">導入開發流程需要雙向溝通</span><span class="en">Adoption needs two-way communication</span></h3>
+      <p><span class="zh">最大的挑戰，也是最重要的一步，是說服前端工程師配合導入設計系統。因此在開始建置之前，我們先訪談前端團隊查看設計稿、製作元件的方式，也事先研究導入設計系統對前端開發的好處，試著站在開發端的角度說服他們導入。</span><span class="en">The biggest challenge, and the most important step, was persuading front-end engineers to adopt the design system. Before we started building, we interviewed the front-end team about how they read mockups and build components, and researched what a design system would do for front-end development, so we could make the case from their point of view.</span></p>
+    </section>
+  </article>
+</div>
+
+<div class="wrap">
+  <a class="next" href="../../colorfor/dist/index.html">
+    <div><span class="k"><span class="zh">下一個專案</span><span class="en">Next project</span></span><h2>ColorFor</h2></div>
+    <div class="shot"><img src="../../colorfor/dist/pic/colorfor_banner-03.png" alt="" loading="lazy"></div>
+  </a>
+</div>
+</main>
+
+<footer class="foot" id="contact">
+  <div class="wrap">
+    <h2><span class="zh">一起做點什麼吧 👋</span><span class="en">Let’s create together 👋</span></h2>
+    <a class="mail" href="mailto:Lynnwu830@gmail.com">Lynnwu830@gmail.com</a>
+    <div class="foot-row">
+      <span>© <span data-year>2026</span> Lynn Wu</span>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/lynn-wu-350723192/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="https://www.facebook.com/profile.php?id=100002447347560" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="../../about/dist/LynnResume2025.pdf" target="_blank" rel="noopener"><span class="zh">履歷</span><span class="en">Résumé</span></a></li>
+      </ul>
     </div>
-    <!-- partial-->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/skrollr/0.6.30/skrollr.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/2.0.2/anime.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.2.0/js/bootstrap.min.js"></script>
-    <script src="./script.js"></script>
-  </body>
+  </div>
+</footer>
+<script src="../../assets/lw.js"></script>
+
+</body>
 </html>

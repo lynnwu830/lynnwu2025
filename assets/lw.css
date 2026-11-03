@@ -252,6 +252,7 @@ figure.fig figcaption{margin-top:10px;font-size:14px;color:var(--muted)}
   .steps > li{padding-left:38px}
 }
 figure.fig .media{border-radius:10px;overflow:hidden;background:#fff}
+figure.fig .media iframe{display:block;width:100%;height:auto;aspect-ratio:16/9;border:0}
 
 /* ---------- section chips (small screens) ---------- */
 .chipnav{display:none}
