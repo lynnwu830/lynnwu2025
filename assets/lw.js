@@ -45,6 +45,12 @@
     chip.setAttribute('aria-label', document.documentElement.lang==='en'?'Jump to section':'跳至段落');
     chip.appendChild(toc.cloneNode(true)); cs.parentNode.insertBefore(chip, cs);
   }
+  /* mobile tabs: only show once the first section (Overview) reaches the top */
+  var tabs=document.querySelector('.chipnav'), first=document.querySelector('.cs-body section');
+  if(tabs && first){
+    var st=function(){ tabs.classList.toggle('show', first.getBoundingClientRect().top <= 64 + tabs.offsetHeight); };
+    st(); addEventListener('scroll',st,{passive:true}); addEventListener('resize',st);
+  }
   var links=[].slice.call(document.querySelectorAll('.toc a, .chipnav a'));
   if(links.length && 'IntersectionObserver' in window){
     var map={}; links.forEach(function(a){var id=a.getAttribute('href').slice(1);(map[id]=map[id]||[]).push(a)});
@@ -55,7 +61,7 @@
         (map[e.target.id]||[]).forEach(function(a){
           a.classList.add('on'); a.setAttribute('aria-current','true');
           if(bar && bar.contains(a) && bar.offsetParent){ /* keep active chip in view */
-            bar.scrollTo({left:a.parentNode.offsetLeft - 20, behavior:'smooth'});
+            var li=a.parentNode; bar.scrollTo({left:li.offsetLeft - (bar.clientWidth - li.offsetWidth)/2, behavior:'smooth'});
           }
         });
       });
