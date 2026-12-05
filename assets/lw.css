@@ -425,3 +425,51 @@ html:not([lang="en"]) .page-head h1{letter-spacing:0}
 @media (max-width:520px){ .arc-grid{grid-template-columns:1fr} }
 html:not([lang="en"]) .page-head h1{line-height:1.15}
 .shots > figure.fig:nth-child(2):last-child{grid-column:1 / -1}
+
+/* ---------- prototype player ---------- */
+.proto-fig{background:#EEF2FD;border-radius:var(--panel-r);padding:clamp(24px,4vw,44px) 16px 20px;margin:28px 0 8px;display:flex;flex-direction:column;align-items:center}
+.proto{width:min(100%,300px)}
+.proto-screen{position:relative;aspect-ratio:393/852;border-radius:30px;overflow:hidden;background:#F2F2F2;box-shadow:0 18px 40px -16px rgba(27,42,90,.35),0 0 0 1px rgba(10,26,74,.06)}
+.proto-img{position:absolute;inset:0;width:100%;height:100%;display:block;will-change:transform}
+.proto-dim{position:absolute;inset:0;background:rgba(0,0,0,.45);opacity:0}
+.proto-tap{position:absolute;z-index:5;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;background:rgba(66,118,246,.35);border:2px solid rgba(66,118,246,.9);opacity:0;pointer-events:none}
+.proto-tap.go{animation:protoTap .65s ease-out}
+@keyframes protoTap{0%{opacity:0;transform:scale(1.6)}35%{opacity:1;transform:scale(.8)}100%{opacity:0;transform:scale(1)}}
+.proto-fig figcaption{display:flex;flex-direction:column;align-items:center;gap:10px;margin-top:18px;text-align:center;max-width:420px}
+.proto-cap{min-height:1.6em;font-weight:600;color:var(--ink)}
+.proto-bar{display:flex;align-items:center;gap:12px}
+.proto-dots{display:flex;gap:6px}
+.proto-dots i{width:6px;height:6px;border-radius:50%;background:#C3CCE6;transition:width .3s,background .3s}
+.proto-dots i.on{width:18px;border-radius:3px;background:var(--blue)}
+.proto-play{all:unset;cursor:pointer;width:28px;height:28px;display:grid;place-items:center;border-radius:50%;color:var(--muted)}
+.proto-play:hover{background:rgba(66,118,246,.1)}
+.proto-play:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.proto-play svg{width:14px;height:14px}
+.proto-play .i-play,.proto-fig.paused .proto-play .i-pause{display:none}
+.proto-fig.paused .proto-play .i-play{display:block}
+
+/* ---------- hero doodles: cat, coffee, camera (same flat style as the yellow ball) ---------- */
+.hero-deco{position:absolute;inset:0;pointer-events:none;z-index:0}
+.deco{position:absolute;display:block;height:auto}
+.deco-cat{width:clamp(120px,12vw,180px);right:clamp(36px,9vw,150px);bottom:-2px}
+.deco-coffee{width:clamp(62px,5.6vw,86px);right:clamp(180px,22vw,360px);bottom:-2px}
+.deco-cam{width:clamp(110px,10vw,150px);right:clamp(130px,16vw,270px);top:47%;transform:rotate(-8deg)}
+@media (prefers-reduced-motion:no-preference){
+  .deco-cam{animation:cam-bob 7s ease-in-out -2s infinite}
+  .deco-cat .tail{transform-origin:156px 216px;animation:tail 3.2s ease-in-out infinite}
+  .deco-cat .eyes{transform-box:fill-box;transform-origin:center;animation:blink 5s infinite}
+  .deco-coffee .steam{animation:steam 2.8s ease-in-out infinite}
+  @keyframes cam-bob{0%,100%{transform:rotate(-8deg) translateY(0)}50%{transform:rotate(-5deg) translateY(-12px)}}
+  @keyframes tail{0%,100%{transform:rotate(0)}50%{transform:rotate(-12deg)}}
+  @keyframes blink{0%,92%,100%{transform:scaleY(1)}95%{transform:scaleY(.1)}}
+  @keyframes steam{0%,100%{opacity:.25;transform:translateY(4px)}50%{opacity:.85;transform:translateY(-4px)}}
+}
+@media (max-width:900px){ /* narrow: doodles sit on the bottom edge, ball moves top-right */
+  .hero{padding-bottom:calc(clamp(64px,10vh,120px) + 104px)}
+  .hero::after{top:22px;right:22px;bottom:auto;width:56px}
+  .deco-cat{width:104px;right:28px}
+  .deco-coffee{width:50px;right:146px}
+  .deco-cam{width:88px;right:212px;top:auto;bottom:30px}
+}
+@media (max-width:420px){.deco-cam{width:72px;right:204px}}
+.deco-cat .pupil{transition:transform .18s ease-out}
