@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>MedTRx 智慧給藥｜Lynn Wu</title>
+<meta name="description" content="MedTRx 研華閉環式智慧給藥系統：從藥局調劑到床邊給藥，整合藥盒工作站、智慧藥櫃與藥車的 UI/UX 設計。">
+<meta name="title-zh" content="MedTRx 智慧給藥｜Lynn Wu"><meta name="title-en" content="MedTRx Smart Medication | Lynn Wu">
+<meta name="desc-zh" content="MedTRx 研華閉環式智慧給藥系統：從藥局調劑到床邊給藥，整合藥盒工作站、智慧藥櫃與藥車的 UI/UX 設計。"><meta name="desc-en" content="MedTRx, Advantech’s closed-loop medication system: UI/UX design spanning bin stations, dispensing cabinets and medication carts, from pharmacy to bedside.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="../../favicon.ico?v=4" sizes="48x48"><link rel="icon" href="../../favicon.svg?v=4" type="image/svg+xml"><link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Noto+Sans+TC:wght@400;500;600;700&family=Unbounded:wght@500;600&display=swap">
+<link rel="stylesheet" href="../../assets/lw.css?v=6">
+<script>(function(){try{var q=new URLSearchParams(location.search).get('lang'),s=localStorage.getItem('lw-lang'),l=q||s||'en';document.documentElement.lang=l==='en'?'en':'zh-Hant'}catch(e){}})();</script>
+<script type="text/javascript">
+  (function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+  })(window, document, "clarity", "script", "r7ngzg8j4g");
+</script>
+</head>
+<body>
+<a class="skip" href="#main"><span class="zh">跳到主要內容</span><span class="en">Skip to content</span></a>
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">LYNN WU</a>
+    <ul>
+      <li><a href="../../works/index.html"><span class="zh">作品</span><span class="en">Work</span></a></li>
+      <li><a href="../../about/dist/index.html" ><span class="zh">關於我</span><span class="en">About</span></a></li>
+      <li><div class="lang" role="group" aria-label="Language / 語言">
+        <button type="button" data-lang="zh" aria-pressed="false">中</button>
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      </div></li>
+    </ul>
+  </div>
+</nav>
+<main id="main">
+<header class="cs-head">
+  <div class="wrap">
+    <a class="back" href="../../works/index.html"><span class="zh">← 所有作品</span><span class="en">← All work</span></a>
+    <h1>MedTRx</h1>
+    <p class="cs-sub"><span class="zh">研華閉環式智慧給藥系統（CLMA）</span><span class="en">Advantech’s closed-loop medication administration system</span></p>
+    <dl class="facts">
+      <div><dt><span class="zh">角色</span><span class="en">Role</span></dt><dd>Lead UI/UX Design<br>Workflow &amp; Spec Design<br>Design Handoff</dd></div>
+      <div><dt><span class="zh">工具</span><span class="en">Tools</span></dt><dd>Figma</dd></div>
+      <div><dt><span class="zh">時程</span><span class="en">Timeline</span></dt><dd><span class="zh">2024 年 7 月 – 2026 年 7 月</span><span class="en">Jul 2024 – Jul 2026</span></dd></div>
+    </dl>
+  </div>
+</header>
+
+<div class="wrap">
+  <figure class="cs-hero"><img src="./pic/hero.webp?v=3" alt="MedTRx CLMA 閉環式給藥系統：介面運行於藥局的藥盒工作站、護理站的智慧藥櫃與病房的智慧藥車" width="1950" height="857" style="aspect-ratio:1950/857"></figure>
+</div>
+
+<div class="wrap cs">
+  <nav class="toc" aria-label="On this page">
+    <ol>
+      <li><a href="#overview"><span class="zh">專案簡介</span><span class="en">Overview</span></a></li>
+      <li><a href="#background"><span class="zh">專案背景</span><span class="en">Background</span></a></li>
+      <li><a href="#strategy"><span class="zh">設計策略</span><span class="en">Design strategy</span></a></li>
+      <li><a href="#features"><span class="zh">功能設計</span><span class="en">Key features</span></a></li>
+      <li><a href="#impact"><span class="zh">成果</span><span class="en">Impact</span></a></li>
+      <li><a href="#reflection"><span class="zh">結語與反思</span><span class="en">Reflection</span></a></li>
+    </ol>
+  </nav>
+
+  <article class="cs-body">
+
+    <section id="overview">
+      <h2><span class="zh">專案簡介</span><span class="en">Overview</span></h2>
+      <p class="intro"><span class="zh">MedTRx 是研華智慧醫療的給藥管理軟體，串起藥局、護理站到病床邊的每一個環節，讓每一顆藥從調劑到給藥都可追溯。</span><span class="en">MedTRx is Advantech’s medication management software. It connects the pharmacy, the nursing station and the bedside, so every dose can be traced from dispensing to administration.</span></p>
+      <p><span class="zh">它運行在多種 AMiS 硬體上：藥局的 RFID 藥盒工作站、護理站的智慧藥櫃（ADC），以及推到病床邊的智慧藥車。我負責整套軟體的 UI/UX，從釐清各家醫院的給藥流程，到產出工程師可以直接開發的設計規格。</span><span class="en">It runs on a family of AMiS devices: RFID bin stations in the pharmacy, automated dispensing cabinets (ADC) at the nursing station, and smart carts that go to the bedside. I led the UI/UX for the whole system, from untangling how each hospital dispenses medication to delivering specs engineers could build from directly.</span></p>
+      <dl class="stats">
+        <div><dt><span class="zh">每次藥品配送時間</span><span class="en">Per medication delivery</span></dt><dd>90→10<small>min</small></dd></div>
+        <div><dt><span class="zh">給藥模式</span><span class="en">Dispensing models</span></dt><dd>3</dd></div>
+        <div><dt><span class="zh">標準化操作模式</span><span class="en">Standardized operating modes</span></dt><dd>6</dd></div>
+        <div><dt><span class="zh">導入醫院專案</span><span class="en">Hospital projects</span></dt><dd>7</dd></div>
+      </dl>
+      <p class="src"><span class="zh">配送時間數據來源：</span><span class="en">Delivery time source: </span><a href="https://www.advantech.com/zh-tw/resources/case-study/transforming-medication-management-with-advantech%E2%80%99s-automated-dispensing-cabinet" target="_blank" rel="noopener"><span class="zh">研華官方應用案例（2025）</span><span class="en">Advantech case study (2025)</span></a></p>
+    </section>
+
+    <section id="background">
+      <h2><span class="zh">專案背景</span><span class="en">Background</span></h2>
+      <h3><span class="zh">每家醫院的給藥方式都不一樣</span><span class="en">No two hospitals dispense the same way</span></h3>
+      <p><span class="zh">有的醫院由中央藥局把每位病患一天的藥備好，再送到護理站；有的醫院讓護理師直接從病房的藥櫃取藥；也有醫院兩種都用。過去每接一個醫院專案就客製一次，流程、畫面和規格各自發展，越做越難維護。</span><span class="en">Some hospitals have the central pharmacy prepare each patient’s daily doses and send them to the ward. Others let nurses take medication straight from a cabinet on the floor, and some do both. Each new hospital used to mean another round of customization, so flows, screens and specs drifted apart and grew harder to maintain.</span></p>
+      <p><span class="zh">PM 的需求很明確：以現有標準版為基礎，整理出適用台灣醫院的幾種給藥模式。</span><span class="en">The brief from product was clear: build on the standard edition and define a set of dispensing models that fit hospitals in Taiwan.</span></p>
+      <h3><span class="zh">現場的挑戰</span><span class="en">What makes this hard</span></h3>
+      <dl class="pains">
+        <div><dt><span class="e">🏥</span><span class="zh">流程因院而異</span><span class="en">Every hospital differs</span></dt>
+          <dd><span class="zh">集中式、分散式、混合式的配藥方式，牽涉的人、硬體和藥品都不同。</span><span class="en">Centralized, decentralized and hybrid dispensing involve different people, devices and drugs.</span></dd></div>
+        <div><dt><span class="e">🔐</span><span class="zh">高風險藥品要嚴格管控</span><span class="en">High-risk drugs need strict control</span></dt>
+          <dd><span class="zh">管制藥需要盲盤清點和雙人見證，安全機制必須融入流程，又不能拖慢護理師。</span><span class="en">Controlled drugs require blind counts and a second witness. Safety checks have to fit the flow without slowing nurses down.</span></dd></div>
+        <div><dt><span class="e">⏱️</span><span class="zh">護理人力吃緊、經常被打斷</span><span class="en">Busy, interrupted nurses</span></dt>
+          <dd><span class="zh">給藥常在忙亂和中斷中進行，介面要讓人一眼確認「拿對藥、給對人」。</span><span class="en">Medication rounds happen amid constant interruptions, so the interface has to confirm the right drug for the right patient at a glance.</span></dd></div>
+        <div><dt><span class="e">🧩</span><span class="zh">一套軟體，多種硬體</span><span class="en">One system, many devices</span></dt>
+          <dd><span class="zh">藥盒工作站、藥櫃、藥車的螢幕尺寸與操作情境都不同，體驗卻要一致。</span><span class="en">Bin stations, cabinets and carts have different screens and contexts, yet the experience has to feel like one product.</span></dd></div>
+      </dl>
+    </section>
+
+    <section id="strategy">
+      <h2><span class="zh">設計策略</span><span class="en">Design strategy</span></h2>
+      <ol class="steps">
+        <li><h3><span class="zh">把各院流程歸納成 3 種給藥模式</span><span class="en">Distill every hospital into 3 dispensing models</span></h3>
+          <p><span class="zh">我盤點已導入醫院的實際作業，依「藥從哪裡來、由誰拿取、用哪些硬體」歸納出三種模式，讓 PM、業務和工程師用同一套語言討論需求。</span><span class="en">I mapped how each hospital actually worked and grouped them by where drugs come from, who takes them and which devices are involved. The result was three models that gave product, sales and engineering a shared vocabulary.</span></p>
+          <div class="tbl" role="region" aria-label="給藥模式比較 / Dispensing models" tabindex="0">
+            <table class="modes">
+              <thead><tr><th scope="col"></th>
+                <th scope="col"><span class="tag">Centralized</span><br><span class="zh">集中式給藥</span><span class="en">Centralized</span></th>
+                <th scope="col"><span class="tag">Decentralized</span><br><span class="zh">分散式給藥</span><span class="en">Decentralized</span></th>
+                <th scope="col"><span class="tag">Hybrid</span><br><span class="zh">混合式給藥</span><span class="en">Hybrid</span></th></tr></thead>
+              <tbody>
+                <tr><th scope="row"><span class="zh">情境</span><span class="en">Scenario</span></th>
+                  <td><span class="zh">中央藥局備好每位病患的每日用藥，送到護理站後由護理師給藥。</span><span class="en">The central pharmacy prepares each patient’s daily doses and sends them to the ward for nurses to give.</span></td>
+                  <td><span class="zh">護理師直接從護理站的智慧藥櫃取出病患所需藥品後給藥。</span><span class="en">Nurses take what each patient needs straight from the dispensing cabinet at the nursing station.</span></td>
+                  <td><span class="zh">常規用藥由中央藥局統一調劑配送；臨時與急救用藥則從病房藥櫃即時取用。</span><span class="en">Routine medication comes from the central pharmacy; urgent and emergency drugs come from the ward cabinet on demand.</span></td></tr>
+                <tr><th scope="row"><span class="zh">適用藥品</span><span class="en">Drugs covered</span></th>
+                  <td><span class="zh">單一劑量口服藥（UDD）、常規慢性病用藥</span><span class="en">Unit-dose oral drugs, routine chronic medication</span></td>
+                  <td><span class="zh">管制藥、急救藥、STAT 藥、口頭醫囑用藥</span><span class="en">Controlled, emergency and STAT drugs, verbal orders</span></td>
+                  <td><span class="zh">涵蓋全院各類藥品</span><span class="en">Every type of drug in the hospital</span></td></tr>
+                <tr><th scope="row"><span class="zh">搭配硬體</span><span class="en">Devices</span></th>
+                  <td><div class="chips"><span>Bin Station</span><span>Cart</span></div></td>
+                  <td><div class="chips"><span>ADC</span></div></td>
+                  <td><div class="chips"><span>Bin Station</span><span>ADC</span><span>Cart</span></div></td></tr>
+              </tbody>
+            </table>
+          </div></li>
+        <li><h3><span class="zh">畫出藥品在硬體之間的流向</span><span class="en">Map how drugs move between devices</span></h3>
+          <p><span class="zh">給藥牽涉多台硬體和多個角色，單看畫面很難討論。我把藥品從藥局出發、經過藥櫃與藥車、送到病患手上，再退回或銷毀的路徑畫成一張圖，讓團隊先對齊流程，再談介面。</span><span class="en">With several devices and roles involved, screens alone couldn’t carry the discussion. I drew the full path of a drug, from the pharmacy through the cabinet and cart to the patient, plus returns and waste, so the team could agree on the flow before talking about UI.</span></p>
+          <figure class="fig"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/workflow.webp" alt="混合式給藥流程：藥局的藥盒工作站準備藥盒，經智慧藥櫃與藥車，最終給藥到病患，並包含退藥與部分劑量銷毀路徑" loading="lazy" width="2400" height="1144"></button>
+            <figcaption><span class="zh">混合式給藥的藥品流向（Prepare、Dispense、Refill、Switch、Return、Waste）</span><span class="en">Drug flow in the hybrid model: prepare, dispense, refill, switch, return and waste</span></figcaption></figure></li>
+        <li><h3><span class="zh">用「模式規格表」取代逐案客製</span><span class="en">Replace one-off customization with mode specs</span></h3>
+          <p><span class="zh">我把三種給藥模式再細分為 6 種可直接套用的操作模式（M1a–M3），每一種都用同一份 Design Handoff Sheet 定義：功能目標、搭配硬體、各模組的核心功能，以及盲盤、雙人見證等安全機制。新的醫院專案只要選擇模式、再補差異，不必從頭設計。</span><span class="en">I broke the three models into 6 ready-to-use operating modes (M1a–M3). Each one is defined on the same design handoff sheet: its goal, the devices it uses, the core functions of each module, and safety checks like blind counts and double witness. A new hospital picks a mode and adds only what’s different, instead of starting from scratch.</span></p>
+          <figure class="fig"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/handoff-m1b.webp" alt="Design Handoff Sheet 範例：Full CLMA（Decentralized）模式，列出功能目標、硬體模組與各模組核心功能" loading="lazy" width="1200" height="1697" style="max-width:560px;margin:0 auto"></button>
+            <figcaption><span class="zh">Design Handoff Sheet 範例：Full CLMA（Decentralized）</span><span class="en">Sample design handoff sheet: Full CLMA (Decentralized)</span></figcaption></figure></li>
+      </ol>
+    </section>
+
+    <section id="features">
+      <h2><span class="zh">功能設計</span><span class="en">Key features</span></h2>
+      <p><span class="zh">三種硬體各自承擔給藥流程中的一段，介面依照使用者與情境分別設計，但共用同一套元件與操作邏輯。</span><span class="en">Each device owns one stretch of the medication journey. Their interfaces are shaped around different users and settings, but share the same components and interaction logic.</span></p>
+
+      <div class="group">
+        <span class="label"><span class="zh">藥局｜Bin Station 藥盒工作站</span><span class="en">Pharmacy · Bin Station</span></span>
+        <h3><span class="zh">備藥與藥盒設定</span><span class="en">Preparing bins</span></h3>
+        <p><span class="zh">藥師把 RFID 藥盒綁定病患或藥品，放入每日單一劑量用藥、設定存量水位，並即時刷新藥盒上的電子紙標籤。每一次設定都留下時間與操作人紀錄，方便追溯。</span><span class="en">Pharmacists link each RFID bin to a patient or a drug, load the daily unit doses, set stock levels and refresh the bin’s e-paper label. Every change is logged with a time and a user, so it can always be traced.</span></p>
+        <div class="shots">
+          <figure class="fig wide"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/ui-bin-prepare.webp" alt="備藥畫面：左側為藥品照片與資訊，右側為存量設定與數字鍵盤" loading="lazy" width="1600" height="900"></button>
+            <figcaption><span class="zh">備藥：藥品照片附比例尺，方便藥師核對外觀；大尺寸數字鍵盤方便觸控輸入</span><span class="en">Preparing a bin: a drug photo with a scale for visual checks, and a large keypad for touch input</span></figcaption></figure>
+          <figure class="fig"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/ui-bin-home.webp" alt="Bin Manager 首頁，列出備藥、檢視藥盒紀錄、報表三個入口" loading="lazy" width="1600" height="900"></button>
+            <figcaption><span class="zh">Bin Manager 首頁：主要任務放大、次要功能收在下方</span><span class="en">Bin Manager home: the main task up front, secondary tools below</span></figcaption></figure>
+        </div>
+      </div>
+
+      <div class="group">
+        <span class="label"><span class="zh">護理站｜ADC 智慧藥櫃</span><span class="en">Nursing station · ADC</span></span>
+        <h3><span class="zh">把藥局搬到病房旁：衛星藥櫃</span><span class="en">Bringing the pharmacy to the ward: a satellite cabinet</span></h3>
+        <p><span class="zh">傳統流程中，醫師開立醫囑後，要等中央藥局調劑、再由專人送到病房，急用的藥常常卡在這段等待時間。ADC 放在護理站，扮演病房旁的「衛星藥局」：常備藥和 STAT 急用藥平時就存放在櫃內，醫囑一開立，護理師就能在現場即時取藥，不必等藥局傳送。</span><span class="en">Traditionally, once a doctor writes an order, the drug waits to be prepared by the central pharmacy and then carried up to the ward, and urgent doses often get stuck in that gap. The ADC sits at the nursing station as a satellite pharmacy. Ward stock and STAT drugs are kept in the cabinet, so as soon as an order is written, nurses can take what they need on the spot instead of waiting for a delivery.</span></p>
+        <p><span class="zh">因為取藥從藥局移到了護理站，介面的任務也跟著改變：在不需要藥師在場的情況下，仍要確保護理師拿對藥、拿對量，而且每一次取用都留下紀錄。</span><span class="en">Moving dispensing from the pharmacy to the ward changed what the interface had to do: make sure nurses take the right drug in the right amount without a pharmacist present, and record every single withdrawal.</span></p>
+        <h3><span class="zh">依醫囑取藥，並內建安全機制</span><span class="en">Dispensing by order, with safety built in</span></h3>
+        <p><span class="zh">護理師可以依病患醫囑取藥，支援手動選擇、掃描 QR code，以及緊急情況下的 override 取藥；另外還有補藥、退藥、抽換藥盒等流程。處理管制藥時，系統會要求盲盤清點，並請第二位人員核對身分、共同見證。</span><span class="en">Nurses dispense by patient order, by manual selection, by QR code, or by override in an emergency, alongside refill, return and bin-swap flows. For controlled drugs, the system asks for a blind count and a second person to verify and witness.</span></p>
+        <div class="shots">
+          <figure class="fig wide"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/ui-adc-checkout.webp" alt="取藥畫面：左側為病患資訊與處方清單，右側以兩步驟圖示引導取藥並顯示進度" loading="lazy" width="1600" height="900"></button>
+            <figcaption><span class="zh">依醫囑取藥：左邊核對病患與處方，右邊用兩步驟圖示引導動作，並顯示「第 2／5 項」進度；即將過期的藥品會加上警示</span><span class="en">Dispensing by order: patient and prescription on the left, a two-step visual guide and “2 of 5” progress on the right, with warnings on items close to expiry</span></figcaption></figure>
+          <figure class="fig"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/ui-adc-blind.webp" alt="管制藥盲盤畫面，需輸入清點數量" loading="lazy" width="1600" height="900"></button>
+            <figcaption><span class="zh">管制藥盲盤：不顯示系統數量，由護理師獨立清點</span><span class="en">Blind count for controlled drugs: the system hides its count so the nurse counts independently</span></figcaption></figure>
+          <figure class="fig"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/ui-adc-witness.webp" alt="雙人見證畫面，提示第二位人員感應識別證" loading="lazy" width="1600" height="900"></button>
+            <figcaption><span class="zh">雙人見證：第二位人員感應識別證後才能繼續</span><span class="en">Double witness: a second person taps their ID badge before the task continues</span></figcaption></figure>
+        </div>
+      </div>
+
+      <div class="group">
+        <span class="label"><span class="zh">病房｜Cart 智慧藥車</span><span class="en">Ward · Cart</span></span>
+        <h3><span class="zh">推到床邊的最後一哩</span><span class="en">The last mile to the bedside</span></h3>
+        <p><span class="zh">藥車把藥盒從護理站帶到病床邊，護理師在床邊完成取藥、退藥與抽換藥盒，並確認每一次給藥：實際給了多少劑量，或為什麼沒給，都會被記錄下來，補上閉環給藥的最後一段。</span><span class="en">The cart carries bins from the nursing station to the bedside, where nurses dispense, return and swap bins and confirm each administration. The actual dose given, or the reason it wasn’t, is recorded, closing the loop.</span></p>
+        <div class="shots">
+          <figure class="fig wide"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/ui-cart-admin.webp" alt="床邊給藥確認視窗：可輸入實際給藥劑量 1.5，並選擇已給藥或取消並填寫原因" loading="lazy" width="1600" height="900"></button>
+            <figcaption><span class="zh">床邊給藥確認：可記錄實際劑量（例如半錠），取消時必須填寫原因</span><span class="en">Confirming administration at the bedside: record the actual dose, such as half a tablet, and give a reason when cancelling</span></figcaption></figure>
+          <figure class="fig"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/ui-cart-home.webp" alt="智慧藥車首頁，包含補藥、取藥、Override、抽換藥盒、報表等功能" loading="lazy" width="1600" height="900"></button>
+            <figcaption><span class="zh">藥車首頁：與 Bin Manager 使用同一套版型，換硬體不用重新學</span><span class="en">Cart home: the same layout as Bin Manager, so moving between devices needs no relearning</span></figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="impact">
+      <h2><span class="zh">成果</span><span class="en">Impact</span></h2>
+      <h3><span class="zh">每次藥品配送從 90 分鐘縮短到 10 分鐘</span><span class="en">Each medication delivery went from 90 minutes to 10</span></h3>
+      <p><span class="zh">根據研華官方應用案例，醫院在護理站導入智慧藥櫃與 MedTRx 後，每次藥品配送時間從 90 分鐘縮短到 10 分鐘，中央藥局一趟就能配送更多種類的藥品，也降低了對夜班藥師的依賴。</span><span class="en">According to Advantech’s published case study, after the hospital installed the cabinets with MedTRx at the nursing station, each medication delivery dropped from 90 minutes to 10. The central pharmacy could send more kinds of drugs per trip and relied less on night-shift pharmacists.</span></p>
+      <h3><span class="zh">一套規格，支撐 7 個醫院專案</span><span class="en">One spec system behind 7 hospital projects</span></h3>
+      <p><span class="zh">3 種給藥模式與 6 份操作模式規格，涵蓋了 7 家醫院的專案和內部標準版。新專案從「選模式、補差異」開始，PM 和工程師不用再從空白頁討論。</span><span class="en">Three dispensing models and six mode specs now cover 7 hospital projects plus the internal standard edition. New projects start by choosing a mode and noting the differences, rather than from a blank page.</span></p>
+    </section>
+
+    <section id="reflection">
+      <h2><span class="zh">結語與反思</span><span class="en">Reflection</span></h2>
+      <h3><span class="zh">先對齊流程，再設計畫面</span><span class="en">Agree on the flow before the screens</span></h3>
+      <p><span class="zh">在牽涉多個角色和硬體的系統裡，最大的風險不是畫面不好看，而是大家對流程的理解不一樣。先把流程畫清楚，後面的討論才會快。</span><span class="en">In a system with many roles and devices, the biggest risk isn’t a clumsy screen. It’s people picturing different workflows. Getting the flow on paper first made every later conversation faster.</span></p>
+      <h3><span class="zh">把客製需求變成可重用的模式</span><span class="en">Turn custom requests into reusable patterns</span></h3>
+      <p><span class="zh">面對每家醫院不同的要求，我學到與其一次次客製，不如找出背後的共同結構，把差異收斂成少數幾種模式。這讓產品可以規模化，也讓設計決策有依據。</span><span class="en">Faced with a different request from every hospital, I learned that finding the shared structure beats customizing again and again. Collapsing the differences into a few modes let the product scale and gave design decisions something to stand on.</span></p>
+      <h3><span class="zh">安全機制要融入日常操作</span><span class="en">Safety has to fit the daily routine</span></h3>
+      <p><span class="zh">在醫療場域，安全檢查一旦太繁瑣就會被繞過。盲盤和雙人見證必須自然地出現在操作步驟裡，而不是額外的負擔。</span><span class="en">In healthcare, safety checks that feel like extra work get skipped. Blind counts and double witness had to appear naturally inside the task, not as an added burden.</span></p>
+    </section>
+  </article>
+</div>
+
+<div class="wrap">
+  <a class="next" href="../../ick/dist/index.html">
+    <div><span class="k"><span class="zh">下一個專案</span><span class="en">Next project</span></span><h2>iClinic Kiosk</h2></div>
+    <div class="shot"><img src="../../pic/ick.png" alt="" loading="lazy"></div>
+  </a>
+</div>
+</main>
+
+<footer class="foot" id="contact">
+  <div class="wrap">
+    <h2><span class="zh">一起做點什麼吧 👋</span><span class="en">Let’s create together 👋</span></h2>
+    <a class="mail" href="mailto:Lynnwu830@gmail.com">Lynnwu830@gmail.com</a>
+    <div class="foot-row">
+      <span>© <span data-year>2026</span> Lynn Wu</span>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/lynn-wu-350723192/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="../../about/dist/LynnResume2026.pdf" download="LynnWu_Resume_2026.pdf" target="_blank" rel="noopener"><span class="zh">履歷</span><span class="en">Résumé</span></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<script src="../../assets/lw.js?v=6"></script>
+
+</body>
+</html>

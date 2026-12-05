@@ -70,7 +70,7 @@
   }
   var zs=document.querySelectorAll('.zoom'); if(!zs.length) return;
   var lb=document.createElement('div'); lb.className='lb'; lb.setAttribute('role','dialog'); lb.setAttribute('aria-modal','true');
-  lb.innerHTML='<button type="button"><span class="zh">關閉</span><span class="en">Close</span></button><img alt="">';
+  lb.innerHTML='<button type="button" aria-label="關閉 / Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><img alt="">';
   document.body.appendChild(lb);
   var img=lb.querySelector('img'), last=null;
   function close(){lb.classList.remove('open'); document.body.style.overflow=''; if(last) last.focus();}
