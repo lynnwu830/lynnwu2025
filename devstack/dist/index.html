@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Device Software Stack｜Lynn Wu</title>
+<meta name="description" content="Device Software Stack 是研華智慧零售設備的軟體工具套件，提供週邊整合、設備診斷與批次部署三個工具。我負責三個工具的 UI/UX 設計，並導入 SUS 易用性問卷驗證設計。">
+<meta name="title-zh" content="Device Software Stack｜Lynn Wu"><meta name="title-en" content="Device Software Stack | Lynn Wu">
+<meta name="desc-zh" content="Device Software Stack 是研華智慧零售設備的軟體工具套件，提供週邊整合、設備診斷與批次部署三個工具。我負責三個工具的 UI/UX 設計，並導入 SUS 易用性問卷驗證設計。"><meta name="desc-en" content="Device Software Stack is Advantech’s software suite for smart retail devices, with tools for peripheral integration, device diagnostics and batch deployment. I designed all three and validated them with SUS usability surveys.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="../../favicon.ico?v=4" sizes="48x48"><link rel="icon" href="../../favicon.svg?v=4" type="image/svg+xml"><link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Noto+Sans+TC:wght@400;500;600;700&family=Unbounded:wght@500;600&display=swap">
+<link rel="stylesheet" href="../../assets/lw.css?v=14">
+<script>(function(){try{var q=new URLSearchParams(location.search).get('lang'),s=localStorage.getItem('lw-lang'),l=q||s||'en';document.documentElement.lang=l==='en'?'en':'zh-Hant'}catch(e){}})();</script>
+<script type="text/javascript">
+  (function(c,l,a,r,i,t,y){
+    c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+    t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+    y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+  })(window, document, "clarity", "script", "r7ngzg8j4g");
+</script>
+</head>
+<body>
+<a class="skip" href="#main"><span class="zh">跳到主要內容</span><span class="en">Skip to content</span></a>
+<nav class="nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="../../index.html">LYNN WU</a>
+    <ul>
+      <li><a href="../../works/index.html"><span class="zh">作品</span><span class="en">Work</span></a></li>
+      <li><a href="../../about/dist/index.html" ><span class="zh">關於我</span><span class="en">About</span></a></li>
+      <li><div class="lang" role="group" aria-label="Language / 語言">
+        <button type="button" data-lang="zh" aria-pressed="false">中</button>
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      </div></li>
+    </ul>
+  </div>
+</nav>
+<main id="main">
+<header class="cs-head">
+  <div class="wrap">
+    <a class="back" href="../../works/index.html"><span class="zh">← 所有作品</span><span class="en">← All work</span></a>
+    <h1>Device Software Stack</h1>
+    <p class="cs-sub"><span class="zh">讓研華智慧零售設備快速整合、輕鬆部署，並提供最佳化的應用體驗</span><span class="en">Rapid integration, easy deployment and an optimized application experience for Advantech’s smart retail devices</span></p>
+    <dl class="facts">
+      <div><dt><span class="zh">角色</span><span class="en">Role</span></dt><dd>UI/UX Design<br>Usability Testing</dd></div>
+      <div><dt><span class="zh">工具</span><span class="en">Tools</span></dt><dd>Figma<br>Google Forms</dd></div>
+      <div><dt><span class="zh">時程</span><span class="en">Timeline</span></dt><dd><span class="zh">2024 年</span><span class="en">2024</span></dd></div>
+    </dl>
+  </div>
+</header>
+
+<div class="wrap">
+  <figure class="cs-hero"><img src="./pic/hero.webp" alt="Device Software Stack 三個工具的介面：Peripheral Integration Kit 平台選擇、Device Diagnostic Tool 儀表板、Staging Go-Live Tool 總覽" width="2400" height="1052" style="aspect-ratio:2400/1052"></figure>
+</div>
+
+<div class="wrap cs">
+  <nav class="toc" aria-label="On this page">
+    <ol>
+      <li><a href="#overview"><span class="zh">專案簡介</span><span class="en">Overview</span></a></li>
+      <li><a href="#background"><span class="zh">專案背景</span><span class="en">Background</span></a></li>
+      <li><a href="#design"><span class="zh">設計重點</span><span class="en">Design</span></a></li>
+      <li><a href="#testing"><span class="zh">易用性測試</span><span class="en">Testing</span></a></li>
+      <li><a href="#next"><span class="zh">後續發展</span><span class="en">What’s next</span></a></li>
+      <li><a href="#reflection"><span class="zh">結語與反思</span><span class="en">Reflection</span></a></li>
+    </ol>
+  </nav>
+
+  <article class="cs-body">
+
+    <section id="overview">
+      <h2><span class="zh">專案簡介</span><span class="en">Overview</span></h2>
+      <p class="intro"><span class="zh">Device Software Stack（DevStack）是研華智慧零售設備的軟體工具套件，核心價值是讓設備<strong>快速整合、輕鬆部署，並提供最佳化的應用體驗</strong>。它協助各區 FAE 與系統整合商，在 POS、Kiosk 等設備上完成週邊安裝、設備檢測與批次設定。</span><span class="en">Device Software Stack (DevStack) is Advantech’s software suite for smart retail devices. Its promise is <strong>rapid integration, easy deployment and an optimized application experience</strong>. It helps field engineers and system integrators install peripherals, check device health and configure POS and kiosk devices in batches.</span></p>
+      <p><span class="zh">我負責其中三個工具的 UI/UX 設計，從流程、介面到規格交付；並把 SUS 易用性問卷帶進開發流程，邀請各區團隊實際試用、量化回饋，讓下一輪優化有明確依據。</span><span class="en">I designed three of its tools end to end, from flows and screens to developer specs. I also brought SUS usability surveys into the process, asking regional teams to try each tool and score it, so every next iteration had real evidence behind it.</span></p>
+    </section>
+
+    <section id="background">
+      <h2><span class="zh">專案背景</span><span class="en">Background</span></h2>
+      <h3><span class="zh">使用者是在現場處理設備的技術人員</span><span class="en">Built for technicians working on site</span></h3>
+      <p><span class="zh">DevStack 的使用者多半是 FAE、POS 專員與系統整合商。他們常在客戶門市或產線上，一台台安裝週邊、排查問題、套用設定；手上的設備型號多、螢幕尺寸從 960×600 到 1920×1080 都有，需要的是「打開就知道狀態、照著做就能完成」的工具。</span><span class="en">DevStack’s users are mostly field application engineers, POS specialists and system integrators. They work in stores and on production lines, setting up peripherals, troubleshooting and applying settings device by device. They handle many models with screens from 960×600 to 1920×1080, so they need tools that show status at a glance and can be followed step by step.</span></p>
+      <p><span class="zh">三個工具各自負責一段工作：</span><span class="en">Each tool covers one part of the job:</span></p>
+      <dl class="pains">
+        <div><dt><span class="e">🔌</span>Peripheral Integration Kit</dt>
+          <dd><span class="zh">收錄研華設備所需的週邊驅動與 SDK，涵蓋 MSR、條碼掃描器、印表機、VFD、錢箱、智慧卡、RFID 與燈條，整合成一個安裝包，支援 USC、UTC、UBX 系列，讓商業應用快速整合。</span><span class="en">Every peripheral driver and SDK an Advantech device needs, from MSR, barcode scanners, printers, VFDs and cash drawers to smart cards, RFID and light bars, in one installer for the USC, UTC and UBX series, so business apps integrate fast.</span></dd></div>
+        <div><dt><span class="e">🩺</span>Device Diagnostic Tool</dt>
+          <dd><span class="zh">即時診斷 CPU、記憶體、儲存與感測器等硬體，提供平台與週邊檢測、無人值守的自動測試、可設定門檻值的即時警示，並能匯出 log、診斷 QR code 或上傳 FTP。</span><span class="en">Real-time diagnostics for the CPU, memory, storage and sensors, with platform and peripheral tests, unattended auto tests, threshold-based alerts, and reports exported as logs, diagnostic QR codes or FTP uploads.</span></dd></div>
+        <div><dt><span class="e">🚀</span>Staging Go-Live Tool</dt>
+          <dd><span class="zh">設定好一台設備的電源、排程省電、顯示、Kiosk 模式與網路，再透過 QR code 或設定檔複製到其他設備，簡化大量部署。</span><span class="en">Configure one device’s power, energy schedule, display, kiosk mode and network, then copy those settings to other devices with a QR code or configuration file.</span></dd></div>
+      </dl>
+    </section>
+
+    <section id="design">
+      <h2><span class="zh">設計重點</span><span class="en">Design</span></h2>
+      <p><span class="zh">我參與了 Device Software Stack 從前期到上線後的設計工作，依階段負責不同任務：</span><span class="en">I worked on Device Software Stack from the early stages through to after launch, with a different focus in each phase:</span></p>
+      <dl class="pains">
+        <div><dt><span class="e">🔍</span><span class="zh">前期</span><span class="en">Early</span></dt>
+          <dd><span class="zh">競品分析、規格確認。</span><span class="en">Competitor analysis and confirming specs.</span></dd></div>
+        <div><dt><span class="e">🎨</span><span class="zh">中期</span><span class="en">Middle</span></dt>
+          <dd><span class="zh">介面風格提案、功能畫面設計。</span><span class="en">Proposing the visual style and designing every feature screen.</span></dd></div>
+        <div><dt><span class="e">🔁</span><span class="zh">後期</span><span class="en">Later</span></dt>
+          <dd><span class="zh">蒐集使用回饋、功能維護與擴增。</span><span class="en">Gathering feedback, maintaining and extending features.</span></dd></div>
+      </dl>
+
+      <div class="group">
+        <span class="label"><span class="zh">01｜共用框架</span><span class="en">01 · Shared framework</span></span>
+        <h3><span class="zh">三個工具，一套一致的版型</span><span class="en">Three tools, one consistent layout</span></h3>
+        <p><span class="zh">三個工具共用同一套結構：左側導覽、深藍標題列，以及顯示目前設備型號的「My Product」資訊區。使用者學會一個，另外兩個也能直接上手。介面寬度在 1280px 以上時，導覽會展開顯示文字；較小的設備螢幕則收合成圖示，把空間留給內容。</span><span class="en">All three tools share one structure: a side navigation, a navy title bar and a “My Product” panel showing the current device model. Learn one and the others feel familiar. At 1280px and wider the navigation expands with labels; on smaller device screens it collapses to icons to leave room for content.</span></p>
+        <figure class="fig"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/staging-nav.webp?v=3" alt="左為 Device Diagnostic Tool 首頁，右為 Staging Go-Live Tool 首頁，兩者共用相同版型" loading="lazy" width="2296" height="723"></button>
+        <figcaption><span class="zh">左：Device Diagnostic Tool 首頁；右：Staging Go-Live Tool 首頁</span><span class="en">Left: Device Diagnostic Tool home. Right: Staging Go-Live Tool home</span></figcaption></figure>
+      </div>
+
+      <div class="group">
+        <span class="label"><span class="zh">02｜Onboarding</span><span class="en">02 · Onboarding</span></span>
+        <h3><span class="zh">主動提案 Onboarding，讓第一次使用就順手</span><span class="en">Proposing an onboarding flow so first use goes smoothly</span></h3>
+        <p><span class="zh">Device Diagnostic Tool 安裝完成後，使用者要先完成 USB、COM port 等必要設定，才能開始診斷；但原本的流程沒有引導，使用者得自己找到設定位置。我從使用者體驗的角度，主動向產品團隊提案加入 Onboarding 環節：開啟工具時可以選擇匯入設定檔快速完成，或依步驟手動設定，完成後直接帶到診斷功能，並告知使用手冊的位置。</span><span class="en">After installing the Device Diagnostic Tool, users have to set up USB and COM ports before they can run any diagnostics, but nothing guided them there. Looking at it from the user’s side, I proposed an onboarding step to the product team. On first launch, people can import a configuration file to finish in one go, or follow the steps to set things up by hand. The last step takes them straight into diagnostics and points to the user manual.</span></p>
+        <figure class="fig"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/onboarding.webp" alt="Onboarding 流程：選擇匯入設定檔或手動設定、預先設定 USB 與 COM 清單、完成後開始診斷" loading="lazy" width="1850" height="405"></button>
+        <figcaption><span class="zh">Onboarding：選擇匯入或手動設定 → 依步驟完成 USB／COM 設定 → 直接開始診斷</span><span class="en">Onboarding: import or set up by hand → configure USB and COM step by step → start diagnosing</span></figcaption></figure>
+      </div>
+
+      <div class="group">
+        <span class="label"><span class="zh">03｜Device Diagnostic Tool</span><span class="en">03 · Device Diagnostic Tool</span></span>
+        <h3><span class="zh">一眼看出設備哪裡異常</span><span class="en">Spot a problem at a glance</span></h3>
+        <figure class="fig"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/sizes.webp" alt="改版後的 Device Diagnostic Tool 首頁在 960×600、1366×768、1920×1080 三種螢幕尺寸下的版面" loading="lazy" width="2400" height="637"></button>
+        <figcaption><span class="zh">改版後首頁：960×600、1366×768、1920×1080 三種螢幕尺寸</span><span class="en">The redesigned home screen at 960×600, 1366×768 and 1920×1080</span></figcaption></figure>
+        <p><span class="zh">原版儀表板只用數字呈現各項狀態，卡片在 1366×768 的螢幕上放不下、要捲動才看得完，異常時也只有數字變紅，不容易注意到。</span><span class="en">The original dashboard showed every status as plain numbers. On a 1366×768 screen the cards didn’t fit without scrolling, and a problem only showed up as a number turning red.</span></p>
+        <p><span class="zh">新版依資訊類型重新設計卡片：儲存、記憶體、電池這類單一數值改用圓環與電量圖；CPU、GPU 這類運行效能放大數字；網路與印表機用圖示表達連線狀態。每張卡片都定義了正常、異常與空狀態，異常時圖表與數值一起變色、印表機缺紙會跳出警示圖示，讓技術人員不用細讀就能判斷。</span><span class="en">The new version designs each card around the kind of data it shows. Single values like storage, memory and battery get rings and a battery gauge; performance figures like CPU and GPU get large numbers; network and printer use icons for connection status. Every card has normal, warning and empty states: charts and numbers change color together when something is wrong, and an out-of-paper printer shows a warning icon, so technicians can judge without reading closely.</span></p>
+        <figure class="fig"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/compare.webp" alt="原版與新版儀表板卡片的對照表，分為正常、異常、空狀態" loading="lazy" width="2400" height="2173"></button>
+        <figcaption><span class="zh">新舊卡片對照：依視覺化圖表、運行效能、連線狀態、系統資訊分類，並定義正常、異常、空狀態</span><span class="en">Old vs new cards, grouped by charts, performance, connectivity and system info, each with normal, warning and empty states</span></figcaption></figure>
+        <figure class="fig"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/dashboard.webp" alt="新版 Device Diagnostic Tool 儀表板" loading="lazy" width="1920" height="1079"></button>
+        <figcaption><span class="zh">新版儀表板：所有狀態在一個畫面內看完，右上角可直接執行自動測試</span><span class="en">The new dashboard: every status on one screen, with Auto Test one click away</span></figcaption></figure>
+      </div>
+
+      <div class="group">
+        <span class="label"><span class="zh">04｜模組診斷工具</span><span class="en">04 · Unit diagnosis tools</span></span>
+        <h3><span class="zh">線性流程，一步步引導完成測試</span><span class="en">A linear flow that walks people through each test</span></h3>
+        <p><span class="zh">Device Diagnostic Tool 把 CPU、USB、印表機、條碼掃描器、MSR、錢箱等 21 種週邊各做成一個模組診斷工具，每個工具都採用同一套線性流程：勾選測試項目、開始測試、依提示操作、查看結果。以 MSR（磁條讀卡機）為例，開始測試後畫面會提示使用者刷卡，讀卡機沒反應時可直接標記 Fail；刷卡後系統跳出讀到的卡號請使用者確認；測試過程以進度條顯示完成比例與執行時間，結束後逐項列出 Pass 或 Fail，需要時可直接重新測試。</span><span class="en">Device Diagnostic Tool turns each of 21 peripherals, from CPU and USB to printers, barcode scanners, MSRs and cash drawers, into its own diagnosis tool, and every one follows the same linear flow: pick the test items, start, follow the prompts, then read the result. Take the MSR (magnetic stripe reader): once the test starts, the tool prompts the user to swipe a card, or mark it Fail if the reader doesn’t respond. After the swipe, it shows the number it read and asks the user to confirm it. A progress bar shows how far the test has come and how long it has run, and the result lists Pass or Fail for each item, with Restart one click away.</span></p>
+        <figure class="proto-fig"><div class="proto desk" role="img" aria-label="動態示範：選擇 MSR、勾選測試項目並開始、依提示刷卡、確認卡號、查看測試進度與結果" data-w="1366" data-h="900" data-base="./pic/msr/" data-proto='[{"src": "0.webp", "zh": "從模組診斷工具列表選擇 MSR", "en": "Pick MSR from the unit diagnosis tools", "tap": [473, 732], "in": "fade"}, {"src": "1.webp", "zh": "勾選測試項目，按下 Start", "en": "Select the test items and press Start", "tap": [1240, 167], "in": "push"}, {"src": "2.webp", "zh": "依畫面提示刷卡；讀卡機沒反應可直接按 Fail", "en": "Follow the prompt to swipe a card, or press Fail if the reader doesn’t respond", "in": "fade", "wait": 2400}, {"src": "3.webp", "zh": "刷卡後確認讀到的卡號", "en": "Confirm the card number it read", "tap": [572, 584], "in": "fade"}, {"src": "4.webp", "zh": "進度條顯示完成比例與執行時間", "en": "A progress bar shows how far the test has come", "in": "fade", "wait": 2000}, {"src": "5.webp", "zh": "逐項列出 Pass／Fail 結果", "en": "Pass or Fail, item by item", "in": "fade", "wait": 2600}]'><div class="proto-screen"></div></div>
+          <figcaption><span class="proto-cap" aria-live="off"></span><span class="proto-bar"><span class="proto-dots" aria-hidden="true"></span><button class="proto-play" type="button" aria-pressed="false" aria-label="暫停／播放動畫 / Pause or play animation"><svg class="i-pause" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" rx="1"/><rect x="9.5" y="2" width="3.5" height="12" rx="1"/></svg><svg class="i-play" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v11a.8.8 0 0 0 1.2.7l9-5.5a.8.8 0 0 0 0-1.4l-9-5.5A.8.8 0 0 0 4 2.5z"/></svg></button></span></figcaption></figure>
+      </div>
+    </section>
+
+    <section id="testing">
+      <h2><span class="zh">易用性測試</span><span class="en">Usability testing</span></h2>
+      <p><span class="zh">產品正式上線前，我規劃了一次跨部門的內部使用者回饋計畫：讓實際會用到工具的同仁先操作一輪，瞭解現版產品的狀況，降低正式上線後才出問題的風險。目標有三個：瞭解使用者對三套工具的主觀操作感受、蒐集功能與介面的改善建議作為後續版本的方向，並確保工具在零售與醫療領域都有一致的操作體驗。</span><span class="en">Before the official release, I planned a cross-department feedback program: the colleagues who would actually use the tools tried them first, so we could see where the product stood and lower the risk of problems after launch. It had three goals: understand how people felt using the three tools, gather feature and UI suggestions to guide the next versions, and make sure the tools felt consistent across retail and healthcare.</span></p>
+      <dl class="stats c3">
+        <div><dt><span class="zh">參與的區域事業單位</span><span class="en">Regional business units</span></dt><dd>6</dd></div>
+        <div><dt><span class="zh">內部同仁（PM、PSM、BDM、FAE）</span><span class="en">Colleagues (PM, PSM, BDM, FAE)</span></dt><dd>12</dd></div>
+        <div><dt><span class="zh">關鍵客戶</span><span class="en">Key customer</span></dt><dd>1</dd></div>
+      </dl>
+      <p class="src"><span class="zh">以零售事業群的測試為例。</span><span class="en">Figures from the retail business group’s round.</span></p>
+
+      <h3><span class="zh">執行方式</span><span class="en">How it ran</span></h3>
+      <p><span class="zh">我用 Google 線上問卷蒐集回饋，每操作完一套工具就立即填寫對應的問卷，趁印象還新鮮時作答，每份約 5 分鐘。問卷分成三個部分：</span><span class="en">I collected feedback with Google Forms. Right after trying each tool, people filled in that tool’s survey while it was still fresh, which took about five minutes. Each survey had three parts:</span></p>
+      <dl class="pains">
+        <div><dt><span class="e">👤</span><span class="zh">Part 1｜填答者資訊</span><span class="en">Part 1 · About the participant</span></dt>
+          <dd><span class="zh">身分（BDM、PSM、FAE、CTOS）與測試的機種型號，方便後續彙整與追蹤。</span><span class="en">Role (BDM, PSM, FAE, CTOS) and the device model tested, so answers could be sorted and followed up.</span></dd></div>
+        <div><dt><span class="e">💬</span><span class="zh">Part 2｜功能與介面回饋</span><span class="en">Part 2 · Features and UI</span></dt>
+          <dd><span class="zh">逐項評分 Key features 滿意度，並開放填寫功能改善、介面改善，以及未來希望加入的功能。</span><span class="en">Satisfaction with each key feature, plus open questions on feature and UI improvements and features people wanted next.</span></dd></div>
+        <div><dt><span class="e">📏</span><span class="zh">Part 3｜SUS 易用性量表</span><span class="en">Part 3 · System Usability Scale</span></dt>
+          <dd><span class="zh">10 題標準化量表，把「好不好用、容易理解嗎」變成分數，作為後續迭代時比較的基準。</span><span class="en">The standard 10-question scale turns “is it easy to use and understand?” into a score to compare against in later iterations.</span></dd></div>
+      </dl>
+
+      <h3><span class="zh">三套工具都達到合格標準</span><span class="en">All three tools passed the benchmark</span></h3>
+      <p><span class="zh">三套工具的 SUS 分數都高於合格標準 68 分，代表學習門檻低，第一次使用的人也能很快上手。</span><span class="en">All three tools scored above the SUS benchmark of 68, a sign that they are easy to learn and first-time users get up to speed quickly.</span></p>
+      <figure class="sus" role="img" aria-label="SUS 分數：Device Diagnostic Tool 81.3，Peripheral Integration Kit 79.5，Staging Go-Live Tool 70，合格標準 68">
+        <div class="sus-row"><span class="sus-name">Device Diagnostic Tool</span><span class="sus-bar"><i style="--v:81.3%"></i></span><b>81.3</b></div>
+        <div class="sus-row"><span class="sus-name">Peripheral Integration Kit</span><span class="sus-bar"><i style="--v:79.5%"></i></span><b>79.5</b></div>
+        <div class="sus-row"><span class="sus-name">Staging Go-Live Tool</span><span class="sus-bar"><i style="--v:70%"></i></span><b>70</b></div>
+        <div class="sus-row sus-axis"><span></span><span class="sus-scale"><em style="left:0">0</em><em class="sus-pass" style="left:68%"><span class="zh">合格 68</span><span class="en">Pass 68</span></em><em style="left:100%">100</em></span><span></span></div>
+      </figure>
+      <p class="src"><span class="zh">三個工具分別由 6、5、4 個區域團隊評分。</span><span class="en">Scored by 6, 5 and 4 regional teams respectively.</span></p>
+
+      <h3><span class="zh">回饋帶出的下一步</span><span class="en">What the feedback pointed to</span></h3>
+      <dl class="pains">
+        <div><dt><span class="e">🏷️</span><span class="zh">狀態用詞要精準</span><span class="en">Precise status wording</span></dt>
+          <dd><span class="zh">完成部署的設備顯示「Staging」會被誤以為還在設定中，建議改為「Staged」，並能讀回目前已套用的設定。</span><span class="en">A finished device labeled “Staging” looked like it was still being set up. Testers suggested “Staged”, plus a way to read back the settings already applied.</span></dd></div>
+        <div><dt><span class="e">🧰</span><span class="zh">更貼近現場的功能</span><span class="en">Features for real field work</span></dt>
+          <dd><span class="zh">例如自動偵測週邊、可設定時長的壓力測試、顯示最後開機時間，以及在小螢幕上自動縮放版面。</span><span class="en">For example auto-detecting peripherals, stress tests with a set duration, showing the last boot time, and scaling the layout on small screens.</span></dd></div>
+      </dl>
+    </section>
+
+    <section id="next">
+      <h2><span class="zh">後續發展</span><span class="en">What’s next</span></h2>
+      <p><span class="zh">之後的規劃包括：</span><span class="en">Next on the roadmap:</span></p>
+      <dl class="pains">
+        <div><dt><span class="e">📱</span><span class="zh">擴大適用設備</span><span class="en">More devices</span></dt>
+          <dd><span class="zh">Diagnostics 延伸到平板與醫療產品，並延續 Windows 版的介面風格設計 Android 版。</span><span class="en">Bringing Diagnostics to tablets and healthcare products, and designing an Android version in the same style as Windows.</span></dd></div>
+        <div><dt><span class="e">🤖</span><span class="zh">AI 預測異常</span><span class="en">AI failure prediction</span></dt>
+          <dd><span class="zh">分析設備檢測紀錄，提前預測可能發生的異常，降低維修與客訴成本。</span><span class="en">Analyzing diagnostic logs to predict failures before they happen, cutting repair and support costs.</span></dd></div>
+      </dl>
+    </section>
+
+    <section id="reflection">
+      <h2><span class="zh">結語與反思</span><span class="en">Reflection</span></h2>
+      <h3><span class="zh">為專業使用者設計，清楚比華麗重要</span><span class="en">For expert users, clarity beats decoration</span></h3>
+      <p><span class="zh">技術人員要的是快速判斷、少犯錯。把狀態視覺化、把異常凸顯出來、把流程拆成可以照著做的步驟，比任何裝飾都更有幫助。</span><span class="en">Technicians want to judge quickly and avoid mistakes. Making status visual, making problems stand out and breaking flows into steps people can follow helps far more than any decoration.</span></p>
+      <h3><span class="zh">用數字讓設計討論有共同語言</span><span class="en">Numbers give design discussions a shared language</span></h3>
+      <p><span class="zh">SUS 分數和分類後的回饋，讓 PM、工程與設計可以對同一份證據討論優先順序，而不是各說各話。</span><span class="en">SUS scores and sorted feedback let PM, engineering and design weigh priorities against the same evidence instead of opinions.</span></p>
+      <h3><span class="zh">一致的框架讓產品線一起成長</span><span class="en">A shared framework lets a product line grow together</span></h3>
+      <p><span class="zh">三個工具共用版型，讓新工具可以更快設計與開發，使用者也不必重新學習。</span><span class="en">Sharing one layout means new tools can be designed and built faster, and users never have to start from scratch.</span></p>
+    </section>
+  </article>
+</div>
+
+<div class="wrap">
+  <a class="next" href="../../ick/dist/index.html">
+    <div><span class="k"><span class="zh">下一個專案</span><span class="en">Next project</span></span><h2>iClinic Kiosk</h2></div>
+    <div class="shot"><img src="../../pic/ick.png" alt="" loading="lazy"></div>
+  </a>
+</div>
+</main>
+
+<footer class="foot" id="contact">
+  <div class="wrap">
+    <h2><span class="zh">一起做點什麼吧 👋</span><span class="en">Let’s create together 👋</span></h2>
+    <a class="mail" href="mailto:Lynnwu830@gmail.com">Lynnwu830@gmail.com</a>
+    <div class="foot-row">
+      <span>© <span data-year>2026</span> Lynn Wu</span>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/lynn-wu-350723192/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="../../about/dist/LynnResume2026.pdf" download="LynnWu_Resume_2026.pdf" target="_blank" rel="noopener"><span class="zh">履歷</span><span class="en">Résumé</span></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<script src="../../assets/lw.js?v=10"></script>
+
+</body>
+</html>

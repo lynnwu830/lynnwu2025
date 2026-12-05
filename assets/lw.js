@@ -111,11 +111,11 @@
 (function(){
   var els=document.querySelectorAll('.proto'); if(!els.length) return;
   var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var W=393,H=852,SHEET=515;
+  var SHEET=515;
   function sleep(ms){return new Promise(function(r){setTimeout(r,ms)})}
   function mk(tag,cls){var e=document.createElement(tag); if(cls) e.className=cls; return e}
   els.forEach(function(el){
-    var steps=JSON.parse(el.getAttribute('data-proto')), base=el.getAttribute('data-base')||'';
+    var steps=JSON.parse(el.getAttribute('data-proto')), base=el.getAttribute('data-base')||'', W=+el.getAttribute('data-w')||393, H=+el.getAttribute('data-h')||852;
     var fig=el.closest('figure'), scr=el.querySelector('.proto-screen');
     var cap=fig.querySelector('.proto-cap'), dotsW=fig.querySelector('.proto-dots'), btn=fig.querySelector('.proto-play');
     var tap=mk('span','proto-tap'); tap.setAttribute('aria-hidden','true'); scr.appendChild(tap);
