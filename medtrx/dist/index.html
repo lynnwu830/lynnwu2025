@@ -42,7 +42,7 @@
   <div class="wrap">
     <a class="back" href="../../works/index.html"><span class="zh">← 所有作品</span><span class="en">← All work</span></a>
     <h1><span class="zh">MedTRx <span style="white-space:nowrap">智慧給藥系統</span></span><span class="en">MedTRx Smart Medication System</span></h1>
-    <p class="cs-sub"><span class="zh">研華閉環式智慧給藥系統（CLMA）</span><span class="en">Advantech’s closed-loop medication administration system</span></p>
+    <p class="cs-sub"><span class="zh">從藥局備藥、護理站取藥到病床邊給藥，整理整套智慧給藥系統的操作流程</span><span class="en">Organizing the workflow of a medication system, from preparing drugs in the pharmacy to giving them at the bedside</span></p>
     <dl class="facts">
       <div><dt><span class="zh">角色</span><span class="en">Role</span></dt><dd>Lead UI/UX Design<br>Workflow &amp; Spec Design<br>Design Handoff</dd></div>
       <div><dt><span class="zh">工具</span><span class="en">Tools</span></dt><dd>Figma</dd></div>
@@ -71,8 +71,8 @@
 
     <section id="overview">
       <h2><span class="zh">專案簡介</span><span class="en">Overview</span></h2>
-      <p class="intro"><span class="zh">MedTRx 是研華智慧醫療的給藥管理軟體，串起藥局、護理站到病床邊的每一個環節，讓每一顆藥從調劑到給藥都可追溯。</span><span class="en">MedTRx is Advantech’s medication management software. It connects the pharmacy, the nursing station and the bedside, so every dose can be traced from dispensing to administration.</span></p>
-      <p><span class="zh">它運行在多種 AMiS 硬體上：藥局的 RFID 藥盒工作站、護理站的智慧藥櫃（ADC），以及推到病床邊的智慧藥車。我負責整套軟體的 UI/UX，從釐清各家醫院的給藥流程，到產出工程師可以直接開發的設計規格。</span><span class="en">It runs on a family of AMiS devices: RFID bin stations in the pharmacy, automated dispensing cabinets (ADC) at the nursing station, and smart carts that go to the bedside. I led the UI/UX for the whole system, from untangling how each hospital dispenses medication to delivering specs engineers could build from directly.</span></p>
+      <p class="intro"><span class="zh">MedTRx 是研華智慧醫療的閉環式給藥系統（CLMA），涵蓋藥局備藥、護理站取藥到病床邊給藥，每一次調劑、取用和給藥都會留下紀錄。</span><span class="en">MedTRx is Advantech’s closed-loop medication administration (CLMA) system. It covers preparing drugs in the pharmacy, taking them out at the nursing station and giving them at the bedside, and every step is logged.</span></p>
+      <p><span class="zh">系統運行在三種 AMiS 硬體上：藥局的 RFID 藥盒工作站（Bin Station）、護理站的智慧藥櫃（ADC），以及推到病床邊的智慧藥車（Cart）。我負責整套軟體的 UI/UX，包括整理各家醫院的給藥流程、規劃操作模式，以及產出工程師可以直接開發的設計規格。</span><span class="en">It runs on three kinds of AMiS hardware: RFID bin stations in the pharmacy, automated dispensing cabinets (ADC) at the nursing station, and smart carts that go to the bedside. I led the UI/UX for the whole system: mapping how each hospital handles medication, defining the operating modes, and writing specs engineers could build from directly.</span></p>
       <dl class="stats">
         <div><dt><span class="zh">每次藥品配送時間</span><span class="en">Per medication delivery</span></dt><dd>90→10<small>min</small></dd></div>
         <div><dt><span class="zh">給藥模式</span><span class="en">Dispensing models</span></dt><dd>3</dd></div>
@@ -103,8 +103,8 @@
     <section id="strategy">
       <h2><span class="zh">設計策略</span><span class="en">Design strategy</span></h2>
       <ol class="steps">
-        <li><h3><span class="zh">把各院流程歸納成 3 種給藥模式</span><span class="en">Distill every hospital into 3 dispensing models</span></h3>
-          <p><span class="zh">我盤點已導入醫院的實際作業，依「藥從哪裡來、由誰拿取、用哪些硬體」歸納出三種模式，讓 PM、業務和工程師用同一套語言討論需求。</span><span class="en">I mapped how each hospital actually worked and grouped them by where drugs come from, who takes them and which devices are involved. The result was three models that gave product, sales and engineering a shared vocabulary.</span></p>
+        <li><h3><span class="zh">先釐清不同醫院的給藥方式</span><span class="en">Sort out how each hospital dispenses</span></h3>
+          <p><span class="zh">我盤點已導入醫院的實際作業，依「藥從哪裡來、由誰拿取、用哪些硬體」歸納出三種模式。之後 PM、業務和工程師討論新醫院時，可以先確認它屬於哪一種，再談細節。</span><span class="en">I went through how each existing hospital actually worked and grouped them by where drugs come from, who takes them and which devices are involved. That gave three models. From then on, when product, sales and engineering discussed a new hospital, they could start by agreeing which model it was.</span></p>
           <div class="tbl" role="region" aria-label="給藥模式比較 / Dispensing models" tabindex="0">
             <table class="modes">
               <thead><tr><th scope="col"></th>
@@ -127,11 +127,11 @@
               </tbody>
             </table>
           </div></li>
-        <li><h3><span class="zh">畫出藥品在硬體之間的流向</span><span class="en">Map how drugs move between devices</span></h3>
-          <p><span class="zh">給藥牽涉多台硬體和多個角色，單看畫面很難討論。我把藥品從藥局出發、經過藥櫃與藥車、送到病患手上，再退回或銷毀的路徑畫成一張圖，讓團隊先對齊流程，再談介面。</span><span class="en">With several devices and roles involved, screens alone couldn’t carry the discussion. I drew the full path of a drug, from the pharmacy through the cabinet and cart to the patient, plus returns and waste, so the team could agree on the flow before talking about UI.</span></p>
+        <li><h3><span class="zh">從藥局到病床，畫出完整的藥品流向</span><span class="en">Map the drug’s path from pharmacy to bedside</span></h3>
+          <p><span class="zh">給藥牽涉多台硬體和多個角色，單看畫面很難討論。我把藥品從藥局出發、經過藥櫃與藥車、送到病患手上，再退回或銷毀的路徑畫成一張圖，先和 PM、工程師確認作業方式，再進一步討論介面。</span><span class="en">With several devices and roles involved, screens alone couldn’t carry the discussion. I drew the full path of a drug, from the pharmacy through the cabinet and cart to the patient, plus returns and waste, so the team could agree on the flow before talking about UI.</span></p>
           <figure class="fig"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/workflow.webp" alt="混合式給藥流程：藥局的藥盒工作站準備藥盒，經智慧藥櫃與藥車，最終給藥到病患，並包含退藥與部分劑量銷毀路徑" loading="lazy" width="2400" height="1144"></button>
             <figcaption><span class="zh">混合式給藥的藥品流向（Prepare、Dispense、Refill、Switch、Return、Waste）</span><span class="en">Drug flow in the hybrid model: prepare, dispense, refill, switch, return and waste</span></figcaption></figure></li>
-        <li><h3><span class="zh">用「模式規格表」取代逐案客製</span><span class="en">Replace one-off customization with mode specs</span></h3>
+        <li><h3><span class="zh">建立共用規格，減少逐案重新設計</span><span class="en">Shared specs instead of redesigning for every hospital</span></h3>
           <p><span class="zh">我把三種給藥模式再細分為 6 種可直接套用的操作模式（M1a–M3），每一種都用同一份 Design Handoff Sheet 定義：功能目標、搭配硬體、各模組的核心功能，以及盲盤、雙人見證等安全機制。新的醫院專案只要選擇模式、再補差異，不必從頭設計。</span><span class="en">I broke the three models into 6 ready-to-use operating modes (M1a–M3). Each one is defined on the same design handoff sheet: its goal, the devices it uses, the core functions of each module, and safety checks like blind counts and double witness. A new hospital picks a mode and adds only what’s different, instead of starting from scratch.</span></p>
           <figure class="fig"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/handoff-m1b.webp" alt="Design Handoff Sheet 範例：Full CLMA（Decentralized）模式，列出功能目標、硬體模組與各模組核心功能" loading="lazy" width="1200" height="1697" style="max-width:560px;margin:0 auto"></button>
             <figcaption><span class="zh">Design Handoff Sheet 範例：Full CLMA（Decentralized）</span><span class="en">Sample design handoff sheet: Full CLMA (Decentralized)</span></figcaption></figure></li>
@@ -140,7 +140,7 @@
 
     <section id="features">
       <h2><span class="zh">功能設計</span><span class="en">Key features</span></h2>
-      <p><span class="zh">三種硬體各自承擔給藥流程中的一段，介面依照使用者與情境分別設計，但共用同一套元件與操作邏輯。</span><span class="en">Each device owns one stretch of the medication journey. Their interfaces are shaped around different users and settings, but share the same components and interaction logic.</span></p>
+      <p><span class="zh">三種硬體各自負責給藥流程中的一段，使用者和操作情境都不同，所以介面分開設計，但共用同一套元件和操作方式。</span><span class="en">Each device handles one part of the medication process, with different users and settings, so each gets its own interface. They still share the same components and ways of working.</span></p>
 
       <div class="group">
         <span class="label"><span class="zh">藥局｜Bin Station 藥盒工作站</span><span class="en">Pharmacy · Bin Station</span></span>
@@ -186,20 +186,20 @@
 
     <section id="impact">
       <h2><span class="zh">成果</span><span class="en">Impact</span></h2>
-      <h3><span class="zh">每次藥品配送從 90 分鐘縮短到 10 分鐘</span><span class="en">Each medication delivery went from 90 minutes to 10</span></h3>
-      <p><span class="zh">根據研華官方應用案例，醫院在護理站導入智慧藥櫃與 MedTRx 後，每次藥品配送時間從 90 分鐘縮短到 10 分鐘，中央藥局一趟就能配送更多種類的藥品，也降低了對夜班藥師的依賴。</span><span class="en">According to Advantech’s published case study, after the hospital installed the cabinets with MedTRx at the nursing station, each medication delivery dropped from 90 minutes to 10. The central pharmacy could send more kinds of drugs per trip and relied less on night-shift pharmacists.</span></p>
-      <h3><span class="zh">一套規格，支撐 7 個醫院專案</span><span class="en">One spec system behind 7 hospital projects</span></h3>
-      <p><span class="zh">3 種給藥模式與 6 份操作模式規格，涵蓋了 7 家醫院的專案和內部標準版。新專案從「選模式、補差異」開始，PM 和工程師不用再從空白頁討論。</span><span class="en">Three dispensing models and six mode specs now cover 7 hospital projects plus the internal standard edition. New projects start by choosing a mode and noting the differences, rather than from a blank page.</span></p>
+      <h3><span class="zh">醫院導入後的配送時間</span><span class="en">Delivery time after rollout</span></h3>
+      <p><span class="zh">根據研華官方應用案例，醫院在護理站導入智慧藥櫃與 MedTRx 後，每次藥品配送時間從 90 分鐘縮短到 10 分鐘，中央藥局一趟就能配送更多種類的藥品，也比較不需要依賴夜班藥師。這是硬體、軟體和醫院作業調整一起帶來的結果，介面設計是其中一部分。</span><span class="en">According to Advantech’s published case study, after the hospital installed the cabinets with MedTRx at the nursing station, each medication delivery dropped from 90 minutes to 10. The central pharmacy could send more kinds of drugs per trip and relied less on night-shift pharmacists. That came from the hardware, the software and the hospital’s own process changes together; the interface was one part of it.</span></p>
+      <h3><span class="zh">一套規格，支援 7 個醫院專案</span><span class="en">One set of specs behind 7 hospital projects</span></h3>
+      <p><span class="zh">3 種給藥模式與 6 種操作模式規格，涵蓋了 7 家醫院的專案和內部標準版。新專案先選模式、再補差異，PM 和工程師不必每次從頭討論。</span><span class="en">Three dispensing models and six mode specs now cover 7 hospital projects plus the internal standard edition. A new project starts by picking a mode and noting what’s different, instead of starting from a blank page.</span></p>
     </section>
 
     <section id="reflection">
       <h2><span class="zh">結語與反思</span><span class="en">Reflection</span></h2>
-      <h3><span class="zh">先對齊流程，再設計畫面</span><span class="en">Agree on the flow before the screens</span></h3>
-      <p><span class="zh">在牽涉多個角色和硬體的系統裡，最大的風險不是畫面不好看，而是大家對流程的理解不一樣。先把流程畫清楚，後面的討論才會快。</span><span class="en">In a system with many roles and devices, the biggest risk isn’t a clumsy screen. It’s people picturing different workflows. Getting the flow on paper first made every later conversation faster.</span></p>
-      <h3><span class="zh">把客製需求變成可重用的模式</span><span class="en">Turn custom requests into reusable patterns</span></h3>
-      <p><span class="zh">面對每家醫院不同的要求，我學到與其一次次客製，不如找出背後的共同結構，把差異收斂成少數幾種模式。這讓產品可以規模化，也讓設計決策有依據。</span><span class="en">Faced with a different request from every hospital, I learned that finding the shared structure beats customizing again and again. Collapsing the differences into a few modes let the product scale and gave design decisions something to stand on.</span></p>
-      <h3><span class="zh">安全機制要融入日常操作</span><span class="en">Safety has to fit the daily routine</span></h3>
-      <p><span class="zh">在醫療場域，安全檢查一旦太繁瑣就會被繞過。盲盤和雙人見證必須自然地出現在操作步驟裡，而不是額外的負擔。</span><span class="en">In healthcare, safety checks that feel like extra work get skipped. Blind counts and double witness had to appear naturally inside the task, not as an added burden.</span></p>
+      <h3><span class="zh">先把流程畫清楚</span><span class="en">Draw the flow first</span></h3>
+      <p><span class="zh">這個專案牽涉藥師、護理師和三種硬體，花最多時間的其實是確認每家醫院實際怎麼給藥。先用流程圖和 PM、工程師確認作業方式，後面討論畫面時，大家才是在同一個前提上。</span><span class="en">With pharmacists, nurses and three kinds of hardware involved, most of the time went into confirming how each hospital actually handled medication. Checking the flow diagram with product and engineering first meant that later screen reviews started from the same assumptions.</span></p>
+      <h3><span class="zh">客製需求背後通常有共同結構</span><span class="en">Custom requests usually share a structure</span></h3>
+      <p><span class="zh">每家醫院的要求看起來都不一樣，但拆開來看，差異多半集中在藥從哪裡來、誰取藥、用哪台設備。抓出這幾個變數後，就能用少數幾種模式涵蓋大部分專案，剩下的再個別補上。</span><span class="en">Every hospital’s requests looked different, but most of the differences came down to where drugs come from, who takes them and which device is used. Once those variables were clear, a few modes covered most projects, and the rest could be added case by case.</span></p>
+      <h3><span class="zh">安全機制放進原本的步驟</span><span class="en">Put safety checks inside the task</span></h3>
+      <p><span class="zh">護理師很忙，額外多一道確認很容易被跳過。設計盲盤和雙人見證時，我盡量讓它們出現在取藥流程原本的步驟裡，而不是另外多一關。</span><span class="en">Nurses are busy, and an extra confirmation step is easy to skip. For blind counts and double witness, I tried to place them inside the existing dispensing steps rather than adding a separate gate.</span></p>
     </section>
   </article>
 </div>

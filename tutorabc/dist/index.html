@@ -42,7 +42,7 @@
   <div class="wrap">
     <a class="back" href="../../works/index.html"><span class="zh">← 所有作品</span><span class="en">← All work</span></a>
     <h1><span class="zh">TutorABC Shop <span style="white-space:nowrap">購物車結帳流程優化</span></span><span class="en">TutorABC Shop Checkout Redesign</span></h1>
-    <p class="cs-sub"><span class="zh">從 GA 數據找出流程斷點，重新設計行動版結帳體驗</span><span class="en">Finding where checkout breaks down in GA, then redesigning it for mobile</span></p>
+    <p class="cs-sub"><span class="zh">從購買漏斗找出問題，重新檢視手機版結帳流程</span><span class="en">Using the purchase funnel to find what’s wrong, then reworking mobile checkout</span></p>
     <dl class="facts">
       <div><dt><span class="zh">角色</span><span class="en">Role</span></dt><dd>Product Design<br>UX Research &amp; Analysis<br>UI Design</dd></div>
       <div><dt><span class="zh">工具</span><span class="en">Tools</span></dt><dd>Figma<br>Google Analytics 4</dd></div>
@@ -71,21 +71,15 @@
 
     <section id="overview">
       <h2><span class="zh">專案簡介</span><span class="en">Overview</span></h2>
-      <p class="intro"><span class="zh">TutorABC Shop 是 TutorABC 的電商平台，以直播帶貨和會員商城為主。我加入後的第一個任務，是找出「加入購物車之後，為什麼大多數人沒有結帳」。</span><span class="en">TutorABC Shop is TutorABC’s e-commerce platform, built around live-stream selling and a member store. My first task after joining was to find out why most people who add something to their cart never check out.</span></p>
-      <p><span class="zh">超過八成的流量來自手機，所以我以行動版為主，從 GA 漏斗數據定位問題段落，實際走完一次購買流程記錄阻力，再參考蝦皮、酷澎、momo 的做法，提出一套分階段上線的結帳優化方案。</span><span class="en">More than 80% of traffic comes from phones, so I focused on mobile. I used the GA funnel to locate where people drop off, walked through a real purchase to note every point of friction, looked at how Shopee, Coupang and momo handle the same steps, and proposed a checkout redesign to ship in phases.</span></p>
-      <dl class="stats">
-        <div><dt><span class="zh">購物車 → 開始結帳</span><span class="en">Cart → begin checkout</span></dt><dd>6.5<small>%</small></dd></div>
-        <div><dt><span class="zh">業界標準</span><span class="en">Industry benchmark</span></dt><dd>42<small>%</small></dd></div>
-        <div><dt><span class="zh">開始結帳 → 完成購買</span><span class="en">Checkout → purchase</span></dt><dd>42.7<small>%</small></dd></div>
-        <div><dt><span class="zh">行動裝置流量</span><span class="en">Mobile traffic</span></dt><dd>84<small>%</small></dd></div>
-      </dl>
-      <p class="src"><span class="zh">數據來源：GA4，2026 年 1 月 1 日至 9 月 16 日；業界標準參考 Baymard Institute。</span><span class="en">Source: GA4, Jan 1 – Sep 16, 2026. Benchmarks from Baymard Institute.</span></p>
+      <p class="intro"><span class="zh">TutorABC Shop 是 TutorABC 的電商平台，以直播帶貨和會員商城為主。我加入後接手的第一個專案，是弄清楚為什麼加入購物車的人，大多數最後沒有結帳。</span><span class="en">TutorABC Shop is TutorABC’s e-commerce platform, built around live-stream selling and a member store. The first project I took on after joining was figuring out why most people who add something to their cart never check out.</span></p>
+      <p><span class="zh">84% 的流量來自手機，所以這次以行動版為主。我先用 GA4 看購買漏斗在哪一段流失最多，再自己走一次完整的購買流程，把卡住的地方記下來，接著比較蝦皮、酷澎、momo 怎麼處理同樣的步驟，整理成一份分階段上線的優化提案。專案還在進行中，部分設計尚在開發或等待上線。</span><span class="en">84% of traffic comes from phones, so I focused on mobile. I used GA4 to see where the funnel loses the most people, went through a full purchase myself and noted where it got stuck, then compared how Shopee, Coupang and momo handle the same steps. The result is a set of changes planned in phases. The project is still in progress, and some of the designs are still being built or waiting to ship.</span></p>
     </section>
 
     <section id="background">
       <h2><span class="zh">專案背景</span><span class="en">Background</span></h2>
       <h3><span class="zh">問題出在結帳的前後兩段</span><span class="en">Two weak points in the funnel</span></h3>
       <p><span class="zh">把購買漏斗拆開來看，有兩段明顯低於業界：加入購物車後，只有 6.5% 的人點進結帳（業界約 42%）；進入結帳後，也只有 42.7% 的人完成付款（業界約 57%），等於近六成的結帳任務失敗。</span><span class="en">Broken down step by step, the funnel had two weak spots. Only 6.5% of people who added to cart went on to checkout, against an industry benchmark of about 42%. Of those who started checkout, only 42.7% paid, against about 57%. Close to six in ten checkouts failed.</span></p>
+      <p class="src"><span class="zh">數據來源：GA4，2026 年 1 月 1 日至 9 月 16 日；業界標準參考 Baymard Institute。</span><span class="en">Source: GA4, Jan 1 – Sep 16, 2026. Benchmarks from Baymard Institute.</span></p>
       <p><span class="zh">原本的結帳頁把訂單、Email、付款方式、優惠券、發票載具全部放在同一頁，手機上要捲動很長，每一區都需要使用者自己填寫或選擇。</span><span class="en">The original checkout put the order, email, payment method, coupon and e-invoice settings on one page. On a phone that meant a long scroll, and every section asked the shopper to fill in or choose something.</span></p>
       <figure class="fig"><button class="zoom" type="button" aria-label="放大圖片 / Enlarge"><img src="./pic/before.webp?v=2" alt="原版行動版結帳頁，一頁包含訂單、Email、付款方式、優惠券、發票載具與訂單明細" loading="lazy" width="1400" height="1820"></button>
         <figcaption><span class="zh">原版結帳頁：所有欄位擠在一頁，付款與優惠都要使用者自己處理</span><span class="en">The original checkout: everything on one page, with payment and coupons left to the shopper</span></figcaption></figure>
@@ -94,7 +88,7 @@
     <section id="research">
       <h2><span class="zh">研究與洞察</span><span class="en">Research &amp; insights</span></h2>
       <ol class="steps">
-        <li><h3><span class="zh">走完一次真實購買，逐步記錄阻力</span><span class="en">Walk through a real purchase and log the friction</span></h3>
+        <li><h3><span class="zh">我實際走了一次完整的購買流程</span><span class="en">I went through a full purchase myself</span></h3>
           <p><span class="zh">我從商品頁一路走到付款完成，把每一步遇到的問題記下來：</span><span class="en">I went from product page to payment and noted every problem along the way:</span></p>
           <dl class="pains">
             <div><dt><span class="e">🛒</span><span class="zh">點擊去結帳</span><span class="en">Going to checkout</span></dt>
@@ -106,23 +100,23 @@
             <div><dt><span class="e">⚠️</span><span class="zh">訂單完成</span><span class="en">After paying</span></dt>
               <dd><span class="zh">付款失敗會直接回到購物車，看不到訂單狀態。</span><span class="en">A failed payment dropped people back in the cart with no order status.</span></dd></div>
           </dl></li>
-        <li><h3><span class="zh">用數據檢驗：阻力不是唯一原因</span><span class="en">Check against the data: friction isn’t the whole story</span></h3>
+        <li><h3><span class="zh">再回頭看數據，問題不只在結帳流程</span><span class="en">Back to the data: checkout isn’t the only problem</span></h3>
           <p><span class="zh">走查發現的阻力確實存在，但 GA 顯示，從購物車被導到登入頁的事件，只占加入購物車使用者的不到 2%，代表多數人根本還沒走到「被要求登入」這一步。對照 Baymard Institute 的研究，42% 的人放棄購物車是因為「只是看看、還沒準備好買」。</span><span class="en">The friction was real, but GA showed that redirects from the cart to the login page came from fewer than 2% of the people who added to cart, so most never reached the point of being asked to log in. Baymard Institute’s research points the same way: 42% of shoppers abandon a cart because they were just browsing.</span></p>
           <p><span class="zh">因此我把問題拆成兩層：購物車到結帳這段，主因是<strong>購買誘因不足</strong>；結帳到付款這段，主因是<strong>填寫內容太繁複</strong>。前者需要行銷與推播配合，後者則是設計可以直接改善的地方。</span><span class="en">So I split the problem in two. Between cart and checkout, the main cause is <strong>not enough reason to buy now</strong>. Between checkout and payment, it’s <strong>too much to fill in</strong>. The first needs marketing and push notifications; the second is something design can fix directly.</span></p></li>
-        <li><h3><span class="zh">參考競品，對齊使用者的習慣</span><span class="en">Learn from the apps shoppers already use</span></h3>
-          <p><span class="zh">台灣使用者熟悉的電商，在同樣的環節都有成熟做法，例如第三方登入、記住常用卡片、付款方式攤開在第一層、自動套用最佳優惠。我逐項對照，整理成「流程環節 × 痛點 × 優化方向 × 參考競品」的建議表，讓團隊討論時有共同依據。</span><span class="en">The e-commerce apps people in Taiwan use every day already solve these steps well: third-party login, saved cards, payment options shown up front, and the best coupon applied automatically. I compared each step and built a table of step, pain point, proposed change and reference product, so the team had common ground to decide from.</span></p>
+        <li><h3><span class="zh">比較其他電商怎麼處理同樣的步驟</span><span class="en">How other shops handle the same steps</span></h3>
+          <p><span class="zh">台灣使用者熟悉的電商，在同樣的環節都有成熟做法，例如第三方登入、記住常用卡片、付款方式攤開在第一層、自動套用最佳優惠。我逐項對照，整理成「流程環節 × 痛點 × 優化方向 × 參考競品」的建議表，團隊討論時可以直接看每一項要改什麼、參考哪一家的做法。</span><span class="en">The e-commerce apps people in Taiwan use every day already solve these steps well: third-party login, saved cards, payment options shown up front, and the best coupon applied automatically. I compared each step and built a table of step, pain point, proposed change and reference product, so the team could see for each step what to change and which app to look at.</span></p>
           <div class="chips"><span>Shopee</span><span>Coupang</span><span>momo</span></div></li>
       </ol>
     </section>
 
     <section id="design">
       <h2><span class="zh">設計優化</span><span class="en">Design</span></h2>
-      <p><span class="zh">設計原則只有一個：<strong>讓使用者少填、少選、少出錯</strong>。能記住的就記住，能預設的就預設，必填的資訊在最適合的時機才出現。</span><span class="en">One principle guided every change: <strong>ask shoppers to type less, choose less and make fewer mistakes</strong>. Remember what can be remembered, preset what can be preset, and ask for required details only at the right moment.</span></p>
+      <p><span class="zh">這次的設計方向是<strong>讓使用者少填、少選、少出錯</strong>：能記住的資料就記住，能預設的就預設，必填資訊在需要的時候才出現。以下是目前的設計方案，各項目的上線時程請見「上線規劃」。</span><span class="en">The direction for every change was <strong>less typing, fewer choices, fewer mistakes</strong>: remember what can be remembered, preset what can be preset, and ask for required details only when they’re needed. These are the current designs; see the roadmap below for what has shipped and what hasn’t.</span></p>
 
       <div class="group">
         <span class="label"><span class="zh">優化 1｜寄送地址</span><span class="en">01 · Shipping address</span></span>
         <h3><span class="zh">在結帳頁直接管理地址</span><span class="en">Manage addresses right in checkout</span></h3>
-        <p><span class="zh">原本寄送資訊在結帳時無法修改，想換地址只能離開流程。新版在結帳頁就能新增、編輯、刪除地址，並設定預設地址；宅配與超商取貨各自保留常用選項，下次結帳直接帶入。</span><span class="en">Shipping details used to be locked at checkout, so changing an address meant leaving the flow. Now shoppers can add, edit, delete and set a default address without leaving checkout. Home delivery and convenience-store pickup each keep their saved options, ready for next time.</span></p>
+        <p><span class="zh">原本寄送資訊在結帳時無法修改，想換地址只能離開流程。新設計讓使用者在結帳頁就能新增、編輯、刪除地址並設定預設地址；宅配與超商取貨各自保留常用選項，下次結帳直接帶入。</span><span class="en">Shipping details used to be locked at checkout, so changing an address meant leaving the flow. In the new design, shoppers can add, edit, delete and set a default address without leaving checkout. Home delivery and convenience-store pickup each keep their saved options, ready for next time.</span></p>
         <figure class="proto-fig"><div class="proto" role="img" aria-label="動態示範：從結帳頁進入寄送方式，編輯並儲存地址" data-base="./pic/proto/" data-proto='[{"src": "checkout.webp", "zh": "結帳頁帶入預設寄送資訊", "en": "Checkout fills in the default shipping info", "tap": [196, 419], "in": "pop"}, {"src": "ship-home.webp", "zh": "直接在結帳流程中管理地址", "en": "Manage addresses without leaving checkout", "tap": [353, 203], "in": "push"}, {"src": "addr-edit.webp", "zh": "編輯地址並設為預設", "en": "Edit an address and set it as default", "tap": [196, 547], "in": "push"}, {"src": "ship-home.webp", "zh": "儲存後回到地址列表", "en": "Saved, back to the address list", "tap": [196, 626], "in": "pop"}]'><div class="proto-screen"></div></div>
           <figcaption><span class="proto-cap" aria-live="off"></span><span class="proto-bar"><span class="proto-dots" aria-hidden="true"></span><button class="proto-play" type="button" aria-pressed="false" aria-label="暫停／播放動畫 / Pause or play animation"><svg class="i-pause" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" rx="1"/><rect x="9.5" y="2" width="3.5" height="12" rx="1"/></svg><svg class="i-play" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v11a.8.8 0 0 0 1.2.7l9-5.5a.8.8 0 0 0 0-1.4l-9-5.5A.8.8 0 0 0 4 2.5z"/></svg></button></span></figcaption></figure>
       </div>
@@ -130,7 +124,7 @@
       <div class="group">
         <span class="label"><span class="zh">優化 2｜Email 驗證</span><span class="en">02 · Email verification</span></span>
         <h3><span class="zh">首購時驗證一次，之後不用再填</span><span class="en">Verify once on the first order, never type it again</span></h3>
-        <p><span class="zh">Email 是寄送電子發票的必要資訊，但每次結帳都要手動輸入，很容易打錯。新版只在第一次購買時寄送驗證碼確認信箱，之後直接綁定帳號，減少欄位也避免填錯。</span><span class="en">Email is required for the e-invoice, but typing it at every checkout led to typos. Now a one-time code confirms the address on the first purchase, and it stays linked to the account after that: one less field, and no more mistakes.</span></p>
+        <p><span class="zh">Email 是寄送電子發票的必要資訊，但每次結帳都要手動輸入，很容易打錯。新設計只在第一次購買時寄送驗證碼確認信箱，之後直接綁定帳號，不用每次再填。</span><span class="en">Email is required for the e-invoice, but typing it at every checkout led to typos. In the new design, a one-time code confirms the address on the first purchase, and it stays linked to the account after that, so there’s nothing to type next time.</span></p>
         <figure class="proto-fig"><div class="proto" role="img" aria-label="動態示範：首次結帳跳出 Email 驗證碼視窗，輸入後完成驗證" data-base="./pic/proto/" data-proto='[{"src": "email0.webp", "zh": "首次結帳時驗證信箱", "en": "Verify the email on the first checkout", "in": "unsheet", "wait": 1400}, {"src": "otp1.webp", "zh": "輸入寄到信箱的 6 位數驗證碼", "en": "Enter the 6-digit code sent by email", "tap": [331, 648], "in": "sheet"}, {"src": "otp2.webp", "zh": "填完驗證碼，按鈕才會啟用", "en": "The button turns on once the code is complete", "tap": [196, 716], "in": "fade", "wait": 1200}, {"src": "email-done.webp", "zh": "驗證完成，之後不用再填", "en": "Verified, never typed again", "in": "unsheet"}]'><div class="proto-screen"></div></div>
           <figcaption><span class="proto-cap" aria-live="off"></span><span class="proto-bar"><span class="proto-dots" aria-hidden="true"></span><button class="proto-play" type="button" aria-pressed="false" aria-label="暫停／播放動畫 / Pause or play animation"><svg class="i-pause" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" rx="1"/><rect x="9.5" y="2" width="3.5" height="12" rx="1"/></svg><svg class="i-play" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v11a.8.8 0 0 0 1.2.7l9-5.5a.8.8 0 0 0 0-1.4l-9-5.5A.8.8 0 0 0 4 2.5z"/></svg></button></span></figcaption></figure>
       </div>
@@ -138,7 +132,7 @@
       <div class="group">
         <span class="label"><span class="zh">優化 3｜付款方式</span><span class="en">03 · Payment</span></span>
         <h3><span class="zh">常用卡片與付款方式攤在第一層</span><span class="en">Saved cards and every payment option, up front</span></h3>
-        <p><span class="zh">原本卡號不會被記住，切換付款方式也要多點一層。新版把所有付款方式展開在第一層，常用卡片直接列出、可設預設；新增卡片時支援鏡頭掃描，不用逐字輸入卡號，並加入 Apple Pay、LINE Pay 等行動支付。</span><span class="en">Cards weren’t saved, and switching payment method took an extra tap. Now every method is laid out on the first level, saved cards are listed with a default, new cards can be scanned with the camera instead of typed, and mobile wallets like Apple Pay and LINE Pay are built in.</span></p>
+        <p><span class="zh">原本卡號不會被記住，切換付款方式也要多點一層。新設計把所有付款方式展開在第一層，常用卡片直接列出、可設預設；新增卡片時可以用鏡頭掃描，不用逐字輸入卡號，也加入 Apple Pay、LINE Pay 等行動支付。</span><span class="en">Cards weren’t saved, and switching payment method took an extra tap. The new design lays out every method on the first level, lists saved cards with a default, lets people scan a new card with the camera instead of typing it, and adds mobile wallets like Apple Pay and LINE Pay.</span></p>
         <figure class="proto-fig"><div class="proto" role="img" aria-label="動態示範：新增信用卡時掃描卡片，自動帶入卡號，回到付款區切換常用卡片" data-base="./pic/proto/" data-proto='[{"src": "card-new.webp", "zh": "新增信用卡", "en": "Add a new card", "tap": [333, 86], "in": "fade"}, {"src": "pay-scan.webp", "zh": "用鏡頭掃描卡片", "en": "Scan the card with the camera", "tap": [196, 426], "in": "fade"}, {"src": "card-filled.webp", "zh": "自動帶入卡號與有效期限", "en": "Card number and expiry filled in automatically", "tap": [200, 409], "in": "fade"}, {"src": "pay-list.webp", "zh": "常用卡片列在第一層，一鍵切換", "en": "Saved cards up front, switch in one tap", "in": "pop", "wait": 2400}]'><div class="proto-screen"></div></div>
           <figcaption><span class="proto-cap" aria-live="off"></span><span class="proto-bar"><span class="proto-dots" aria-hidden="true"></span><button class="proto-play" type="button" aria-pressed="false" aria-label="暫停／播放動畫 / Pause or play animation"><svg class="i-pause" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" rx="1"/><rect x="9.5" y="2" width="3.5" height="12" rx="1"/></svg><svg class="i-play" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v11a.8.8 0 0 0 1.2.7l9-5.5a.8.8 0 0 0 0-1.4l-9-5.5A.8.8 0 0 0 4 2.5z"/></svg></button></span></figcaption></figure>
       </div>
@@ -146,7 +140,7 @@
       <div class="group">
         <span class="label"><span class="zh">優化 4–5｜優惠與錯誤提示</span><span class="en">04–05 · Coupons &amp; errors</span></span>
         <h3><span class="zh">自動套用最佳優惠，錯誤直接帶到欄位</span><span class="en">Apply the best coupon automatically, and jump straight to errors</span></h3>
-        <p><span class="zh">使用者不用再自己挑優惠券：系統自動帶入最划算的組合，並在結帳明細列出每一筆折抵，讓人一眼看到省了多少。送出時若有必填欄位沒填，頁面會自動捲到第一個錯誤欄位並標示「必填」，不用在長頁面裡自己找。</span><span class="en">Shoppers no longer pick coupons themselves. The system applies the best combination and lists every discount in the order summary, so the savings are obvious. If a required field is missing on submit, the page scrolls to the first one and marks it as required, instead of leaving people to hunt down a long page.</span></p>
+        <p><span class="zh">原本優惠券要自己找、自己選。新設計改由系統自動帶入最划算的組合，並在結帳明細列出每一筆折抵。送出時若有必填欄位沒填，頁面會自動捲到第一個錯誤欄位並標示「必填」，不用在長頁面裡自己找。</span><span class="en">Shoppers used to find and pick coupons themselves. In the new design, the system applies the best combination and lists every discount in the order summary. If a required field is missing on submit, the page scrolls to the first one and marks it as required, instead of leaving people to hunt down a long page.</span></p>
         <figure class="proto-fig"><div class="proto" role="img" aria-label="動態示範：結帳明細自動列出折抵，按去付款時捲到未填欄位並提示必填" data-base="./pic/proto/" data-proto='[{"src": "coupon.webp", "zh": "自動套用最佳優惠，逐筆列出折抵", "en": "Best coupon applied, every discount itemized", "tap": [319, 817], "in": "fade", "wait": 2200}, {"src": "error.webp", "zh": "未填欄位自動捲到並提示必填", "en": "Jumps to the missing field and marks it required", "in": "fade", "wait": 2400}]'><div class="proto-screen"></div></div>
           <figcaption><span class="proto-cap" aria-live="off"></span><span class="proto-bar"><span class="proto-dots" aria-hidden="true"></span><button class="proto-play" type="button" aria-pressed="false" aria-label="暫停／播放動畫 / Pause or play animation"><svg class="i-pause" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><rect x="3" y="2" width="3.5" height="12" rx="1"/><rect x="9.5" y="2" width="3.5" height="12" rx="1"/></svg><svg class="i-play" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v11a.8.8 0 0 0 1.2.7l9-5.5a.8.8 0 0 0 0-1.4l-9-5.5A.8.8 0 0 0 4 2.5z"/></svg></button></span></figcaption></figure>
       </div>
@@ -163,17 +157,13 @@
         <div><dt><span class="e">🔭</span><span class="zh">未來規劃</span><span class="en">Later</span></dt>
           <dd><span class="zh">付款成功／失敗的狀態頁，以及特價與優惠推播，提升購買意願。</span><span class="en">Clear payment success and failure states, plus price-drop and offer notifications to give people a reason to buy.</span></dd></div>
       </dl>
-      <p><span class="zh">上線後會持續追蹤「購物車 → 結帳」與「結帳 → 購買」兩段轉換率，作為下一輪調整的依據。</span><span class="en">After launch, the cart-to-checkout and checkout-to-purchase rates will be tracked to guide the next round.</span></p>
+      <p><span class="zh">目前還沒有上線後的數據。各階段上線後，會追蹤「購物車 → 結帳」與「結帳 → 購買」兩段轉換率，再決定下一輪要調整什麼。</span><span class="en">There’s no post-launch data yet. As each phase ships, we’ll track the cart-to-checkout and checkout-to-purchase rates and use them to decide what to adjust next.</span></p>
     </section>
 
     <section id="reflection">
       <h2><span class="zh">結語與反思</span><span class="en">Reflection</span></h2>
-      <h3><span class="zh">先讓數據指出問題，再用設計回答</span><span class="en">Let the data find the problem, then design the answer</span></h3>
-      <p><span class="zh">走查很容易讓人以為「把流程變順就好」，但數據提醒我，大部分人在結帳前就離開了。把問題拆成「誘因」和「阻力」兩層，才知道哪些是設計能解決的、哪些需要跨部門一起處理。</span><span class="en">A walkthrough makes it tempting to think a smoother flow fixes everything, but the data showed most people left before checkout began. Separating motivation from friction made it clear what design could solve alone and what needed other teams.</span></p>
-      <h3><span class="zh">站在使用者已經熟悉的習慣上</span><span class="en">Build on habits people already have</span></h3>
-      <p><span class="zh">電商結帳是使用者每天都在用的流程，與其發明新的互動，不如對齊大家在主流電商已經學會的模式，降低學習成本。</span><span class="en">Shoppers check out on other apps every day. Rather than inventing new interactions, matching the patterns they already know keeps the learning cost close to zero.</span></p>
-      <h3><span class="zh">分階段上線，讓改善可以被驗證</span><span class="en">Ship in phases so every change can be measured</span></h3>
-      <p><span class="zh">把優化拆成小步驟上線，每一步都能對照數據，也讓工程團隊可以依資源排程，而不是等一次大改版。</span><span class="en">Breaking the work into small releases means each step can be checked against the numbers, and engineering can schedule around real capacity instead of waiting for one big redesign.</span></p>
+      <p><span class="zh">這個專案讓我更清楚，數據分析和實際走查需要一起看。走查時，我以為把結帳流程改順就能解決問題，但 GA4 顯示，大部分使用者在進入結帳頁之前就離開了。</span><span class="en">This project showed me that data and hands-on walkthroughs need to be read together. During the walkthrough I assumed a smoother checkout would fix things, but GA4 showed most people left before they even reached the checkout page.</span></p>
+      <p><span class="zh">所以我把「購買意願」和「結帳操作」分開處理：前者需要和行銷、推播一起想辦法，後者則是設計可以直接改的部分，後續的優化方向也因此比較明確。</span><span class="en">So I treated “wanting to buy” and “getting through checkout” as separate problems. The first needs marketing and notifications; the second is something design can change directly. Splitting them made it much clearer where the design work should go.</span></p>
     </section>
   </article>
 </div>
