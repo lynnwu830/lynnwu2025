@@ -1,11 +1,11 @@
-/* Language toggle: ?lang=en|zh  >  saved choice  >  browser language */
+/* Language toggle: ?lang=en|zh  >  saved choice  >  English */
 (function(){
   var root=document.documentElement, KEY='lw-lang';
   function pick(){
     var q=new URLSearchParams(location.search).get('lang');
     if(q==='en'||q==='zh') return q;
     try{var s=localStorage.getItem(KEY); if(s) return s;}catch(e){}
-    return /^zh/i.test(navigator.language||'') ? 'zh' : 'en';
+    return 'en';
   }
   function apply(l){
     root.lang = l==='en' ? 'en' : 'zh-Hant';
