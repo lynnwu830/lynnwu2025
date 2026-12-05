@@ -451,9 +451,9 @@ html:not([lang="en"]) .page-head h1{line-height:1.15}
 /* ---------- hero doodles: cat, coffee, camera (same flat style as the yellow ball) ---------- */
 .hero-deco{position:absolute;inset:0;pointer-events:none;z-index:0}
 .deco{position:absolute;display:block;height:auto}
-.deco-cat{width:clamp(120px,12vw,180px);right:clamp(36px,9vw,150px);bottom:-2px}
-.deco-coffee{width:clamp(62px,5.6vw,86px);right:clamp(180px,22vw,360px);bottom:-2px}
-.deco-cam{width:clamp(110px,10vw,150px);right:clamp(130px,16vw,270px);top:47%;transform:rotate(-8deg)}
+.deco-cat{width:clamp(96px,9.6vw,144px);right:clamp(36px,9vw,150px);bottom:-2px}
+.deco-coffee{width:clamp(50px,4.5vw,68px);right:clamp(150px,19vw,310px);bottom:-2px}
+.deco-cam{width:clamp(88px,8vw,120px);right:clamp(120px,15vw,250px);top:50%;transform:rotate(-8deg)}
 @media (prefers-reduced-motion:no-preference){
   .deco-cam{animation:cam-bob 7s ease-in-out -2s infinite}
   .deco-cat .tail{transform-origin:156px 216px;animation:tail 3.2s ease-in-out infinite}
@@ -465,11 +465,11 @@ html:not([lang="en"]) .page-head h1{line-height:1.15}
   @keyframes steam{0%,100%{opacity:.25;transform:translateY(4px)}50%{opacity:.85;transform:translateY(-4px)}}
 }
 @media (max-width:900px){ /* narrow: doodles sit on the bottom edge, ball moves top-right */
-  .hero{padding-bottom:calc(clamp(64px,10vh,120px) + 104px)}
+  .hero{padding-bottom:calc(clamp(64px,10vh,120px) + 84px)}
   .hero::after{top:22px;right:22px;bottom:auto;width:56px}
-  .deco-cat{width:104px;right:28px}
-  .deco-coffee{width:50px;right:146px}
-  .deco-cam{width:88px;right:212px;top:auto;bottom:30px}
+  .deco-cat{width:84px;right:28px}
+  .deco-coffee{width:40px;right:124px}
+  .deco-cam{width:70px;right:178px;top:auto;bottom:26px}
 }
-@media (max-width:420px){.deco-cam{width:72px;right:204px}}
+@media (max-width:420px){.deco-cam{width:60px;right:172px}}
 .deco-cat .pupil{transition:transform .18s ease-out}
