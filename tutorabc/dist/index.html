@@ -12,7 +12,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Noto+Sans+TC:wght@400;500;600;700&family=Unbounded:wght@500;600&display=swap">
-<link rel="stylesheet" href="../../assets/lw.css?v=14">
+<link rel="stylesheet" href="../../assets/lw.css?v=15">
 <script>(function(){try{var q=new URLSearchParams(location.search).get('lang'),s=localStorage.getItem('lw-lang'),l=q||s||'en';document.documentElement.lang=l==='en'?'en':'zh-Hant'}catch(e){}})();</script>
 <script type="text/javascript">
   (function(c,l,a,r,i,t,y){
@@ -71,7 +71,7 @@
 
     <section id="overview">
       <h2><span class="zh">專案簡介</span><span class="en">Overview</span></h2>
-      <p class="intro"><span class="zh">TutorABC Shop 是 TutorABC 的電商平台，以直播帶貨和會員商城為主。我加入後接手的第一個專案，是弄清楚為什麼加入購物車的人，大多數最後沒有結帳。</span><span class="en">TutorABC Shop is TutorABC’s e-commerce platform, built around live-stream selling and a member store. The first project I took on after joining was figuring out why most people who add something to their cart never check out.</span></p>
+      <p class="intro"><span class="zh">TutorABC Shop 是以直播購物為主的電商平台。團隊檢視 GA 數據後發現，大多數加入購物車的使用者，最後並沒有完成結帳。</span><span class="en">TutorABC Shop is an e-commerce platform built around live-stream shopping. When the team reviewed GA data, they found that most people who added items to their cart never completed checkout.</span></p>
       <p><span class="zh">84% 的流量來自手機，所以這次以行動版為主。我先用 GA4 看購買漏斗在哪一段流失最多，再自己走一次完整的購買流程，把卡住的地方記下來，接著比較蝦皮、酷澎、momo 怎麼處理同樣的步驟，整理成一份分階段上線的優化提案。專案還在進行中，部分設計尚在開發或等待上線。</span><span class="en">84% of traffic comes from phones, so I focused on mobile. I used GA4 to see where the funnel loses the most people, went through a full purchase myself and noted where it got stuck, then compared how Shopee, Coupang and momo handle the same steps. The result is a set of changes planned in phases. The project is still in progress, and some of the designs are still being built or waiting to ship.</span></p>
     </section>
 
@@ -101,7 +101,7 @@
               <dd><span class="zh">付款失敗會直接回到購物車，看不到訂單狀態。</span><span class="en">A failed payment dropped people back in the cart with no order status.</span></dd></div>
           </dl></li>
         <li><h3><span class="zh">再回頭看數據，問題不只在結帳流程</span><span class="en">Back to the data: checkout isn’t the only problem</span></h3>
-          <p><span class="zh">走查發現的阻力確實存在，但 GA 顯示，從購物車被導到登入頁的事件，只占加入購物車使用者的不到 2%，代表多數人根本還沒走到「被要求登入」這一步。對照 Baymard Institute 的研究，42% 的人放棄購物車是因為「只是看看、還沒準備好買」。</span><span class="en">The friction was real, but GA showed that redirects from the cart to the login page came from fewer than 2% of the people who added to cart, so most never reached the point of being asked to log in. Baymard Institute’s research points the same way: 42% of shoppers abandon a cart because they were just browsing.</span></p>
+          <p><span class="zh">走查後發現的阻力確實存在，但 GA 顯示，從購物車被導到登入頁的事件，只占加入購物車使用者的不到 2%，代表多數人根本還沒走到「被要求登入」這一步。對照 Baymard Institute 的研究，42% 的人放棄購物車是因為「只是看看、還沒準備好買」。</span><span class="en">The friction was real, but GA showed that redirects from the cart to the login page came from fewer than 2% of the people who added to cart, so most never reached the point of being asked to log in. Baymard Institute’s research points the same way: 42% of shoppers abandon a cart because they were just browsing.</span></p>
           <p><span class="zh">因此我把問題拆成兩層：購物車到結帳這段，主因是<strong>購買誘因不足</strong>；結帳到付款這段，主因是<strong>填寫內容太繁複</strong>。前者需要行銷與推播配合，後者則是設計可以直接改善的地方。</span><span class="en">So I split the problem in two. Between cart and checkout, the main cause is <strong>not enough reason to buy now</strong>. Between checkout and payment, it’s <strong>too much to fill in</strong>. The first needs marketing and push notifications; the second is something design can fix directly.</span></p></li>
         <li><h3><span class="zh">比較其他電商怎麼處理同樣的步驟</span><span class="en">How other shops handle the same steps</span></h3>
           <p><span class="zh">台灣使用者熟悉的電商，在同樣的環節都有成熟做法，例如第三方登入、記住常用卡片、付款方式攤開在第一層、自動套用最佳優惠。我逐項對照，整理成「流程環節 × 痛點 × 優化方向 × 參考競品」的建議表，團隊討論時可以直接看每一項要改什麼、參考哪一家的做法。</span><span class="en">The e-commerce apps people in Taiwan use every day already solve these steps well: third-party login, saved cards, payment options shown up front, and the best coupon applied automatically. I compared each step and built a table of step, pain point, proposed change and reference product, so the team could see for each step what to change and which app to look at.</span></p>
